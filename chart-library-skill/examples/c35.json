@@ -1,0 +1,13 @@
+{
+  "_source": "BCG Build for the Future 2025, Exhibit 4 (p9). Published workflow adoption and self-reported impact; AI-type split is illustrative estimate.",
+  "industry_colors": ["#197A56", "#21BF61"],
+  "rows": [
+    {"industry": "Technology", "workflow": "Product ideation, development & insights", "ai_type": {"predictive": 60, "genai": 40}, "adoption": 20, "impact_current": 20, "impact_expected": 33, "kpi": "Revenue gains"},
+    {"industry": "Insurance", "workflow": "Claims validation & fraud detection", "ai_type": {"predictive": 80, "genai": 20}, "adoption": 50, "impact_current": 25, "impact_expected": 32, "kpi": "Cost savings"},
+    {"industry": "Insurance", "workflow": "Underwriting optimization", "ai_type": {"predictive": 75, "genai": 25}, "adoption": 39, "impact_current": 25, "impact_expected": 41, "kpi": "Revenue gains"},
+    {"industry": "Consumer", "workflow": "Demand forecasting & inventory optimization", "ai_type": {"predictive": 85, "genai": 15}, "adoption": 23, "impact_current": 16, "impact_expected": 23, "kpi": "Cost savings"},
+    {"industry": "Energy", "workflow": "AI-powered infrastructure monitoring & maintenance", "ai_type": {"predictive": 80, "genai": 20}, "adoption": 45, "impact_current": 23, "impact_expected": 30, "kpi": "Cost savings"},
+    {"industry": "Industrial goods", "workflow": "AI-powered robotics in production", "ai_type": {"predictive": 70, "genai": 30}, "adoption": 29, "impact_current": 18, "impact_expected": 25, "kpi": "Cost savings"},
+    {"industry": "Travel & infrastructure", "workflow": "Dynamic pricing optimization", "ai_type": {"predictive": 75, "genai": 25}, "adoption": 31, "impact_current": 17, "impact_expected": 29, "kpi": "Revenue gains"}
+  ]
+}

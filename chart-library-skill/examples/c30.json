@@ -1,0 +1,20 @@
+{
+  "_source": "BCG Global Consumer Radar (Sep 2024 / Nov 2025), p4. Public survey figures.",
+  "periods": ["September 2024", "November 2025"],
+  "period_colors": ["#197A56", "#21BF61"],
+  "items": [
+    {"label": "France", "values": [3, 28]},
+    {"label": "Germany", "values": [16, 39]},
+    {"label": "UK", "values": [38, 59]},
+    {"label": "US", "values": [24, 43]},
+    {"label": "Japan", "values": [25, 42]},
+    {"label": "Mexico", "values": [43, 61]},
+    {"label": "Brazil", "values": [28, 42]},
+    {"label": "India", "values": [50, 60]},
+    {"label": "China", "values": [15, 23]}
+  ],
+  "summary": [
+    {"label": "Developed countries", "value": "84%", "color": "#D82216"},
+    {"label": "Developing countries", "value": "70%", "color": "#F48067"}
+  ]
+}

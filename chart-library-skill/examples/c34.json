@@ -1,0 +1,27 @@
+{
+  "_source": "BCG Build for the Future 2025, Exhibit 3 (p7). Published distribution of AI value potential across functions (2025).",
+  "groups": [
+    {"name": "Core business", "total": 70, "color": "#197A56", "segments": [
+      {"label": "R&D and innovation", "value": 15},
+      {"label": "Digital marketing", "value": 9},
+      {"label": "Consumer journey", "value": 8},
+      {"label": "Pricing", "value": 5},
+      {"label": "Sales", "value": 7},
+      {"label": "Core customer service", "value": 5},
+      {"label": "Manufacturing", "value": 9},
+      {"label": "Maintenance", "value": 6},
+      {"label": "Digital supply chain", "value": 6}]},
+    {"name": "Support functions", "total": 30, "color": "#C4B5A4", "segments": [
+      {"label": "Customer support", "value": 4},
+      {"label": "IT", "value": 13},
+      {"label": "Procurement", "value": 4},
+      {"label": "HR", "value": 3},
+      {"label": "Finance", "value": 4},
+      {"label": "Legal", "value": 2}]}
+  ],
+  "changes": [
+    {"label": "Total core", "delta": 8},
+    {"label": "IT", "delta": 6},
+    {"label": "Total support", "delta": -8}
+  ]
+}

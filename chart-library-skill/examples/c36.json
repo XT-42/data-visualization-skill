@@ -1,0 +1,9 @@
+{
+  "_source": "BCG Build for the Future 2025, Exhibit 8 (p14). Published stage distributions and deployment totals.",
+  "stages": ["Not adopted", "Planned", "Pilot", "Scaling", "Fully deployed"],
+  "series": [
+    {"name": "Future-built", "values": [3, 8, 27, 42, 20], "color": "#21BF61", "deployed_total": "62%"},
+    {"name": "Laggards", "values": [23, 34, 31, 11, 1], "color": "#C4B5A4", "deployed_total": "12%"}
+  ],
+  "annotation": "Average months to fully deploy: 9-12 (future-built) vs 12-18 (laggards)"
+}

@@ -1,0 +1,13 @@
+{
+  "_source": "BCG Global Payments Report 2026, Exhibit 1 (p6). Revenue splits and CAGR pairs reverse-engineered from PDF text/geometry; MEA and LatAm 2019 transaction splits are estimates. CAGR pair = [upper(non-transaction), lower(transaction)].",
+  "years": ["2019", "2025", "2030"],
+  "periods": ["2019-2025", "2025-2030"],
+  "regions": [
+    {"name": "Global", "txn": [782, 1200, 1532], "non": [499, 770, 1034], "growth": [7, 5], "cagr": [[8, 7], [6, 5]]},
+    {"name": "North America", "txn": [303, 504, 635], "non": [224, 339, 436], "growth": [8, 5], "cagr": [[7, 9], [5, 5]]},
+    {"name": "Asia-Pacific", "txn": [287, 314, 397], "non": [158, 201, 259], "growth": [5, 2], "cagr": [[4, 2], [5, 5]]},
+    {"name": "Europe", "txn": [103, 181, 218], "non": [70, 134, 190], "growth": [10, 5], "cagr": [[11, 10], [7, 4]]},
+    {"name": "Latin America", "txn": [61, 147, 207], "non": [26, 53, 79], "growth": [15, 7], "cagr": [[12, 16], [8, 7]]},
+    {"name": "Middle East and Africa", "txn": [39, 54, 75], "non": [21, 44, 71], "growth": [12, 8], "cagr": [[13, 11], [10, 7]]}
+  ]
+}

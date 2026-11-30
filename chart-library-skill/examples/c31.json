@@ -1,0 +1,241 @@
+{
+  "_source": "BCG Global Consumer Radar (Nov 2025), p5. Binary matrix reverse-engineered exactly from PDF vector cell fills (119 increase / 27 decrease cells).",
+  "row_labels": [
+    "House or apartment rental",
+    "Food staples",
+    "Mobile plan",
+    "OTC medicines",
+    "Skin care",
+    "Hair care",
+    "Automotive",
+    "Mobile devices",
+    "Home appliances",
+    "Leisure travel",
+    "Toys and games",
+    "Nonalcoholic beverages",
+    "Apparel",
+    "Alcoholic beverages",
+    "Prepared foods",
+    "Packaged snacks"
+  ],
+  "cols": [
+    {
+      "label": "France",
+      "group": "Developed countries"
+    },
+    {
+      "label": "Germany",
+      "group": "Developed countries"
+    },
+    {
+      "label": "UK",
+      "group": "Developed countries"
+    },
+    {
+      "label": "US",
+      "group": "Developed countries"
+    },
+    {
+      "label": "Japan",
+      "group": "Developed countries"
+    },
+    {
+      "label": "Mexico",
+      "group": "Developing countries"
+    },
+    {
+      "label": "Brazil",
+      "group": "Developing countries"
+    },
+    {
+      "label": "India",
+      "group": "Developing countries"
+    },
+    {
+      "label": "China",
+      "group": "Developing countries"
+    }
+  ],
+  "matrix": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "increase_color": "#A8F0B8",
+  "decrease_color": "#DFD7CD",
+  "increase_label": "Categories with net increase in spending",
+  "decrease_label": "Categories with net decrease in spending"
+}

@@ -1,0 +1,13 @@
+{
+  "_source": "Structure replicates AI in CPG & Retail Exhibit 6. Step text is GENERICIZED example content (original prose is BCG copyrighted); replace with your own.",
+  "left_label": "TODAY",
+  "right_label": "FUTURE",
+  "left": {"title": "Manual, cadence-driven process", "steps": [
+    {"title": "Cross-functional navigation", "body": "Teams align manually across functions on a fixed schedule."},
+    {"title": "Fixed-cycle reviews", "body": "Periodic reviews batch decisions into set cadences."},
+    {"title": "Human approval gates", "body": "Every action waits for manual sign-off."}]},
+  "right": {"title": "Orchestrated, always-on model", "steps": [
+    {"title": "Agent-optimized trade-offs", "body": "Agents continuously balance cross-functional trade-offs."},
+    {"title": "Continuous data filtering", "body": "Signals are filtered and prioritized in real time."},
+    {"title": "Risk-based human intervention", "body": "Humans intervene only where risk warrants it."}]}
+}

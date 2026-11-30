@@ -1,0 +1,9 @@
+{
+  "_source": "BCG 2026 Retail Predictions infographic, panel 01 (public figures). Notes are genericized paraphrases; icons are simplified geometric glyphs.",
+  "columns": 3,
+  "stats": [
+    {"value": "25%", "label": "Employee time saved on manual tasks", "note": "Inventory checks, price updates, basic customer questions", "icon_color": "#FFE68F", "icon": "clock"},
+    {"value": "30%", "label": "Improvement in employee satisfaction", "note": "More time on meaningful, customer-facing and advisory work", "icon_color": "#F7A491", "icon": "smile"},
+    {"value": "5-10%", "label": "Labor cost reduction", "note": "Automation reduces total hours or enables lighter staffing models", "icon_color": "#A8F0B8", "icon": "cost"}
+  ]
+}

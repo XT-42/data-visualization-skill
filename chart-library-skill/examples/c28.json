@@ -1,0 +1,15 @@
+{
+  "_source": "Structure replicates BCG Global Payments Report 2026 Exhibit 5 (p19). Statistics (~44%/~79%/~73%) are published survey figures; why/prove text is GENERICIZED example content.",
+  "columns": ["BATTLEGROUND", "WHY IT MATTERS NOW", "WHAT PROVIDERS HAVE TO PROVE"],
+  "rows": [
+    {"name": "Core performance", "stat": "~44%",
+     "why": "of merchants have switched or added an acquirer in the past five years; about half benchmark performance annually.",
+     "prove": "Higher authorization, stronger reliability, cleaner integration, better dashboards, and consistent omnichannel performance."},
+    {"name": "Payment economics", "stat": "~79%",
+     "why": "of merchants report higher payment costs; fewer than one in ten have reduced costs.",
+     "prove": "Ability to find leakage, improve routing, reduce avoidable declines, rationalize providers, and lower the true cost of acceptance."},
+    {"name": "Agentic trust", "stat": "~73%",
+     "why": "would switch acquirers for better agentic-commerce support; acquirers and PSPs are merchants' #2 enabler after Big Tech.",
+     "prove": "Safe agent-led transactions: authentication, tokenization, authorization, delegated consent, fraud controls, disputes, and liability management."}
+  ]
+}

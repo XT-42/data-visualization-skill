@@ -1,0 +1,52 @@
+{
+  "_source": "Structure replicates BCG Global Wealth Report 2026 Exhibit 10 (p22). Stage names and task labels are generic functional activity names; unlock ranges are the report's published estimates.",
+  "unlock_label": "AI capacity unlock",
+  "tier_labels": {
+    "primarily_ai": "Primarily AI (80%+ AI)",
+    "ai_augmented": "AI-augmented (50%+ AI)",
+    "top_opportunity": "Top opportunities",
+    "human_led": "Human-led (10-20% AI)"
+  },
+  "stages": [
+    {"name": "Client acquisition", "unlock": "20%-25%", "cells": {
+      "primarily_ai": "Campaign design & execution",
+      "ai_augmented": "Prospect discovery & lead scoring",
+      "top_opportunity": "Personalized outreach",
+      "human_led": "Relationship-based referrals"}},
+    {"name": "Onboarding and KYC", "unlock": "45%-55%", "cells": {
+      "primarily_ai": "Document collection & processing",
+      "ai_augmented": "KYC and risk profiling",
+      "top_opportunity": "KYC and risk profiling",
+      "human_led": "Complex entity structuring"}},
+    {"name": "Wealth planning", "unlock": "25%-45%", "cells": {
+      "primarily_ai": "Financial & retirement plan modeling",
+      "ai_augmented": "Plan scenario generation & simulation",
+      "top_opportunity": "Tax optimization scenarios",
+      "human_led": "Life-stage coaching & goals"}},
+    {"name": "Portfolio management", "unlock": "25%-40%", "cells": {
+      "primarily_ai": "Portfolio construction & implementation",
+      "ai_augmented": "Trade impact simulations",
+      "top_opportunity": "Advisory investment proposals",
+      "human_led": "Investment decisions"}},
+    {"name": "Investment research", "unlock": "25%-40%", "cells": {
+      "primarily_ai": "Research data gathering & synthesis",
+      "ai_augmented": "Investment analysis / house view",
+      "top_opportunity": "Alternative investment sourcing",
+      "human_led": "Multigenerational strategy"}},
+    {"name": "Account servicing", "unlock": "40%-55%", "cells": {
+      "primarily_ai": "Meeting documentation, simple reports",
+      "ai_augmented": "Account maintenance & updates",
+      "top_opportunity": "FAQ & service call handling",
+      "human_led": "Complex client requests"}},
+    {"name": "Client engagement and growth", "unlock": "20%-40%", "cells": {
+      "primarily_ai": "Personalized investment insights",
+      "ai_augmented": "Advisor dashboard & next best conversation",
+      "top_opportunity": "Advisor coaching",
+      "human_led": "Trusted advisor relationship"}},
+    {"name": "Mid- and back-office", "unlock": "20%-25%", "cells": {
+      "primarily_ai": "Transaction monitoring & regulatory reporting",
+      "ai_augmented": "Trading operations, fee calculation & billing",
+      "top_opportunity": "Client reporting & statements",
+      "human_led": "Business risk management"}}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "_source": "BCG Global Consumer Radar (Nov 2025), p8. Public survey figures; values transcribed column-major from PDF text. Column order is illustrative.",
+  "row_labels": ["Concerned about sustainability in category", "Adopting sustainable behaviors", "Acting by purchasing sustainable goods or services", "Paying stated premium for sustainability"],
+  "col_labels": ["Nonalcoholic beverages", "Home appliances", "Food staples", "Skin care", "Hair care", "Packaged snacks", "Prepared food", "Leisure travel", "Mobile devices", "Apparel", "Auto"],
+  "values": [
+    [54, 63, 54, 58, 58, 51, 54, 60, 63, 61, 71],
+    [42, 42, 21, 25, 21, 38, 22, 27, 31, 54, 29],
+    [8, 8, 10, 10, 10, 12, 13, 13, 16, 17, 18],
+    [4, 4, 4, 5, 6, 4, 5, 3, 5, 4, 8]
+  ],
+  "color": "#21BF61",
+  "track": "#E7E1DA",
+  "action_labels": ["LESS ACTION", "MORE ACTION"]
+}

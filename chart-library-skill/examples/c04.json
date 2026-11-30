@@ -1,0 +1,24 @@
+{
+  "_source": "Market names and numeric ranges: BCG Global Wealth Report 2026 sidebar exhibit (p8). Definition texts are GENERICIZED rewrites (original regulatory definitions are BCG copyrighted text).",
+  "headers": {
+    "market": "MARKET",
+    "aum": "AUM ($BILLIONS, RANGE)",
+    "cagr": "ESTIMATED CAGR (2022-2025)",
+    "firms": "FIRMS",
+    "definition": "DEFINITION"
+  },
+  "rows": [
+    {"market": "US", "aum_min": 3500, "aum_max": 4000, "aum_text": "3.5K-4K", "cagr": "10%", "firms": "8K-10K", "definition": "Registered independent investment advisors"},
+    {"market": "Switzerland", "aum_min": 1000, "aum_max": 1100, "aum_text": "1K-1.1K", "cagr": "5%", "firms": "1.3K-1.4K", "definition": "Licensed external / independent asset managers"},
+    {"market": "Canada", "aum_min": 900, "aum_max": 1200, "aum_text": "900-1.2K", "cagr": "6%-12%", "firms": "300-400", "definition": "Portfolio manager registrants, private-client subset"},
+    {"market": "UK", "aum_min": 700, "aum_max": 1000, "aum_text": "700-1K", "cagr": "6%", "firms": "400-600", "definition": "Discretionary fund managers and independent advisors"},
+    {"market": "Germany", "aum_min": 450, "aum_max": 550, "aum_text": "450-550", "cagr": "8%", "firms": "400-500", "definition": "Licensed independent asset managers"},
+    {"market": "Italy", "aum_min": 200, "aum_max": 280, "aum_text": "200-280", "cagr": "11%", "firms": "200-300", "definition": "Listed independents, advisory firms, multi-family offices"},
+    {"market": "Hong Kong", "aum_min": 200, "aum_max": 250, "aum_text": "200-250", "cagr": "<2%", "firms": "70-100", "definition": "Non-bank licensed external asset managers"},
+    {"market": "France", "aum_min": 150, "aum_max": 250, "aum_text": "150-250", "cagr": "5%", "firms": "400-700", "definition": "Portfolio management firms and wealth advisory cabinets"},
+    {"market": "India", "aum_min": 150, "aum_max": 250, "aum_text": "150-250", "cagr": "15%", "firms": "700-1K", "definition": "Portfolio managers, registered advisors, family offices"},
+    {"market": "Singapore", "aum_min": 150, "aum_max": 200, "aum_text": "150-200", "cagr": "12%", "firms": "100-150", "definition": "Licensed external asset managers and multi-family offices"},
+    {"market": "UAE", "aum_min": 100, "aum_max": 150, "aum_text": "100-150", "cagr": "20%-30%", "firms": "100-120", "definition": "Independent private-client firms in financial free zones"},
+    {"market": "Brazil", "aum_min": 100, "aum_max": 120, "aum_text": "100-120", "cagr": "5%", "firms": "150-200", "definition": "Registered independent wealth management firms"}
+  ]
+}

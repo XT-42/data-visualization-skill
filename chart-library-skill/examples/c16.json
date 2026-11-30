@@ -1,0 +1,14 @@
+{
+  "_source": "BCG 2026 Retail Predictions infographic, panel 06; STI PopStats + Placer.ai captured trade areas, Oct 2024-Sep 2025 (public figures).",
+  "left_title": "Visits compared to previous year",
+  "right_title": "Trade area median household income",
+  "left_format": "{:+.1f}%",
+  "right_format": "${:.1f}K",
+  "categories": [
+    {"label": "Traditional apparel", "color": "#21BF61", "diverging_value": -3.3, "companion_value": 81.7},
+    {"label": "Mid-tier dept. stores", "color": "#A97CDD", "diverging_value": -4.1, "companion_value": 83.1},
+    {"label": "Luxury", "color": "#76B9F4", "diverging_value": 1.6, "companion_value": 119.5},
+    {"label": "Off-price", "color": "#FFE68F", "diverging_value": 4.9, "companion_value": 74.9},
+    {"label": "Thrift stores", "color": "#FFB66C", "diverging_value": 7.6, "companion_value": 75.9}
+  ]
+}

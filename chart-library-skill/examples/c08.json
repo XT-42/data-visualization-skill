@@ -1,0 +1,17 @@
+{
+  "_source": "BCG Global Wealth Report 2026, Exhibit 7 (p17). Values transcribed from the public report; column order and colors match the original left-to-right layout.",
+  "columns": [
+    {"label": "Mainland China", "color": "#0E3E1B"},
+    {"label": "Singapore", "color": "#197A56"},
+    {"label": "Thailand", "color": "#21BF61"},
+    {"label": "Malaysia", "color": "#7EF473"},
+    {"label": "Indonesia", "color": "#A8F0B8"},
+    {"label": "Hong Kong", "color": "#7A7A7A"},
+    {"label": "Taiwan", "color": "#B1B1B1"}
+  ],
+  "rows": [
+    {"metric": "% of businesses under founder leadership", "mode": "dot", "suffix": "%", "values": [60, 47, 44, 44, 41, 37, 35]},
+    {"metric": "% of businesses under NextGen leadership", "mode": "dot", "suffix": "%", "values": [5, 37, 44, 44, 53, 63, 45]},
+    {"metric": "Median age of leadership", "mode": "text", "suffix": "", "values": [56, 71, 75, 74, 73, 63, 73]}
+  ]
+}

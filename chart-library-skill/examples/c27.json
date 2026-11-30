@@ -1,0 +1,133 @@
+{
+  "_source": "BCG Global Payments Report 2026, Exhibit 3 (p13). Index values reverse-engineered from PDF line geometry (June points); intermediate years are estimates. Annual TSR figures are published.",
+  "base_label": "TSR INDEX: JUNE 2022 = 100",
+  "periods": [
+    "June 2022",
+    "June 2023",
+    "June 2024",
+    "June 2025",
+    "June 2026"
+  ],
+  "series": [
+    {
+      "name": "Buy now, pay later",
+      "color": "#038C8C",
+      "values": [
+        100,
+        86,
+        276,
+        1545,
+        1287
+      ],
+      "annual_tsr": 88
+    },
+    {
+      "name": "Digital assets",
+      "color": "#E8AB00",
+      "values": [
+        100,
+        154,
+        486,
+        768,
+        306
+      ],
+      "annual_tsr": 32
+    },
+    {
+      "name": "Card issuers",
+      "color": "#454AC1",
+      "values": [
+        100,
+        114,
+        164,
+        234,
+        286
+      ],
+      "annual_tsr": 29
+    },
+    {
+      "name": "S&P 500",
+      "color": "#08722E",
+      "values": [
+        100,
+        122,
+        151,
+        176,
+        215
+      ],
+      "annual_tsr": 20
+    },
+    {
+      "name": "Networks",
+      "color": "#843B09",
+      "values": [
+        100,
+        119,
+        144,
+        200,
+        174
+      ],
+      "annual_tsr": 15
+    },
+    {
+      "name": "SaaS",
+      "color": "#00E2AD",
+      "values": [
+        100,
+        125,
+        142,
+        188,
+        178
+      ],
+      "annual_tsr": 14
+    },
+    {
+      "name": "Overall payments",
+      "color": "#B1B1B1",
+      "values": [
+        100,
+        112,
+        122,
+        156,
+        127
+      ],
+      "annual_tsr": 6
+    },
+    {
+      "name": "Cross border",
+      "color": "#A08307",
+      "values": [
+        100,
+        142,
+        110,
+        122,
+        130
+      ],
+      "annual_tsr": 6
+    },
+    {
+      "name": "Others",
+      "color": "#535353",
+      "values": [
+        100,
+        83,
+        95,
+        102,
+        78
+      ],
+      "annual_tsr": -6
+    },
+    {
+      "name": "Acquirers and processors",
+      "color": "#21BF61",
+      "values": [
+        100,
+        98,
+        102,
+        98,
+        56
+      ],
+      "annual_tsr": -13
+    }
+  ]
+}

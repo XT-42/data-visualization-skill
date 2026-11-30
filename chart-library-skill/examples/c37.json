@@ -1,0 +1,25 @@
+{
+  "_source": "BCG Build for the Future 2025, Exhibit 10 (p18). Published iceberg split and challenge percentages; highlight flags illustrative.",
+  "iceberg": [
+    {"label": "Algorithms", "pct": 10, "zone": "above"},
+    {"label": "Technology", "pct": 20, "zone": "above"},
+    {"label": "People, organization & processes", "pct": 70, "zone": "below"}
+  ],
+  "challenges": [
+    {"label": "No expertise with unstructured data", "value": 79, "highlight": true},
+    {"label": "People adapting to new ways of working", "value": 77, "highlight": true},
+    {"label": "Shortage of AI talent", "value": 74, "highlight": true},
+    {"label": "Scalable stack", "value": 72, "highlight": false},
+    {"label": "Integrating AI into workflows", "value": 72, "highlight": false},
+    {"label": "Silos limiting cross-functional work", "value": 69, "highlight": true},
+    {"label": "Data science capabilities", "value": 68, "highlight": false},
+    {"label": "Missing clear metrics", "value": 68, "highlight": true},
+    {"label": "Potential hallucinations", "value": 67, "highlight": false},
+    {"label": "Insufficient model accuracy", "value": 66, "highlight": false},
+    {"label": "Compliance", "value": 66, "highlight": false},
+    {"label": "Difficulty aligning stakeholders", "value": 63, "highlight": true},
+    {"label": "High AI scaling costs", "value": 63, "highlight": false},
+    {"label": "Social resistance", "value": 52, "highlight": true},
+    {"label": "Lack of leadership", "value": 42, "highlight": true}
+  ]
+}

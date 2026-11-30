@@ -1,0 +1,12 @@
+{
+  "_source": "BCG 2026 Retail Predictions infographic, panel 03; BCG Consumer Sentiment Survey Sep 2024, US only (public figures).",
+  "items": [
+    {"label": "Gen Z", "sublabel": "(18-27)", "value": 9},
+    {"label": "Millennials", "sublabel": "(28-43)", "value": 16},
+    {"label": "Gen X", "sublabel": "(44-59)", "value": 18},
+    {"label": "Baby Boomers or older", "sublabel": "(60+)", "value": 27}
+  ],
+  "color": "#F48067",
+  "unit": "%",
+  "legend": "Very uncomfortable"
+}

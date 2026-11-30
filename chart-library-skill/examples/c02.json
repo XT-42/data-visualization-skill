@@ -1,0 +1,21 @@
+{
+  "_source": "BCG Global Wealth Report 2026, Exhibit 2 (p6). Values transcribed from the public report.",
+  "now_label": "2025",
+  "future_label": "2030",
+  "size_header": "SIZE ($TRILLIONS)",
+  "cagr_header": "CAGR 2025-2030",
+  "growth_header": "GROWTH 2024-2025",
+  "rows": [
+    {"rank": 1, "name": "Hong Kong", "v_now": 2.9, "v_future": 4.6, "cagr": 9, "growth_text": "$284B | 10.7%", "group": "growth"},
+    {"rank": 2, "name": "Switzerland", "v_now": 2.9, "v_future": 4.0, "cagr": 6, "growth_text": "$207B | 7.6%", "group": "mature"},
+    {"rank": 3, "name": "Singapore", "v_now": 2.1, "v_future": 3.3, "cagr": 9, "growth_text": "$196B | 10.3%", "group": "growth"},
+    {"rank": 4, "name": "US", "v_now": 1.6, "v_future": 2.1, "cagr": 6, "growth_text": "$112B | 7.7%", "group": "mature"},
+    {"rank": 5, "name": "UK mainland", "v_now": 1.0, "v_future": 1.3, "cagr": 5, "growth_text": "$69B | 7.0%", "group": "mature"},
+    {"rank": 6, "name": "Channel Islands and Isle of Man", "v_now": 0.8, "v_future": 1.0, "cagr": 5, "growth_text": "$47B | 6.5%", "group": "mature"},
+    {"rank": 7, "name": "United Arab Emirates", "v_now": 0.7, "v_future": 1.0, "cagr": 6, "growth_text": "$72B | 11.1%", "group": "growth"},
+    {"rank": 8, "name": "Luxembourg", "v_now": 0.6, "v_future": 0.8, "cagr": 6, "growth_text": "$41B | 7.1%", "group": "mature"},
+    {"rank": 9, "name": "Cayman Islands", "v_now": 0.5, "v_future": 0.7, "cagr": 6, "growth_text": "$31B | 6.5%", "group": "mature"},
+    {"rank": 10, "name": "Bahamas", "v_now": 0.5, "v_future": 0.6, "cagr": 6, "growth_text": "$33B | 7.8%", "group": "mature"},
+    {"rank": "", "name": "Others", "v_now": 2.0, "v_future": 2.5, "cagr": 5, "growth_text": "$128B | 6.9%", "group": "mature"}
+  ]
+}
