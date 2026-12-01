@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.svg text eol=lf
+*.csv text eol=lf
+*.png binary
+*.xlsx binary
+*.zip binary
+chart-library-skill/examples/multiformat/*.html -whitespace

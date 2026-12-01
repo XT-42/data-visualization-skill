@@ -72,10 +72,12 @@ def render(data, theme=None, figsize=(11.5, 6.5), title=None, subtitle=None,
         ax.add_patch(Circle((nd["x"], nd["y"]), node_radius,
                             facecolor=th["green_bright"], edgecolor="none",
                             zorder=3))
-        ax.text(nd["x"], nd["y"] + 1.3, f"{num(nd.get('cagr'), 0):g}%",
+        cagr = num(nd.get('cagr'))
+        inflow = num(nd.get('inflow'))
+        ax.text(nd["x"], nd["y"] + 1.3, f"{cagr:g}%" if cagr is not None else "–",
                 ha="center", va="center", fontsize=th["font_tick"],
                 fontweight="bold", color="white", zorder=4)
-        ax.text(nd["x"], nd["y"] - 1.4, f"+{num(nd.get('inflow'), 0):g}{unit}",
+        ax.text(nd["x"], nd["y"] - 1.4, f"{inflow:+g}{unit}" if inflow is not None else "–",
                 ha="center", va="center", fontsize=th["font_note"] - 0.5,
                 color="white", zorder=4)
         ax.text(nd["x"], nd["y"] + node_radius + 1.6, nd["label"], ha="center",

@@ -22,6 +22,7 @@ Data schema:
 Segment values normalized to 100 within each column. Column width ∝ total.
 """
 import textwrap
+from chartlib.transforms import normalize_percent
 
 from matplotlib.patches import Rectangle, FancyBboxPatch
 
@@ -44,7 +45,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
 
     ph = 0.80 / np_
     for pi, panel in enumerate(panels):
-        ax = fig.add_axes([0.05, 0.06 + (np_ - 1 - pi) * ph, 0.90, ph - 0.04])
+        ax = fig.add_axes([0.05, 0.06 + (np_ - 1 - pi) * ph, 0.90, ph * 0.90])
         clean_ax(ax)
         cols = panel["columns"]
         totals = [max(num(c.get("total"), 0), 0.001) for c in cols]
@@ -61,8 +62,8 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
         for c, tot in zip(cols, totals):
             w = avail * tot / tsum
             segs = c["segments"]
-            sv = [max(num(s.get("value"), 0), 0) for s in segs]
-            st = sum(sv) or 1
+            sv = normalize_percent([s.get("value") for s in segs])
+            st = 100
             y = bar_bot
             for s, v in zip(segs, sv):
                 h = (bar_top - bar_bot) * v / st
@@ -70,7 +71,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
                 ax.add_patch(Rectangle((x, y), w, h, facecolor=col,
                                        edgecolor=th["bg"], lw=0.6))
                 if h > 0.05 and w > 0.03:
-                    ax.text(x + w / 2, y + h / 2, f"{round(v)}%", ha="center",
+                    ax.text(x + w / 2, y + h / 2, f"{round(v / st * 100)}%", ha="center",
                             va="center", fontsize=th["font_note"] - 1,
                             color="white", fontweight="bold")
                 y += h

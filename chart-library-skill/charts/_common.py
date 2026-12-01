@@ -61,6 +61,7 @@ def apply_rc(theme):
         "axes.facecolor": theme["bg"],
         "savefig.facecolor": theme["bg"],
         "text.color": theme["text"],
+        "svg.fonttype": "none",
     })
 
 

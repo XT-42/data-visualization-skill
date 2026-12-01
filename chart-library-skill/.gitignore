@@ -13,3 +13,9 @@ build/
 Thumbs.db
 .idea/
 .vscode/
+*.html
+!docs/*.html
+!examples/multiformat/*.html
+tests/artifacts/
+.coverage
+htmlcov/

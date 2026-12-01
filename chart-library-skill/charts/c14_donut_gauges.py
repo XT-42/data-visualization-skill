@@ -11,7 +11,7 @@ Data schema:
     {"value": 64, "label": "Share of US shoppers ...", "color": "#0977D7"}
   ]
 }
-Values clamped to 0-100; None/NaN -> 0. Colors cycle through
+Values clamped to 0-100; missing values display a dash. Colors cycle through
 [green_bright, blue, coral, purple, orange] unless specified per gauge.
 """
 import math
@@ -49,7 +49,8 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
     for i, g in enumerate(gauges):
         xc = i + 0.5
         yc = 0.82
-        v = min(max(num(g.get("value"), 0), 0), 100)
+        raw = num(g.get("value"))
+        v = min(max(raw, 0), 100) if raw is not None else 0
         color = g.get("color") or cycle[i % len(cycle)]
         ax.add_patch(Wedge((xc, yc), R, 0, 360, width=R * (1 - inner_ratio),
                            facecolor=th["track"], edgecolor="none"))
@@ -57,7 +58,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
             ax.add_patch(Wedge((xc, yc), R, 90 - 3.6 * v, 90,
                                width=R * (1 - inner_ratio),
                                facecolor=color, edgecolor="none"))
-        ax.text(xc, yc, f"{v:g}%", ha="center", va="center",
+        ax.text(xc, yc, f"{v:g}%" if raw is not None else "–", ha="center", va="center",
                 fontsize=th["font_title"] + 5, fontweight="bold",
                 color=th["text"])
         ax.text(xc, 0.40, "\n".join(textwrap.wrap(g.get("label", ""),

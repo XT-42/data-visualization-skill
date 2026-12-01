@@ -47,8 +47,10 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
     unit = d.get("unit", "")
     vals = [num(it.get("value")) for it in items]
     present = [v for v in vals if v is not None]
-    vmax = max(present + [1])
-    vmin = min(present + [0])
+    bench = num(d.get("benchmark"))
+    domain = present + ([bench] if bench is not None else [])
+    vmax = max(domain + [1])
+    vmin = min(domain + [0])
     span = (vmax - vmin) or 1
     top = vmax + 0.16 * span
     bot = vmin - 0.16 * span if vmin < 0 else -0.16 * span

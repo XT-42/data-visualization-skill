@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-01",
+  "charts": 40,
+  "fast_tests": {
+    "passed": 102,
+    "subtests_passed": 62
+  },
+  "legacy_renders": 160,
+  "original_formats": {
+    "PASS": 160
+  },
+  "boundary_formats": {
+    "PASS": 960,
+    "EXPECTED_REJECTION": 320
+  },
+  "excel_client": {
+    "client": "Excel 16.0",
+    "passed": 40,
+    "chart_and_series_counts": "matched OOXML",
+    "growth_probe": {
+      "before": [
+        5
+      ],
+      "after": [
+        17,
+        23
+      ]
+    }
+  },
+  "not_verified": [
+    "WPS client",
+    "Actual browser interactions",
+    "Pixel-level equivalence across every chart/format",
+    "All-chart dynamic append/delete behavior"
+  ],
+  "review": {
+    "independent_findings": 3,
+    "fixed": 3,
+    "regression_tests": 3,
+    "rechecked": "passed"
+  }
+}

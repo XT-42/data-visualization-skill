@@ -50,9 +50,10 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
         m = num(it.get("multiple"), 0)
         ax.text(0.0, y, it.get("label", ""), va="center",
                 fontsize=th["font_label"], color=th["text"])
-        ax.add_patch(Rectangle((x0, y - bh / 2), max(m * scale, 0.004), bh,
-                               facecolor=color, edgecolor="none"))
-        ax.text(x0 + m * scale + 0.012, y, f"{m:g}{unit}", va="center",
+        if num(it.get('multiple')) is not None:
+            ax.add_patch(Rectangle((x0, y - bh / 2), m * scale, bh,
+                                   facecolor=color, edgecolor="none"))
+        ax.text(x0 + m * scale + 0.012, y, f"{m:g}{unit}" if num(it.get('multiple')) is not None else '–', va="center",
                 fontsize=th["font_value"] + 1, fontweight="bold",
                 color=th["green_dark"])
     if source:

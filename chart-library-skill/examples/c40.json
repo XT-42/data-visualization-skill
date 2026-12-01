@@ -1,0 +1,10 @@
+{
+  "_source": "Synthetic example created for v2 API validation; not transcribed report data.",
+  "series": [{"name": "Cohort A", "color": "#0D2156"}, {"name": "Cohort B", "color": "#00B7F1"}],
+  "rows": [
+    {"label": "Synthetic behavior one", "group": "Group A", "values": {"Cohort A": 30, "Cohort B": 45}},
+    {"label": "Synthetic behavior two", "group": "Group A", "values": {"Cohort A": 70, "Cohort B": 55}},
+    {"label": "Synthetic behavior three", "group": "Group B", "values": {"Cohort A": 40, "Cohort B": 65}}
+  ],
+  "xmax": 100
+}

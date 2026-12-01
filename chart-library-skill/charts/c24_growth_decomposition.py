@@ -17,6 +17,7 @@ Segments normalized to 100; bottom->top order. Colors: green_neon, green_bright,
 green_pale, green_dark (light->dark going up).
 """
 import textwrap
+from chartlib.transforms import normalize_percent
 
 from matplotlib.patches import Rectangle, Circle
 
@@ -43,14 +44,12 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
     ax = fig.add_axes([0.05, 0.10, 0.90, 0.74])
     clean_ax(ax)
     ax.set_xlim(-0.6, n - 0.4)
-    ax.set_ylim(0, 1.30 if has_kpi else 1.12)
+    ax.set_ylim(0, 130 if has_kpi else 112)
     if title or subtitle:
         title_block(fig, title, subtitle, th)
 
     for i, c in enumerate(cols):
-        vals = [max(num(v, 0), 0) for v in c["segments"]]
-        tot = sum(vals) or 1
-        vals = [v / tot * 100 for v in vals]
+        vals = normalize_percent(c["segments"])
         cum = 0
         for si, v in enumerate(vals):
             col = ramp[si % len(ramp)]
@@ -69,8 +68,8 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
                 color=th["text"])
         if c.get("kpi"):
             k = c["kpi"]
-            ax.add_patch(Circle((i, 118), 6.5, facecolor=th["gray_100"],
-                                edgecolor=th["green_bright"], lw=1.5))
+            ax.scatter([i], [118], s=1500, facecolor=th["gray_100"],
+                       edgecolor=th["green_bright"], linewidth=1.5, zorder=2)
             ax.text(i, 120, k.get("size", ""), ha="center", va="center",
                     fontsize=th["font_label"], fontweight="bold",
                     color=th["green_dark"])

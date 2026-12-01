@@ -1,42 +1,47 @@
 name: Publish skill release
-
 on:
   push:
-    branches: [main]
-    paths:
-      - VERSION
-      - .github/workflows/release.yml
-  workflow_dispatch:
-
+    tags: ['v*']
 permissions:
   contents: write
-
 concurrency:
   group: publish-skill-release
   cancel-in-progress: false
-
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Package and publish
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e ".[data,html,dev]"
+        working-directory: chart-library-skill
+      - run: python -m pytest tests/test_core.py tests/test_excel_backend.py tests/test_html_backend.py tests/test_legacy_regressions.py tests/test_public_api.py tests/test_review_regressions.py -q
+        working-directory: chart-library-skill
+      - run: python scripts/validate_formats.py --out tests/artifacts/formats
+        working-directory: chart-library-skill
+      - name: Verify tag and package
+        shell: bash
+        run: |
+          set -euo pipefail
+          version="$(tr -d '\r\n' < VERSION)"
+          test "$GITHUB_REF_NAME" = "v$version"
+          git merge-base --is-ancestor HEAD origin/main
+          archive="chart-library-skill-v$version.zip"
+          git archive --format=zip --output="$archive" HEAD chart-library-skill/
+          sha256sum "$archive" > "$archive.sha256"
+      - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          version="$(tr -d '\r\n' < VERSION)"
-          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          tag="v$version"
-          archive="chart-library-skill-$tag.zip"
-          git archive --format=zip --output="$archive" HEAD chart-library-skill/
-          sha256sum "$archive" > "$archive.sha256"
-          if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" "$archive" "$archive.sha256" --clobber
+          archive="chart-library-skill-$GITHUB_REF_NAME.zip"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$archive" "$archive.sha256" --clobber
           else
-            gh release create "$tag" "$archive" "$archive.sha256" \
-              --target "$GITHUB_SHA" \
-              --title "Data Visualization Skill $tag" \
-              --notes-file CHANGELOG.md --latest
+            gh release create "$GITHUB_REF_NAME" "$archive" "$archive.sha256" --verify-tag --title "Data Visualization Skill $GITHUB_REF_NAME" --notes-file CHANGELOG.md --latest
           fi

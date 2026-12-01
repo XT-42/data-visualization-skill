@@ -49,18 +49,20 @@ def render(data, theme=None, figsize=(11, 5.4), title=None, subtitle=None,
     ax.grid(axis="y", color=th["warm_gray2"], lw=0.6)
     ax.set_axisbelow(True)
 
-    for s in series:
+    for si, s in enumerate(series):
         col = s.get("color", th["green_bright"])
         xs = list(range(len(s["values"])))
-        ys = [num(v, 0) for v in s["values"]]
+        ys = [num(v, float('nan')) for v in s["values"]]
         ax.fill_between(xs, ys, color=col, alpha=0.30)
         ax.plot(xs, ys, color=col, lw=2.2, marker="o", markersize=5,
                 label=s["name"])
         for x, y in zip(xs, ys):
+            if y != y:
+                continue
             ax.text(x, y + vmax * 0.03, f"{y:g}", ha="center",
                     fontsize=th["font_note"], fontweight="bold", color=col)
         if s.get("deployed_total"):
-            ax.text(ns - 1.0, vmax * 1.12, f'Deployed: {s["deployed_total"]}',
+            ax.text(0.98, 0.98 - si * 0.08, f'Deployed: {s["deployed_total"]}', transform=ax.transAxes,
                     ha="right", fontsize=th["font_label"], fontweight="bold",
                     color=col)
     ax.legend(loc="upper left", frameon=False, fontsize=th["font_tick"])

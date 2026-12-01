@@ -1,0 +1,1 @@
+{"client": "Microsoft Excel", "version": "16.0", "file": "v2-edit-probe.xlsx", "sheets": ["\u6570\u636e", "\u56fe\u8868", "\u8bf4\u660e", "\u53c2\u6570", "_chartlib_meta"], "charts": [{"sheet": "\u56fe\u8868", "series": [{"formula": "=SERIES(\"value\",'v2-edit-probe.xlsx'!CL_1_1,'v2-edit-probe.xlsx'!CL_1_2,1)", "values": [5.0]}]}], "after_edit": [[17.0, 23.0]]}

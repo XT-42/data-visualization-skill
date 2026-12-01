@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="776.736pt" height="384.105051pt" viewBox="0 0 776.736 384.105051" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T17:15:10.784058</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 384.105051
+L 776.736 384.105051
+L 776.736 -0
+L 0 -0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.8 327.312
+L 765.936 327.312
+L 765.936 61.2
+L 10.8 61.2
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 104.636753 314.64
+L 139.062071 314.64
+L 139.062071 238.943365
+L 104.636753 238.943365
+z
+" clip-path="url(#pb153d9af74)" style="fill: #21bf61"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 160.161459 238.943365
+L 194.586776 238.943365
+L 194.586776 204.448696
+L 160.161459 204.448696
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 215.686165 204.448696
+L 250.111482 204.448696
+L 250.111482 186.881966
+L 215.686165 186.881966
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 271.210871 186.881966
+L 305.636188 186.881966
+L 305.636188 177.619509
+L 271.210871 177.619509
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 326.735576 177.619509
+L 361.160894 177.619509
+L 361.160894 168.995841
+L 326.735576 168.995841
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 382.260282 168.995841
+L 416.6856 168.995841
+L 416.6856 161.010964
+L 382.260282 161.010964
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 437.784988 161.010964
+L 472.210306 161.010964
+L 472.210306 153.984272
+L 437.784988 153.984272
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 493.309694 153.984272
+L 527.735012 153.984272
+L 527.735012 147.915766
+L 493.309694 147.915766
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 548.8344 147.915766
+L 583.259718 147.915766
+L 583.259718 142.486049
+L 548.8344 142.486049
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 604.359106 142.486049
+L 638.784424 142.486049
+L 638.784424 137.375728
+L 604.359106 137.375728
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 659.883812 137.375728
+L 694.309129 137.375728
+L 694.309129 94.257391
+L 659.883812 94.257391
+z
+" clip-path="url(#pb153d9af74)" style="fill: #d4d4d4"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 715.408518 314.64
+L 749.833835 314.64
+L 749.833835 94.576786
+L 715.408518 94.576786
+z
+" clip-path="url(#pb153d9af74)" style="fill: #197a56"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_1">
+    <path d="M 139.062071 238.943365
+L 160.161459 238.943365
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 194.586776 204.448696
+L 215.686165 204.448696
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 250.111482 186.881966
+L 271.210871 186.881966
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 305.636188 177.619509
+L 326.735576 177.619509
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 361.160894 168.995841
+L 382.260282 168.995841
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 416.6856 161.010964
+L 437.784988 161.010964
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 472.210306 153.984272
+L 493.309694 153.984272
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 527.735012 147.915766
+L 548.8344 147.915766
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 583.259718 142.486049
+L 604.359106 142.486049
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 638.784424 137.375728
+L 659.883812 137.375728
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 694.309129 94.257391
+L 715.408518 94.257391
+" clip-path="url(#pb153d9af74)" style="fill: none; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 0.8"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="121.849412" y="230.713322" transform="rotate(-0 121.849412 230.713322)">2.37</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="177.374118" y="196.218653" transform="rotate(-0 177.374118 196.218653)">1.08</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="232.898824" y="178.651923" transform="rotate(-0 232.898824 178.651923)">0.55</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="288.423529" y="169.389466" transform="rotate(-0 288.423529 169.389466)">0.29</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="343.948235" y="160.765798" transform="rotate(-0 343.948235 160.765798)">0.27</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="399.472941" y="152.780921" transform="rotate(-0 399.472941 152.780921)">0.25</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="454.997647" y="145.754229" transform="rotate(-0 454.997647 145.754229)">0.22</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="510.522353" y="139.685723" transform="rotate(-0 510.522353 139.685723)">0.19</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="566.047059" y="134.256006" transform="rotate(-0 566.047059 134.256006)">0.17</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="621.571765" y="129.145685" transform="rotate(-0 621.571765 129.145685)">0.16</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="677.096471" y="86.027348" transform="rotate(-0 677.096471 86.027348)">1.35</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="732.621176" y="86.136294" transform="rotate(-0 732.621176 86.136294)">6.89</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="121.849412" y="332.233032" transform="rotate(-0 121.849412 332.233032)">India</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="121.849412" y="371.516232" transform="rotate(-0 121.849412 371.516232)">12%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="177.374118" y="332.233032" transform="rotate(-0 177.374118 332.233032)">Brazil</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="177.374118" y="371.516232" transform="rotate(-0 177.374118 371.516232)">8%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="232.898824" y="332.233032" transform="rotate(-0 232.898824 332.233032)">Mexico</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="232.898824" y="371.516232" transform="rotate(-0 232.898824 371.516232)">6%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(277.554154 332.870117)">Saudi</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(276.139037 342.121338)">Arabia</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="288.423529" y="371.516232" transform="rotate(-0 288.423529 371.516232)">7%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="343.948235" y="332.233032" transform="rotate(-0 343.948235 332.233032)">Turkey</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="343.948235" y="371.516232" transform="rotate(-0 343.948235 371.516232)">12%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="399.472941" y="332.233032" transform="rotate(-0 399.472941 332.233032)">Malaysia</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="399.472941" y="371.516232" transform="rotate(-0 399.472941 371.516232)">8%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(443.891866 332.870117)">South</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(444.134249 342.121338)">Africa</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="454.997647" y="371.516232" transform="rotate(-0 454.997647 371.516232)">7%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="510.522353" y="332.233032" transform="rotate(-0 510.522353 332.233032)">Chile</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="510.522353" y="371.516232" transform="rotate(-0 510.522353 371.516232)">9%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="566.047059" y="332.237847" transform="rotate(-0 566.047059 332.237847)">Qatar</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="566.047059" y="371.516232" transform="rotate(-0 566.047059 371.516232)">8%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="621.571765" y="332.233032" transform="rotate(-0 621.571765 332.233032)">Indonesia</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="621.571765" y="371.516232" transform="rotate(-0 621.571765 371.516232)">6%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(666.46815 332.874932)">Other</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(659.379947 342.126153)">emerging</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(661.983736 351.377539)">markets</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="677.096471" y="371.516232" transform="rotate(-0 677.096471 371.516232)">6%</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(723.64438 332.870117)">Total</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(714.904653 342.121338)">emerging</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(717.508442 351.372725)">markets</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle; fill: #197a56" x="732.621176" y="371.516232" transform="rotate(-0 732.621176 371.516232)">8%</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end; fill: #535353" x="80.205882" y="370.788205" transform="rotate(-0 80.205882 370.788205)">CAGR 2025-2030</text>
+   </g>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Arial', 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="14.904" y="21.72041" transform="rotate(-0 14.904 21.72041)">c05 · editable multi-format example</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb153d9af74">
+   <rect x="10.8" y="61.2" width="755.136" height="266.112"/>
+  </clipPath>
+ </defs>
+</svg>

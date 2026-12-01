@@ -1,31 +1,12 @@
-# Data Visualization Skill · 图表可视化
+# Data Visualization Skill
 
-37 种 BCG 风格参数化 Python 图表模板，附示例数据、PNG/SVG 示例、图表清单和复刻对比资料。
+v2.0.0 extends the existing chart library to all 40 charts with Excel-first editable output, Python APIs, PNG/SVG and offline HTML.
 
-## 开始使用
+- [安装与中文调用说明](chart-library-skill/README.zh-CN.md)
+- [English README](chart-library-skill/README.md)
+- [完整目录、截图、schema、参数](chart-library-skill/catalog.md)
+- [验证结果与已知差异](chart-library-skill/validation/REPORT.md)
+- [迁移说明](chart-library-skill/MIGRATION.md)
+- [Git / PR / release commands](RELEASING.md)
 
-```bash
-git clone https://github.com/XT-42/data-visualization-skill.git
-cd data-visualization-skill/chart-library-skill
-pip install -r requirements.txt
-python scripts/render_examples.py
-```
-
-- [技能说明与安装](chart-library-skill/README.md)
-- [Agent 技能入口](chart-library-skill/SKILL.md)
-- [图表目录与参数](chart-library-skill/catalog.md)
-- [图表清单](图表清单.md)
-- [差异与待改进](差异与待改进.md)
-- [复刻对比图片](复刻对比/)
-- [版本记录](CHANGELOG.md)
-
-将 `chart-library-skill` 目录注册到 Agent 的技能加载器即可使用。代码许可和资料来源说明见 [LICENSE](chart-library-skill/LICENSE)。
-
-## 验证
-
-```bash
-cd chart-library-skill
-python tests/test_all.py
-```
-
-37 种图表，每种使用原始数据及 3 组随机数据，共 148 次渲染。首次发布前已全部通过。
+Install or register the `chart-library-skill/` directory as the skill. Original source documents and historical comparison notes remain available; the v2 catalog and validation report describe current behavior.
