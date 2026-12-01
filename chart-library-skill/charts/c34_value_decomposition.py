@@ -18,6 +18,7 @@ Segment values normalized within the whole (sum ~100). Change badges: green
 pill for positive, red outline for negative.
 """
 import textwrap
+from chartlib.transforms import normalize_percent
 
 from matplotlib.patches import Rectangle, FancyBboxPatch
 
@@ -46,6 +47,7 @@ def render(data, theme=None, figsize=(12, 5.6), title=None, subtitle=None,
 
     allv = [num(s.get("value"), 0) for g in groups for s in g["segments"]]
     tot = sum(allv) or 1
+    shares = iter(normalize_percent(allv))
     x = 0.0
     bar_y, bar_h = 0.45, 0.30
     for g in groups:
@@ -56,12 +58,12 @@ def render(data, theme=None, figsize=(12, 5.6), title=None, subtitle=None,
         gx0 = x
         for k, s in enumerate(segs):
             v = num(s.get("value"), 0)
-            w = v / tot
+            w = next(shares) / 100
             shade = gc if k % 2 == 0 else _lighten(gc, 0.18)
             ax.add_patch(Rectangle((x, bar_y), w, bar_h, facecolor=shade,
                                    edgecolor=th["bg"], lw=0.8))
             if w > 0.035:
-                ax.text(x + w / 2, bar_y + bar_h / 2, f"{round(v)}%",
+                ax.text(x + w / 2, bar_y + bar_h / 2, f"{round(w * 100)}%",
                         ha="center", va="center", fontsize=th["font_note"],
                         fontweight="bold", color=_tc(shade))
             # segment label below, alternating heights

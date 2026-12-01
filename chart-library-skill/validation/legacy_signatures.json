@@ -1,0 +1,242 @@
+[
+  {
+    "chart_id": "c01_regional_growth_combo",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, show_tables=True, bar_width=0.32, value_decimals=1, table_columns=2, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, show_tables=True, bar_width=0.32, value_decimals=1, table_columns=2, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c02_ranked_dual_bar",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, row_height=0.42, source=None, show_legend=True, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, row_height=0.42, source=None, show_legend=True, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c03_stacked_pair",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, col_width=0.55, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, col_width=0.55, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c04_dark_range_table",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, row_height=0.52, source=None, definition_width=34, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, row_height=0.52, source=None, definition_width=34, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c05_waterfall_cagr",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, bar_width=0.62, source=None, rotate_labels=0, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, bar_width=0.62, source=None, rotate_labels=0, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c06_bubble_matrix",
+    "expected": "data, theme=None, figsize=(9.5, 6.2), title=None, subtitle=None, bands=True, size_scale=1.0, label_size=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(9.5, 6.2), title=None, subtitle=None, bands=True, size_scale=1.0, label_size=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c07_roadmap_matrix",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, wrap_width=30, source=None, column_colors=None, progress_arrow=False, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, wrap_width=30, source=None, column_colors=None, progress_arrow=False, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c08_dot_matrix",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c09_kpi_cards",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, body_width=40, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, body_width=40, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c10_value_chain_heatmap",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, wrap_width=16, show_legend=True, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, wrap_width=16, show_legend=True, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c11_kpi_icon_stats",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, note_width=26, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, note_width=26, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c12_before_after_bars",
+    "expected": "data, theme=None, figsize=(7.5, 3.4), title=None, subtitle=None, source=None, before_color=None, after_color=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(7.5, 3.4), title=None, subtitle=None, source=None, before_color=None, after_color=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c13_cohort_bars",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_width=0.55, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_width=0.55, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c14_donut_gauges",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, inner_ratio=0.58, caption_width=26, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, inner_ratio=0.58, caption_width=26, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c15_highlight_ranked_bars",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c16_diverging_dual_panel",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c17_adoption_matrix",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, chip_width=22, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, chip_width=22, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c18_maturity_stacked_bars",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_height=0.5, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_height=0.5, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c19_grouped_range_bars",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.4, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.4, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c20_today_future_flow",
+    "expected": "data, theme=None, figsize=(11, 5.2), title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(11, 5.2), title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c21_tech_stack_layers",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, layer_height=0.9, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, layer_height=0.9, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c22_booking_center_wide_table",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.46, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.46, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c23_flow_map",
+    "expected": "data, theme=None, figsize=(11.5, 6.5), title=None, subtitle=None, source=None, node_radius=4.2, **theme_overrides",
+    "actual": "data, theme=None, figsize=(11.5, 6.5), title=None, subtitle=None, source=None, node_radius=4.2, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c24_growth_decomposition",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_width=0.5, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_width=0.5, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c25_driver_tree",
+    "expected": "data, theme=None, figsize=(12.5, 6.5), title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(12.5, 6.5), title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c26_forecast_stacked_cagr",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=1.0, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=1.0, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c27_tsr_index_lines",
+    "expected": "data, theme=None, figsize=(12, 6.2), title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(12, 6.2), title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c28_battleground_matrix",
+    "expected": "data, theme=None, figsize=(12, 5.0), title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(12, 5.0), title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c29_diverging_sentiment_bars",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c30_grouped_period_bars",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_width=0.3, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, bar_width=0.3, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c31_category_heatmap",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, cell_pad=0.06, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, cell_pad=0.06, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c32_donut_matrix",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c33_value_multiples",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.5, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.5, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c34_value_decomposition",
+    "expected": "data, theme=None, figsize=(12, 5.6), title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(12, 5.6), title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c35_workflow_impact_table",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.7, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.7, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c36_stage_distribution",
+    "expected": "data, theme=None, figsize=(11, 5.4), title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(11, 5.4), title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c37_iceberg_challenges",
+    "expected": "data, theme=None, figsize=(12.5, 6.2), title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=(12.5, 6.2), title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c38_marimekko",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, panel_gap=0.06, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, panel_gap=0.06, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c39_small_multiples",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, **theme_overrides",
+    "status": "PASS"
+  },
+  {
+    "chart_id": "c40_dot_distribution",
+    "expected": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "actual": "data, theme=None, figsize=None, title=None, subtitle=None, source=None, row_height=0.42, **theme_overrides",
+    "status": "PASS"
+  }
+]

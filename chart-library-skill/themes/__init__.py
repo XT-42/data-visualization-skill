@@ -15,13 +15,16 @@ def get_theme(name="bcg_green", **overrides):
 
     Any keyword overrides are merged on top (e.g. green_dark="#005500").
     """
+    base = copy.deepcopy(_THEMES["bcg_green"])
+    for palette in _THEMES.values():
+        for key, value in palette.items():
+            base.setdefault(key, copy.deepcopy(value))
     if isinstance(name, dict):
-        base = copy.deepcopy(_THEMES["bcg_green"])
         base.update(name)
     else:
         if name not in _THEMES:
             raise KeyError(f"unknown theme '{name}', available: {list(_THEMES)}")
-        base = copy.deepcopy(_THEMES[name])
+        base.update(copy.deepcopy(_THEMES[name]))
     base.update(overrides)
     return base
 

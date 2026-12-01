@@ -1,0 +1,9 @@
+{
+  "_source": "Synthetic example created for v2 API validation; not transcribed report data.",
+  "columns": 2,
+  "bubble_threshold": 50,
+  "panels": [
+    {"title": "Synthetic segment A", "categories": ["2024", "2025", "2026"], "bars": [100, 120, 105], "bubbles": [55, 45, 65], "changes": ["+20%", "-12.5%"]},
+    {"title": "Synthetic segment B", "categories": ["2024", "2025", "2026"], "bars": [80, 90, 110], "bubbles": [40, 60, 70], "changes": ["+12.5%", "+22.2%"]}
+  ]
+}

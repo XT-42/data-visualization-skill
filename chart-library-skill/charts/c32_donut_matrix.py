@@ -67,7 +67,8 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
                 fontsize=th["font_tick"], fontweight="bold", color=th["text"])
         for j in range(nc):
             xc = label_w + (j + 0.5) * cw
-            v = min(max(num(vals[i][j], 0), 0), 100)
+            raw = num(vals[i][j])
+            v = min(max(raw, 0), 100) if raw is not None else 0
             tr = Affine2D().translate(-xc, -yc).scale(k, 1).translate(xc, yc) + ax.transData
             ax.add_patch(Ellipse((xc, yc), 2 * rx, 2 * ry, facecolor=track,
                                  edgecolor="none"))
@@ -77,7 +78,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
                                    edgecolor="none", transform=tr))
             ax.add_patch(Ellipse((xc, yc), 2 * rx * 0.58, 2 * ry * 0.58,
                                  facecolor=th["bg"], edgecolor="none"))
-            ax.text(xc, yc, f"{v:g}", ha="center", va="center",
+            ax.text(xc, yc, f"{v:g}" if raw is not None else "–", ha="center", va="center",
                     fontsize=th["font_note"], fontweight="bold", color=th["text"])
         if i < nr - 1:
             ax.plot([label_w, 1], [top - (i + 1) * rh, top - (i + 1) * rh],

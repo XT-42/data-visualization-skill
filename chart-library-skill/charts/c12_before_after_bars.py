@@ -51,10 +51,12 @@ def render(data, theme=None, figsize=(7.5, 3.4), title=None, subtitle=None,
         ax.text(0.0, y, str(row.get("label", "")), va="center",
                 fontsize=th["font_label"], fontweight="bold",
                 color=th["text"])
-        ax.add_patch(Rectangle((x0, y - bh / 2), max(v * scale, 0.004), bh,
-                               facecolor=c, edgecolor="none"))
+        if num(row.get('value')) is not None:
+            ax.add_patch(Rectangle((x0, y - bh / 2), v * scale, bh,
+                                   facecolor=c, edgecolor="none"))
         unit = row.get("unit", "")
-        ax.text(x0 + v * scale + 0.015, y, f"{v:g} {unit}".strip(),
+        label = f"{v:g} {unit}".strip() if num(row.get('value')) is not None else '–'
+        ax.text(x0 + v * scale + 0.015, y, label,
                 va="center", fontsize=th["font_value"] + 1,
                 fontweight="bold", color=th["text"])
 

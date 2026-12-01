@@ -431,8 +431,33 @@ def c37():
                         "highlight": random.random() > 0.5} for i in range(n)]}
 
 
+def c38():
+    return {'panels': [{'name': 'Synthetic panel', 'columns': [
+        {'label': f'Market {i+1}', 'total': random.randint(50, 1000),
+         'growth': random.uniform(-10, 20), 'segments': [
+             {'label': label, 'value': random.randint(1, 80), 'color': color}
+             for label, color in [('A', '#197A56'), ('B', '#21BF61'), ('C', '#A8F0B8')]]}
+        for i in range(random.randint(2, 6))]}]}
+
+
+def c39():
+    return {'panels': [{'title': f'Synthetic panel {i+1}',
+                        'categories': ['A', 'B', 'C'],
+                        'bars': [random.randint(20, 150) for _ in range(3)],
+                        'bubbles': [random.randint(10, 90) for _ in range(3)],
+                        'changes': ['+3%', '-2%']}
+                       for i in range(random.randint(1, 3))]}
+
+
+def c40():
+    return {'series': [{'name': 'A', 'color': '#197A56'}, {'name': 'B', 'color': '#21BF61'}],
+            'rows': [{'label': f'Synthetic item {i+1}', 'group': 'Group '+str(i//3+1),
+                      'values': {name: random.randint(0, 100) if random.random()>.15 else None for name in ['A', 'B']}}
+                     for i in range(random.randint(3, 10))]}
+
+
 GENERATORS = {f"c{i:02d}": fn for i, fn in enumerate(
     [c01, c02, c03, c04, c05, c06, c07, c08, c09, c10,
      c11, c12, c13, c14, c15, c16, c17, c18, c19, c20,
      c21, c22, c23, c24, c25, c26, c27, c28, c29, c30,
-     c31, c32, c33, c34, c35, c36, c37], start=1)}
+     c31, c32, c33, c34, c35, c36, c37, c38, c39, c40], start=1)}

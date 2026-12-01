@@ -54,11 +54,11 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
         y = n - 1 - i
         g = r.get("group")
         if g and g != prev_group:
-            ax.text(-0.02 * xmax, y + 0.45, g, ha="left", va="bottom",
+            ax.text(-0.02, y + 0.45, g, ha="right", va="bottom",
                     fontsize=th["font_note"], fontweight="bold",
                     color=th["text_muted"], transform=ax.get_yaxis_transform())
         prev_group = g or prev_group
-        ax.text(-0.01 * xmax, y, "\n".join(textwrap.wrap(r.get("label", ""), 34)),
+        ax.text(-0.01, y, "\n".join(textwrap.wrap(r.get("label", ""), 34)),
                 ha="right", va="center", fontsize=th["font_note"],
                 color=th["text"], transform=ax.get_yaxis_transform())
         ax.plot([0, xmax], [y, y], color=th["gray_c"], lw=0.5, zorder=0)
@@ -66,8 +66,8 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
             v = num(r.get("values", {}).get(s["name"]))
             if v is None:
                 continue
-            ax.add_patch(Circle((v, y), xmax * 0.012, facecolor=smap[s["name"]],
-                                edgecolor="white", lw=0.5, zorder=3))
+            ax.scatter([v], [y], s=42, color=smap[s["name"]],
+                       edgecolors="white", linewidths=0.5, zorder=3)
     # legend
     lx = 0.30
     for s in series:

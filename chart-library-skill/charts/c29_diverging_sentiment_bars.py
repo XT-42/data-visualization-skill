@@ -44,7 +44,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
     center = 0.42
     half = 0.26
     sum_x = 0.74
-    vmax = max([max(num(r.get("left"), 0), num(r.get("right"), 0))
+    vmax = max([max(abs(num(r.get("left"), 0)), abs(num(r.get("right"), 0)))
                 for r in rows] + [1])
     scale = half / vmax
     bh = 0.30
@@ -65,14 +65,14 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
         prev_group = g
         ax.text(name_x, y, r.get("label", ""), va="center",
                 fontsize=th["font_label"], color=th["text"])
-        lv, rv = num(r.get("left"), 0), num(r.get("right"), 0)
+        lv, rv = abs(num(r.get("left"), 0)), num(r.get("right"), 0)
         ax.add_patch(Rectangle((center - lv * scale, y - bh / 2), lv * scale,
                                bh, facecolor=lc, edgecolor="none"))
         ax.add_patch(Rectangle((center, y - bh / 2), rv * scale, bh,
                                facecolor=rc, edgecolor="none"))
-        ax.text(center - lv * scale - 0.01, y, f"{lv:g}", ha="right",
+        ax.text(center - lv * scale - 0.01, y, f"{lv:g}" if num(r.get('left')) is not None else '–', ha="right",
                 va="center", fontsize=th["font_tick"], color=th["text"])
-        ax.text(center + rv * scale + 0.01, y, f"{rv:g}", ha="left",
+        ax.text(center + rv * scale + 0.01, y, f"{rv:g}" if num(r.get('right')) is not None else '–', ha="left",
                 va="center", fontsize=th["font_tick"], color=th["text"])
 
     # summary blocks

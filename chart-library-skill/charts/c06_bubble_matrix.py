@@ -20,6 +20,7 @@ Data schema:
 size > 0 required for log scaling; non-positive/NaN sizes get minimum radius.
 """
 import math
+from chartlib.transforms import bubble_area
 
 import matplotlib.pyplot as plt
 
@@ -83,8 +84,7 @@ def render(data, theme=None, figsize=(9.5, 6.2), title=None, subtitle=None,
     sizes, radii_pt = [], []
     for p in pts:
         v = num(p.get("size"))
-        a = (357 * math.log10(v) + 618) * k if v and v > 0 else 120 * k
-        a = max(a, 90 * k)
+        a = bubble_area(v) * k
         sizes.append(a)
         radii_pt.append(math.sqrt(a / math.pi))
 

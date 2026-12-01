@@ -19,6 +19,7 @@ Negative contributions render downward (gray with dark edge).
 None/NaN values are treated as 0 and labeled '-'.
 """
 from matplotlib.patches import Rectangle
+from chartlib.transforms import cumulative_bounds
 
 from ._common import (load_data, resolve_theme, new_fig, clean_ax, num,
                       fmt_pct, title_block)
@@ -45,8 +46,12 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
     dec = d.get("value_decimals", 2)
 
     cum, tops = 0.0, []
-    ymax = max(total, sum(v for v in vals if v > 0)) * 1.15 or 1
-    ymin = min(0, min((cum + min(v, 0) for v in vals), default=0))
+    if not vals:
+        raise ValueError("items must contain at least one contribution")
+    starts, ends = cumulative_bounds(vals)
+    running = [0.0] + ends
+    ymax = max([0, total] + running) * 1.15 or 1
+    ymin = min([0, total] + running)
     ax.set_xlim(-2.0, n - 0.4)
     ax.set_ylim(min(ymin * 1.1, -0.05 * ymax), ymax)
 

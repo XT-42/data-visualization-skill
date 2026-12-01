@@ -1,0 +1,8 @@
+{
+  "_source": "Synthetic example created for v2 API validation; not transcribed report data.",
+  "panels": [{"name": "Synthetic exports", "columns": [
+    {"label": "Market A", "total": 120, "growth": 8, "segments": [{"label": "Partner A", "value": 25, "color": "#061F79"}, {"label": "Partner B", "value": 75, "color": "#9C217D"}]},
+    {"label": "Market B", "total": 80, "growth": -3, "segments": [{"label": "Partner A", "value": 40, "color": "#061F79"}, {"label": "Partner B", "value": 60, "color": "#9C217D"}]}
+  ]}],
+  "segment_order": ["Partner A", "Partner B"]
+}

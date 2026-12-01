@@ -16,6 +16,7 @@ Data schema:
 Values normalized to 100 per group; None/NaN -> 0.
 """
 import textwrap
+from chartlib.transforms import normalize_percent
 
 from matplotlib.patches import Rectangle
 
@@ -52,8 +53,8 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
         ax.text(0.0, y, g["name"], va="center", fontsize=th["font_label"] + 1,
                 fontweight="bold", color=th["text"])
         segs = g["segments"]
-        vals = [max(num(s.get("value"), 0), 0) for s in segs]
-        tot = sum(vals) or 1
+        vals = normalize_percent([s.get("value") for s in segs])
+        tot = 100
         cx = x0
         for si, (s, v) in enumerate(zip(segs, vals)):
             w = (x1 - x0) * v / tot

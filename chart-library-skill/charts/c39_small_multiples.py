@@ -21,7 +21,7 @@ Data schema:
 """
 import math
 
-from matplotlib.patches import Circle
+from matplotlib.patches import Circle, Rectangle
 
 from ._common import load_data, resolve_theme, new_fig, num, title_block
 
@@ -49,7 +49,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
     for pi, p in enumerate(panels):
         cx, cy = pi % ncol, pi // ncol
         ax = fig.add_axes([0.06 + cx * pw, 0.08 + (nrow - 1 - cy) * ph,
-                           pw - 0.04, ph - 0.06])
+                           pw * 0.90, ph * 0.90])
         cats = p.get("categories", [])
         bars = p.get("bars", [])
         n = len(cats)
@@ -80,7 +80,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
             by = vmax * 0.92
             ok = bb >= thr
             col = th["green"] if ok else th["gray_a"]
-            ax.add_patch(Circle((j, by), vmax * 0.06, facecolor=col, edgecolor="none"))
+            ax.scatter([j], [by], s=500, color=col, edgecolors="none", zorder=3)
             ax.text(j, by, f"{bb:g}", ha="center", va="center",
                     fontsize=th["font_note"] - 1.5, fontweight="bold",
                     color="white" if ok else th["text"])

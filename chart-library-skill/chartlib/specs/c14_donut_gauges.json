@@ -1,0 +1,268 @@
+{
+  "id": "c14_donut_gauges",
+  "aliases": [
+    "c14"
+  ],
+  "module": "c14_donut_gauges",
+  "kind": "statistical",
+  "schema_version": "2.0.0",
+  "description": "C14 — Donut progress gauges (Retail Predictions poster, panel 04).",
+  "default_theme": "bcg_retail",
+  "data_schema": {
+    "type": "object",
+    "properties": {
+      "_source": {
+        "type": "string",
+        "examples": [
+          "BCG 2026 Retail Predictions infographic, panel 04; figures from 2025 Adobe survey (77%) and Pew Research Center July 2025 (64%), public."
+        ]
+      },
+      "gauges": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100,
+              "examples": [
+                77
+              ]
+            },
+            "label": {
+              "type": "string",
+              "examples": [
+                "Share of American ChatGPT users who treat the tool as a search engine"
+              ]
+            },
+            "color": {
+              "type": "string",
+              "examples": [
+                "#21BF61"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      }
+    },
+    "additionalProperties": true,
+    "required": [
+      "gauges"
+    ]
+  },
+  "style": {
+    "green_dark": "#197A56",
+    "green_bright": "#21BF61",
+    "green_neon": "#7EF473",
+    "green_pale": "#A8F0B8",
+    "green_ink": "#0E3E1B",
+    "gray_100": "#F2F2F2",
+    "gray_200": "#D4D4D4",
+    "gray_300": "#B1B1B1",
+    "gray_500": "#7A7A7A",
+    "gray_700": "#535353",
+    "gray_900": "#323232",
+    "bg_dark": "#2B2D30",
+    "bg_card": "#F8F8F8",
+    "bg": "#FFFFFF",
+    "text": "#1A1A1A",
+    "text_muted": "#535353",
+    "text_on_dark": "#FFFFFF",
+    "grid": "#D4D4D4",
+    "series": [
+      "#197A56",
+      "#21BF61",
+      "#7EF473",
+      "#A8F0B8",
+      "#0E3E1B",
+      "#7A7A7A",
+      "#B1B1B1"
+    ],
+    "gray_ramp": [
+      "#323232",
+      "#535353",
+      "#7A7A7A",
+      "#B1B1B1",
+      "#D4D4D4"
+    ],
+    "negative": "#B1B1B1",
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Microsoft YaHei",
+      "DejaVu Sans"
+    ],
+    "font_title": 15,
+    "font_subtitle": 10.5,
+    "font_label": 9,
+    "font_tick": 8.5,
+    "font_value": 9,
+    "font_note": 7.5,
+    "dpi": 200,
+    "title_weight": "bold",
+    "value_weight": "bold",
+    "connector_style": [
+      0,
+      [
+        3,
+        2
+      ]
+    ],
+    "connector_color": "#7A7A7A",
+    "connector_width": 0.8,
+    "retail_dark": "#287540",
+    "card_bg": "#DCF9E3",
+    "coral": "#F48067",
+    "coral_light": "#F7A491",
+    "orange": "#FFB66C",
+    "yellow_light": "#FFE68F",
+    "yellow": "#FFCF24",
+    "blue": "#0977D7",
+    "blue_light": "#76B9F4",
+    "purple": "#A97CDD",
+    "warm_gray": "#DFD7CD",
+    "warm_gray_2": "#E8DBD3",
+    "track": "#E5E5E5",
+    "icon_black": "#0B0A08",
+    "ink": "#002C12",
+    "mint": "#06E1AC",
+    "mint_pale": "#D4FDF3",
+    "teal": "#1CA8AE",
+    "indigo": "#4A53BB",
+    "cgf_green": "#23BE61",
+    "warm_white": "#F2EEEA",
+    "sand": "#E1D7CC",
+    "neon": "#96F877",
+    "pay_ink": "#0C2B15",
+    "pay_teal": "#038C8C",
+    "pay_amber": "#E8AB00",
+    "pay_indigo": "#454AC1",
+    "pay_green": "#08722E",
+    "pay_mint": "#00E2AD",
+    "pay_brown": "#843B09",
+    "pay_olive": "#A08307",
+    "pale_1": "#D6F6DE",
+    "pale_2": "#85DDA8",
+    "pale_3": "#E3FDDB",
+    "green_ink2": "#0E3E1B",
+    "red": "#D82216",
+    "tan": "#C4B5A4",
+    "tan_dark": "#AB947E",
+    "tan_deep": "#856E57",
+    "pale_green": "#A8F0B8",
+    "pale_green2": "#D3F8DC",
+    "mint_mid": "#7BDDAB",
+    "pale_coral": "#FCE1DC",
+    "warm_gray1": "#F0EDE8",
+    "warm_gray2": "#E7E1DA",
+    "warm_gray3": "#DFD7CD",
+    "navy": "#0D2156",
+    "navy2": "#173F7B",
+    "cyan": "#00B7F1",
+    "lightblue": "#9CDCF9",
+    "purple_mid": "#9C6C94",
+    "purple_light": "#C5A7C1",
+    "purple_pale": "#D0BDCD",
+    "trade_us": "#061F79",
+    "trade_blue": "#2251FF",
+    "trade_cyan": "#00A9F4",
+    "trade_teal": "#20E9DA",
+    "trade_asean": "#14B8AB",
+    "trade_china": "#9C217D",
+    "trade_gray": "#B3B3B3",
+    "green": "#62B776",
+    "deepblue": "#0A466C",
+    "gray_a": "#BCBEC0",
+    "gray_b": "#D1D3D4",
+    "gray_c": "#E6E7E8",
+    "gray_d": "#F2F2F2",
+    "theme": "bcg_retail",
+    "inner_ratio": 0.58,
+    "caption_width": 26
+  },
+  "parameters": {
+    "theme": {
+      "default": null,
+      "description": "注册主题名称或主题 token 字典；各 renderer 使用其支持的 token"
+    },
+    "figsize": {
+      "default": null,
+      "description": "静态图尺寸 [宽, 高]，单位英寸；Excel/HTML 使用自身布局"
+    },
+    "title": {
+      "default": null,
+      "description": "标题；Excel 绑定参数单元格"
+    },
+    "subtitle": {
+      "default": null,
+      "description": "副标题；特殊布局可能简化"
+    },
+    "source": {
+      "default": null,
+      "description": "来源注释"
+    },
+    "inner_ratio": {
+      "default": 0.58,
+      "description": "保留的独立 Matplotlib 参数；含义见原接口说明，其他 renderer 按能力支持"
+    },
+    "caption_width": {
+      "default": 26,
+      "description": "保留的独立 Matplotlib 参数；含义见原接口说明，其他 renderer 按能力支持"
+    }
+  },
+  "example": "examples/c14.json",
+  "capabilities": {
+    "xlsx": {
+      "level": "native",
+      "kind": "chart",
+      "limitations": [
+        "Custom annotations/layout may be approximated; see recorded per-chart warnings",
+        "WPS client rendering and dynamic-name behavior are unverified",
+        "Information-layout presentation rows require regeneration for structural changes"
+      ],
+      "support": "native",
+      "verification": {
+        "original_export": "passed",
+        "excel_open_recalculate": "passed (Excel 16.0)",
+        "wps": "not-tested",
+        "dynamic_growth": "subset client test; per-chart OOXML checks"
+      }
+    },
+    "png": {
+      "level": "native",
+      "support": "native",
+      "verification": {
+        "original_export": "passed"
+      }
+    },
+    "svg": {
+      "level": "native",
+      "text_editable": true,
+      "support": "native",
+      "verification": {
+        "original_export": "passed"
+      }
+    },
+    "html": {
+      "level": "native",
+      "kind": "plotly-and-tables",
+      "support": "native",
+      "verification": {
+        "original_export": "passed",
+        "browser_interaction": "not-tested; local preview blocked"
+      }
+    }
+  },
+  "data_contract": {
+    "missing": "nullable metrics remain gaps; per-chart nonnegative normalization is explicit",
+    "units": "Original example units; percent-points and ratios are not interchangeable",
+    "default_excel_capacity": 10000
+  },
+  "legacy_docstring": "C14 — Donut progress gauges (Retail Predictions poster, panel 04).\n\nRow of N ring gauges: colored arc = percentage, light track = remainder,\nbig percentage in the center, wrapped caption below.\n\nData schema:\n{\n  \"gauges\": [\n    {\"value\": 77, \"label\": \"Share of American ChatGPT users ...\",\n     \"color\": \"#21BF61\"},\n    {\"value\": 64, \"label\": \"Share of US shoppers ...\", \"color\": \"#0977D7\"}\n  ]\n}\nValues clamped to 0-100; missing values display a dash. Colors cycle through\n[green_bright, blue, coral, purple, orange] unless specified per gauge."
+}

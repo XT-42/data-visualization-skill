@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from charts import CHARTS
-from charts._common import save
+from chartlib import render
 
 TITLES = {
     "c01_regional_growth_combo": ("Financial Wealth Rose 10.7% Globally, with Wide Variation Across Regions", "Exhibit 1"),
@@ -51,7 +51,6 @@ TITLES = {
     "c36_stage_distribution": ("Efficient Prioritization Enables Faster Deployment", "AI Value Gap · Ex 8"),
     "c37_iceberg_challenges": ("Most AI Roadblocks Involve People, Organization & Processes", "AI Value Gap · Ex 10"),
 }
-SOURCE = "Source: BCG Global Wealth Report 2026 / 2026 Retail Predictions (example data); template: chart-library-skill."
 
 
 def main():
@@ -61,10 +60,11 @@ def main():
         with open(os.path.join(ROOT, "examples", cid.split("_")[0] + ".json"),
                   encoding="utf-8") as f:
             data = json.load(f)
-        title, subtitle = TITLES[cid]
-        fig = mod.render(data, title=title, subtitle=subtitle, source=SOURCE)
-        paths = save(fig, os.path.join(out, cid))
-        print("OK", cid, "->", ", ".join(os.path.basename(p) for p in paths))
+        title, subtitle = TITLES.get(cid, (cid.replace('_', ' '), 'Synthetic example'))
+        for fmt in ('png', 'svg'):
+            render(cid, data, output=fmt, path=os.path.join(out, cid+'.'+fmt),
+                   style={'title':title, 'subtitle':subtitle, 'dpi':160})
+        print('OK', cid, flush=True)
 
 
 if __name__ == "__main__":

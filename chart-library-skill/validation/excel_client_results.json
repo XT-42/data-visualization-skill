@@ -1,0 +1,402 @@
+[
+  {
+    "file": "c01_regional_growth_combo.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 2,
+    "series": 4,
+    "expected_charts": 2,
+    "expected_series": 4,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c02_ranked_dual_bar.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c03_stacked_pair.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 2,
+    "series": 12,
+    "expected_charts": 2,
+    "expected_series": 12,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c04_dark_range_table.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c05_waterfall_cagr.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 6,
+    "expected_charts": 1,
+    "expected_series": 6,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c06_bubble_matrix.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c07_roadmap_matrix.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c08_dot_matrix.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c09_kpi_cards.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c10_value_chain_heatmap.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c11_kpi_icon_stats.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c12_before_after_bars.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c13_cohort_bars.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c14_donut_gauges.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 2,
+    "series": 2,
+    "expected_charts": 2,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c15_highlight_ranked_bars.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c16_diverging_dual_panel.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 2,
+    "series": 2,
+    "expected_charts": 2,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c17_adoption_matrix.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c18_maturity_stacked_bars.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 3,
+    "expected_charts": 1,
+    "expected_series": 3,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c19_grouped_range_bars.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c20_today_future_flow.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c21_tech_stack_layers.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c22_booking_center_wide_table.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c23_flow_map.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c24_growth_decomposition.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 4,
+    "expected_charts": 1,
+    "expected_series": 4,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c25_driver_tree.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c26_forecast_stacked_cagr.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 6,
+    "series": 12,
+    "expected_charts": 6,
+    "expected_series": 12,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c27_tsr_index_lines.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 10,
+    "expected_charts": 1,
+    "expected_series": 10,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c28_battleground_matrix.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c29_diverging_sentiment_bars.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c30_grouped_period_bars.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c31_category_heatmap.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 0,
+    "series": 0,
+    "expected_charts": 0,
+    "expected_series": 0,
+    "note": "Worksheet approximation"
+  },
+  {
+    "file": "c32_donut_matrix.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 44,
+    "series": 44,
+    "expected_charts": 44,
+    "expected_series": 44,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c33_value_multiples.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c34_value_decomposition.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c35_workflow_impact_table.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 2,
+    "series": 3,
+    "expected_charts": 2,
+    "expected_series": 3,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c36_stage_distribution.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c37_iceberg_challenges.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 1,
+    "expected_charts": 1,
+    "expected_series": 1,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c38_marimekko.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c39_small_multiples.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 2,
+    "series": 2,
+    "expected_charts": 2,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  },
+  {
+    "file": "c40_dot_distribution.xlsx",
+    "status": "PASS",
+    "client": "Excel 16.0",
+    "charts": 1,
+    "series": 2,
+    "expected_charts": 1,
+    "expected_series": 2,
+    "note": "Opened and recalculated; chart and series counts retained"
+  }
+]

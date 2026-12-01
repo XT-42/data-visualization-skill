@@ -21,6 +21,7 @@ Data schema:
 Values are normalized to 100% per column; None/NaN treated as 0.
 """
 import matplotlib.pyplot as plt
+from chartlib.transforms import normalize_percent
 from matplotlib.patches import Rectangle
 
 from ._common import (load_data, resolve_theme, new_fig, clean_ax, num,
@@ -71,7 +72,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
 
     for pi, p in enumerate(panels):
         ax = fig.add_axes([0.05 + pi * (0.92 / np_), 0.08,
-                           0.92 / np_ - 0.04, 0.76])
+                           (0.92 / np_) * 0.90, 0.76])
         clean_ax(ax)
         segs = p["segments"]
         years = p.get("years", ["A", "B"])
@@ -82,9 +83,7 @@ def render(data, theme=None, figsize=None, title=None, subtitle=None,
 
         cum_tops = []   # per column: cumulative boundary list
         for ci, x in enumerate(xs):
-            vals = [max(num(s["values"][ci], 0), 0) for s in segs]
-            tot = sum(vals) or 1
-            vals = [v / tot * 100 for v in vals]
+            vals = normalize_percent([s["values"][ci] for s in segs])
             cum, tops = 0.0, []
             for si, v in enumerate(vals):
                 ax.add_patch(Rectangle((x - col_width / 2, cum), col_width, v,

@@ -1,140 +1,105 @@
-# chart-library-skill
+# chart-library-skill · v2.0.0
 
-BCG-style parameterized chart library · BCG 风格参数化图表库
+40 consulting chart templates with editable Excel, Python, PNG, SVG and offline HTML. This is an incremental extension of the original library: existing module signatures and Figure-returning calls remain available. The original 37 sample datasets retain their source attribution; c38–c40 use explicitly synthetic examples.
 
-37 chart templates reverse-engineered from seven BCG publications: *Global Wealth
-Report 2025 & 2026*, *2026 Retail Predictions*, *AI in CPG & Retail* (CGF x BCG),
-*Global Payments Report 2026*, *Global Consumer Radar*, and *The Widening AI
-Value Gap / Build for the Future 2025*. Colors were extracted **exactly** from
-the PDFs' vector fill data; geometry (bubble radii, dot diameters, bar scales,
-line paths, heatmap cells) was calibrated against the original vector shapes.
-Data and style are fully decoupled — feed any new data and get a
-publication-style chart.
+[中文说明](README.zh-CN.md) · [40-chart catalog, screenshots, schemas and parameters](catalog.md) · [Migration](MIGRATION.md) · [Validation](validation/REPORT.md) · [Architecture](ARCHITECTURE.md)
 
-从 BCG《Global Wealth Report 2025/2026》《2026 Retail Predictions》《AI in CPG &
-Retail》(CGF×BCG)《Global Payments Report 2026》《Global Consumer Radar》《The
-Widening AI Value Gap / Build for the Future 2025》七份报告复刻的 37 种参数化图表
-模板。配色从 PDF 矢量数据精确提取，气泡/圆点/条形/折线/热力格几何按原图标定。数据与
-样式彻底解耦，换任意新数据即可出图。可被 Claude / Codex / DeepSeek / WorkBuddy /
-千问办公等 agent 作为 Skill 调用。
+## Install
 
-## Charts 图表一览
-
-| ID | Type 类型 | Original 原图 |
-|---|---|---|
-| c01 | Regional growth combo 区域增长组合图 | Exhibit 1, p5 |
-| c02 | Ranked dual-year bars 排名双年份条形图 | Exhibit 2, p6 |
-| c03 | Paired 100% stacked columns 双面板堆叠柱 | Exhibit 3, p7 |
-| c04 | Dark range-bar table 深色区间条形表 | sidebar, p8 |
-| c05 | Growth waterfall + CAGR 增长贡献瀑布图 | Exhibit 4, p12 |
-| c06 | Bubble opportunity matrix 气泡机会矩阵 | Exhibit 5, p13 |
-| c07 | Roadmap matrix 路线图矩阵 | Exhibit 6, p14 |
-| c08 | Dot-size matrix table 圆点矩阵表 | Exhibit 7, p17 |
-| c09 | KPI cards infographic KPI卡片信息图 | Exhibit 9, p18/21 |
-| c10 | Value-chain heatmap 价值链热力矩阵 | Exhibit 10, p22 |
-| c11 | KPI icon stat cards KPI图标统计卡 | Retail Predictions 01 |
-| c12 | Before/after bars 前后对比比例条 | Retail Predictions 02 |
-| c13 | Cohort vertical bars 单色竖条形图 | Retail Predictions 03 |
-| c14 | Donut gauges 环形进度仪表 | Retail Predictions 04 |
-| c15 | Top-highlight ranked bars 高亮排名横条 | Retail Predictions 05 |
-| c16 | Diverging dual panel 发散双面板 | Retail Predictions 06 |
-| c17 | AI adoption matrix AI采纳矩阵 | AI in CPG & Retail Ex1 |
-| c18 | Maturity stacked bars 成熟度堆叠条 | AI in CPG & Retail Ex2 |
-| c19 | Grouped range bars 分组区间条 | AI in CPG & Retail Ex3 |
-| c20 | Today-future flow 流程对比 | AI in CPG & Retail Ex6 |
-| c21 | Tech stack layers 技术栈分层 | AI in CPG & Retail Ex7 |
-| c22 | Booking-center wide table 宽表 | Global Wealth 2025 Ex2 |
-| c23 | Capital flow map 流向地图 | Global Wealth 2025 Ex3 |
-| c24 | Growth decomposition 增长分解 | Global Wealth 2025 Ex4/5 |
-| c25 | Driver tree 驱动树 | Global Wealth 2025 Ex6 |
-| c26 | Forecast stacked + CAGR 预测图 | Global Payments 2026 Ex1 |
-| c27 | TSR index lines 指数对标 | Global Payments 2026 Ex3 |
-| c28 | Battleground matrix 战场矩阵 | Global Payments 2026 Ex5 |
-| c29 | Diverging sentiment bars 发散情绪条 | Consumer Radar p2/p3 |
-| c30 | Grouped period bars 多期分组柱 | Consumer Radar p4/p7 |
-| c31 | Category heatmap 品类热力矩阵 | Consumer Radar p5 |
-| c32 | Donut matrix 环形矩阵 | Consumer Radar p8 |
-| c33 | Value multiples 价值倍数条 | AI Value Gap Ex1 |
-| c34 | Value decomposition 价值分解 | AI Value Gap Ex3 |
-| c35 | Workflow impact table 工作流表 | AI Value Gap Ex4 |
-| c36 | Stage distribution 阶段分布 | AI Value Gap Ex8 |
-| c37 | Iceberg + challenges 冰山+挑战 | AI Value Gap Ex10 |
-
-Themes 主题: `bcg_green` (default) · `bcg_dark` · `bcg_retail` (C11–C16) ·
-`bcg_cgf` (C17–C21) · `bcg_payments` (C26–C28) · `bcg_consumer` (C29–C37,
-coral/red/tan/green).
-
-See `catalog.md` for thumbnails, schemas and parameters.
-缩略图、数据 schema 与参数说明见 `catalog.md`。
-
-## Install 安装
+Use Python 3.10 or newer and run from this directory:
 
 ```bash
-pip install -r requirements.txt   # matplotlib, numpy, pandas
+python -m pip install -e .
+python -m pip install -e ".[data,html,dev]"
 ```
 
-Python ≥ 3.9. No browser / network needed at render time.
-渲染无需浏览器与网络。
+Core dependencies: Matplotlib, NumPy, openpyxl, Pillow and jsonschema. Optional: pandas for DataFrames, Plotly for interactive charts, pytest for tests. Alternatively install the separate `requirements.txt`, `requirements-data.txt`, `requirements-html.txt` and `requirements-dev.txt` files. Excel uses **openpyxl only** because the workflow needs both creating workbooks and reading edited workbooks. Excel/WPS need not be installed to generate files.
 
-## Quick start 快速开始
+## Export the same data
 
 ```python
-import sys, json
-sys.path.insert(0, ".")            # skill root
+from chartlib import render
+
+data = {"items": [{"label": "Alpha", "value": 12}, {"label": "Beta", "value": 18}]}
+render("c13", data, path="out/chart.xlsx")  # Excel is the default
+render("c13", data, output="png", path="out/chart.png", style={"dpi": 200})
+render("c13", data, output="svg", path="out/chart.svg")
+render("c13", data, output="html", path="out/chart.html", offline=True)
+```
+
+Inputs: dict, JSON string/file, DataFrame, CSV or `.xlsx`. Tabular inputs require an explicit mapping so the library does not guess metrics or units:
+
+```python
+render("c13", "sales.xlsx", mapping={
+    "sheet": "Sales", "items": {"label": "Team", "value": "Revenue"}
+}, path="out/sales.xlsx")
+```
+
+Nested datasets use `mapping.tables` or `group_by`/`children`; see [INPUTS.md](INPUTS.md). Input files are never overwritten. Formula input cells require saved calculation results from Excel; the library cannot calculate arbitrary Excel formulas.
+
+## Editable Excel and multiple charts
+
+```python
+from chartlib import ChartRequest, render_workbook, refresh_workbook
+
+render_workbook([
+    ChartRequest("c13", data, style={"title": "Revenue"}),
+    ChartRequest("c05", data, style={"title": "Contribution"}),
+], "out/dashboard.xlsx", capacity=1000)
+refresh_workbook("out/dashboard-edited.xlsx", "out/dashboard-refreshed.xlsx")
+```
+
+Sheets: `数据` (data), `图表` (charts), `说明` (instructions), `参数` (parameters). Extra fact tables use `数据_02`, etc. Header comments include type hints/examples. Edit raw columns; derived columns contain formulas. Native series reference dynamic named ranges with a default capacity of 10,000 rows. Append contiguous rows and fill the raw key column; avoid blank separator rows. Derived columns are prefilled to capacity. The Excel Table records the initial range; **dynamic names drive chart expansion independently of that initial Table extent**.
+
+Information layouts use editable linked worksheet cells. Their presentation row count does not expand automatically. Adding/removing structural rows, sections, nodes or series requires regeneration from updated JSON/CSV/Excel input. `refresh_workbook` supports mapped value/text edits and parameter edits, and explicitly rejects unsupported structural changes or unmapped edits. Titles update through linked parameter cells; other style changes need refresh. Keep the hidden `_chartlib_meta` sheet for round trips.
+
+Grades are per chart: `native`, `approximated/chart`, `approximated/worksheet`. Complex maps, arrows and decorations use editable approximations; none of the current 40 Excel outputs requires a screenshot-only representation. `fallback="error"` refuses approximations before replacing an existing file. Consult the catalog for each alternative and its limits.
+
+## Command line
+
+```bash
+python -m chartlib render --chart c13 --data sales.xlsx --mapping mapping.json --out out/chart.xlsx
+python -m chartlib render --chart c05 --data examples/c05.json --out out/chart.svg
+python -m chartlib render --chart c06 --data examples/c06.json --out out/chart.html --offline
+python -m chartlib refresh --data out/edited.xlsx --out out/refreshed.xlsx
+```
+
+The installed `chartlib` command is equivalent. Subcommand `--help` lists the options.
+
+## Existing calls and themes
+
+```python
 from charts import render_chart
 from charts._common import save
-
-data = json.load(open("examples/c05.json", encoding="utf-8"))
-fig = render_chart("c05_waterfall_cagr", data,
-                   title="My Growth Decomposition",
-                   subtitle="Exhibit A",
-                   source="Source: my data")
-save(fig, "out/waterfall", formats=("png", "svg"))
+fig = render_chart("c05", {"items": [{"label": "A", "value": 5}]},
+                   title="Contribution", theme="bcg_green")
+save(fig, "out/legacy", formats=("png", "svg"))
 ```
 
-Use your own data 换成自己的数据:
+Module `render(...)`, aliases and Figure returns are retained. New `chartlib.render(...)` is a separate file API returning `RenderResult`. Numerical/layout corrections and the minimum Python version are explained in [MIGRATION.md](MIGRATION.md).
 
-```python
-import pandas as pd
-from charts._common import df_to_records
-df = pd.read_csv("my_contributions.csv")   # columns: label, value, cagr
-fig = render_chart("c05", {"items": df_to_records(df), "total_label": "Total"})
-```
+Themes: `bcg_green`, `bcg_dark`, `bcg_retail`, `bcg_cgf`, `bcg_payments`, `bcg_consumer`, `mckinsey`. For Chinese set `style={"font_family": ["Microsoft YaHei", "Noto Sans CJK SC", "DejaVu Sans"]}` and install a matching font. PNG supports `dpi`; SVG retains editable `<text>` nodes, requiring the destination font. `figsize` uses inches and controls PNG/SVG; Excel and HTML use their own layouts. Static exports over 40 megapixels are explicitly rejected with alternatives.
 
-Theme overrides 样式覆盖:
+HTML embeds scripts and data in one file, with no CDN dependency. Numeric charts offer Plotly hover, zoom and legend controls; information layouts offer searchable/expandable tables. Custom geometry is simplified with warnings. In v2, `offline=False` also emits a self-contained file. Plotly HTML is several MB per file.
 
-```python
-fig = render_chart("c02", data, theme="bcg_dark")
-fig = render_chart("c06", data, green_dark="#005577", font_title=18)
-```
-
-## For agents (Claude / Codex / DeepSeek / WorkBuddy / QwenWork)
-
-Read `SKILL.md` — it contains the chart-selection guide and the exact
-calling workflow. Point your harness's skill loader at this directory.
-
-agent 调用：读取 `SKILL.md`（含选图指南与调用流程），将本目录注册为 skill 即可。
-
-## Tests 测试
+## Verify and extend
 
 ```bash
-python tests/test_all.py    # 37 charts x (original + 3 random datasets)
-python scripts/render_examples.py   # regenerate examples/output/
+python -m pytest tests/test_core.py tests/test_excel_backend.py tests/test_html_backend.py tests/test_legacy_regressions.py tests/test_public_api.py tests/test_review_regressions.py -q
+python tests/test_all.py
+python scripts/validate_formats.py --out tests/artifacts/formats
+python scripts/validate_boundaries.py --out tests/artifacts/boundaries
+python scripts/build_catalog.py
 ```
 
-## Notes & assumptions 说明与假设
+All 40 charts have original-example checks in four formats. Boundary cases include random data, one row, nulls, 128 rows/panels, extremes and long Chinese labels; empty and nonfinite inputs are expected errors. [Validation](validation/REPORT.md) records actual results and unverified WPS/browser behavior. File generation does not establish pixel-level equivalence.
 
-- Font: the PDF's proprietary *Henderson BCG Sans* is replaced by
-  Arial/Helvetica (documented assumption). 中文回退 Microsoft YaHei。
-- C01's world-map silhouette is replaced by a plain light band.
-- C06 bubble sizes for 10 countries are exact (Exhibit 4); the other 10
-  are estimates from vector radii (marked in `examples/c06.json`).
-- Copyright: only chart FORM and visual style are replicated. Example
-  figures are public report data with attribution; strategic framework
-  texts (c07/c09/c10/c04 definitions) are genericized rewrites.
-  仅复刻图表形式；数值示例标注来源，框架文字已通用化改写。
+## FAQ
 
-## License
+- **Editable Excel?** Native and approximated chart objects retain editable series; infographic layouts use linked cells. Check the chart grade.
+- **Additional rows?** Contiguous native chart data expands within capacity; infographic presentation layouts and structural changes need regeneration.
+- **Missing numbers?** Nullable metrics remain missing. Composition operators explicitly treat missing/nonpositive contributions as zero weight. Units are never inferred or converted.
+- **WPS compatibility?** Standard OOXML, no macros or external data links. WPS rendering/dynamic names require acceptance checks on the installed version; no WPS certification is claimed.
+- **Add a chart or format?** Add its spec/semantic adapter and Matplotlib module, reusing the renderers. Add a renderer for a new output family. See the architecture guide.
 
-MIT (template code). See `LICENSE`. Sample data remains attributed to
-BCG Global Wealth Report 2026.
+Code license: [LICENSE](LICENSE). Original example data and publication names retain source attribution. The library is not affiliated with the report publishers.
