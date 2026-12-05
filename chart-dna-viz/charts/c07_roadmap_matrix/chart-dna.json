@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0.0",
+  "chart_id": "c07_roadmap_matrix",
+  "chart_name": "Roadmap matrix",
+  "source": {
+    "file_name": "复杂组合图表、增长贡献分析.pdf",
+    "file_hash": null,
+    "page_number": 14,
+    "source_url": null,
+    "bounding_box": null,
+    "extraction_method": "hybrid",
+    "_prov": "observed",
+    "_basis": "vector fills + text + rendered crop"
+  },
+  "semantic_intent": {
+    "purpose": "层级",
+    "family": "hierarchy+plan",
+    "scenarios": "consulting report data visualization",
+    "selection_condition": "match data shape to data_contract",
+    "_prov": "derived"
+  },
+  "data_contract": {
+    "fields_shape": {
+      "_source": "str",
+      "stages": [
+        "str"
+      ],
+      "rows": [
+        {
+          "capability": "str",
+          "cells": [
+            [
+              "str"
+            ]
+          ]
+        }
+      ]
+    },
+    "_prov": "derived",
+    "_basis": "inferred from validated example data structure",
+    "null_rule": "None/NaN skipped or shown as dash",
+    "negative_rule": "supported where anatomy allows (diverging/waterfall/bar)",
+    "normalization": "100% stacked types normalize per column/group"
+  },
+  "chart_anatomy": {
+    "family": "hierarchy+plan",
+    "renderer_type": "roadmap",
+    "composite": false,
+    "_prov": "observed"
+  },
+  "visual_encoding": {
+    "primary_marks": "roadmap",
+    "channels": "position/length/area/color per anatomy",
+    "_prov": "derived"
+  },
+  "color_system": {
+    "theme": "bcg_green",
+    "_prov": "observed",
+    "primary": "#197A56",
+    "accent": "#21BF61",
+    "background": "#FFFFFF",
+    "surface": "#F8F8F8",
+    "text": "#1A1A1A",
+    "muted": "#535353",
+    "positive": "#21BF61",
+    "negative": "#B1B1B1",
+    "categorical": [
+      "#197A56",
+      "#21BF61",
+      "#7EF473",
+      "#A8F0B8",
+      "#0E3E1B",
+      "#7A7A7A",
+      "#B1B1B1"
+    ],
+    "palette_exact": {
+      "primary": "#197A56",
+      "accent": "#21BF61",
+      "neon": "#7EF473",
+      "pale": "#A8F0B8",
+      "ink": "#0E3E1B",
+      "background": "#FFFFFF",
+      "surface": "#F8F8F8",
+      "text": "#1A1A1A",
+      "muted": "#535353",
+      "positive": "#21BF61",
+      "negative": "#B1B1B1",
+      "grid": "#D4D4D4"
+    }
+  },
+  "typography": {
+    "family": [
+      "Arial",
+      "Helvetica"
+    ],
+    "cjk_fallback": [
+      "Microsoft YaHei",
+      "PingFang SC"
+    ],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted.",
+    "title_pt": {
+      "value": 15,
+      "_prov": "estimated",
+      "_basis": "rendered cap-height vs canvas"
+    },
+    "label_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered label height"
+    },
+    "value_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered value height"
+    },
+    "note_pt": {
+      "value": 7.5,
+      "_prov": "estimated",
+      "_basis": "rendered footnote height"
+    },
+    "number_format": {
+      "thousands": true,
+      "percent_suffix": "%",
+      "_prov": "observed"
+    }
+  },
+  "layout": {
+    "canvas_aspect": {
+      "value": "auto-by-data",
+      "_prov": "derived"
+    },
+    "title_position": "top-left",
+    "legend_position": "bottom",
+    "source_position": "bottom-left",
+    "plot_area_ratio": {
+      "value": 0.78,
+      "_prov": "estimated",
+      "_basis": "axes fraction in template"
+    },
+    "adaptive": "figure height scales with row/category count",
+    "_prov": "observed"
+  },
+  "axis_system": {
+    "scale": "linear unless noted",
+    "zero_baseline": false,
+    "dynamic_range": "auto from data with headroom",
+    "distortion": "none (true proportions)",
+    "_prov": "derived"
+  },
+  "annotation": {
+    "title": "Roadmap matrix",
+    "subtitle": null,
+    "source": "Source: 复杂组合图表、增长贡献分析 (example data)",
+    "label_rule": "value labels on marks; conclusion title regenerated from new data",
+    "_prov": "observed"
+  },
+  "geometry": {
+    "bar_width": "configurable",
+    "connector_dash": [
+      3,
+      2
+    ],
+    "corner_radius": "small on cards/pills",
+    "_prov": "observed"
+  },
+  "interaction": {
+    "tooltip": null,
+    "legend_toggle": null,
+    "filter": null,
+    "zoom": null,
+    "drilldown": null,
+    "linked": null,
+    "animation": null,
+    "_prov": "null",
+    "_basis": "static PDF source; no interaction observed",
+    "proposed_enhancement": "hover tooltip + legend toggle in HTML target"
+  },
+  "fidelity_constraints": {
+    "must_preserve": [
+      "箭头chevron表头",
+      "三段渐进绿",
+      "能力行墨绿块",
+      "要点单元格",
+      "行高自适应"
+    ],
+    "forbidden": [
+      "fabricated precise fonts/colors/data",
+      "distorted proportions",
+      "cropped labels"
+    ],
+    "adaptive_properties": [
+      "axis range",
+      "figure height",
+      "legend count",
+      "label placement",
+      "positive/negative color",
+      "sort order"
+    ],
+    "style_prompt_seed": "chevron-headed stage x capability roadmap matrix"
+  },
+  "render_targets": {
+    "xlsx": {
+      "support": "unsupported",
+      "engine": "xlsxwriter",
+      "note": "data sheet only; infographic not native-editable"
+    },
+    "html": {
+      "support": "native",
+      "engine": "offline SVG + embedded data + hover tooltip"
+    },
+    "png": {
+      "support": "native",
+      "engine": "matplotlib",
+      "density": "2x"
+    }
+  },
+  "evidence": [
+    {
+      "type": "vector_fill",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 14,
+      "_prov": "observed"
+    },
+    {
+      "type": "rendered_crop",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 14,
+      "_prov": "observed"
+    }
+  ],
+  "quality_assessment": {
+    "status": "assessed",
+    "score": 93,
+    "breakdown": {
+      "data": 23,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "visual_status": "estimated",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok"
+  },
+  "tags": [
+    "hierarchy+plan",
+    "bcg_green",
+    "层级"
+  ]
+}

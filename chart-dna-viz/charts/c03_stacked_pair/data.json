@@ -1,0 +1,118 @@
+{
+  "_source": "BCG Global Wealth Report 2026, Exhibit 3 (p7). Values transcribed from the public report; may not sum to 100 due to rounding.",
+  "unit_header": "CROSS-BORDER WEALTH BY SOURCE MARKET (IN $TRILLIONS)",
+  "panels": [
+    {
+      "title": "Hong Kong",
+      "years": [
+        "2025",
+        "2030"
+      ],
+      "totals": [
+        2.9,
+        4.6
+      ],
+      "highlight": "max",
+      "segments": [
+        {
+          "label": "Mainland China",
+          "values": [
+            59,
+            68
+          ]
+        },
+        {
+          "label": "Taiwan",
+          "values": [
+            13,
+            10
+          ]
+        },
+        {
+          "label": "Japan",
+          "values": [
+            7,
+            5
+          ]
+        },
+        {
+          "label": "Western Europe",
+          "values": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "North America",
+          "values": [
+            2,
+            2
+          ]
+        },
+        {
+          "label": "Rest of world",
+          "values": [
+            16,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Switzerland",
+      "years": [
+        "2025",
+        "2030"
+      ],
+      "totals": [
+        2.9,
+        4.0
+      ],
+      "highlight": "max",
+      "segments": [
+        {
+          "label": "Western Europe",
+          "values": [
+            39,
+            40
+          ]
+        },
+        {
+          "label": "Middle East",
+          "values": [
+            21,
+            23
+          ]
+        },
+        {
+          "label": "Latin America",
+          "values": [
+            11,
+            10
+          ]
+        },
+        {
+          "label": "Asia-Pacific",
+          "values": [
+            13,
+            12
+          ]
+        },
+        {
+          "label": "North America",
+          "values": [
+            8,
+            7
+          ]
+        },
+        {
+          "label": "Rest of world",
+          "values": [
+            8,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

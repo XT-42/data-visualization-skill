@@ -1,0 +1,974 @@
+[
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c01_regional_growth_combo",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c02_ranked_dual_bar",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c03_stacked_pair",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c04_dark_range_table",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c05_waterfall_cagr",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c06_bubble_matrix",
+    "veto": []
+  },
+  {
+    "score": 93,
+    "breakdown": {
+      "data": 23,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "non-numeric/null values present (handled by template)",
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c07_roadmap_matrix",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c08_dot_matrix",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c09_kpi_cards",
+    "veto": []
+  },
+  {
+    "score": 93,
+    "breakdown": {
+      "data": 23,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "non-numeric/null values present (handled by template)",
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c10_value_chain_heatmap",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c11_kpi_icon_stats",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c12_before_after_bars",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c13_cohort_bars",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c14_donut_gauges",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c15_highlight_ranked_bars",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c16_diverging_dual_panel",
+    "veto": []
+  },
+  {
+    "score": 93,
+    "breakdown": {
+      "data": 23,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "non-numeric/null values present (handled by template)",
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c17_adoption_matrix",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c18_maturity_stacked_bars",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c19_grouped_range_bars",
+    "veto": []
+  },
+  {
+    "score": 93,
+    "breakdown": {
+      "data": 23,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "non-numeric/null values present (handled by template)",
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c20_today_future_flow",
+    "veto": []
+  },
+  {
+    "score": 93,
+    "breakdown": {
+      "data": 23,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "non-numeric/null values present (handled by template)",
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c21_tech_stack_layers",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c22_booking_center_wide_table",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c23_flow_map",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c24_growth_decomposition",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "fail:'new'",
+    "chart_id": "c25_driver_tree",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c26_forecast_stacked_cagr",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c27_tsr_index_lines",
+    "veto": []
+  },
+  {
+    "score": 93,
+    "breakdown": {
+      "data": 23,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "non-numeric/null values present (handled by template)",
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c28_battleground_matrix",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c29_diverging_sentiment_bars",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c30_grouped_period_bars",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c31_category_heatmap",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c32_donut_matrix",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c33_value_multiples",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c34_value_decomposition",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c35_workflow_impact_table",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c36_stage_distribution",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c37_iceberg_challenges",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c38_marimekko",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c39_small_multiples",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c40_dot_distribution",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c41_data_bar_table",
+    "veto": []
+  },
+  {
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "notes": [
+      "visual consistency estimated from validated PNG backend; pixel-diff untested"
+    ],
+    "visual_status": "estimated",
+    "pixel_diff": "untested",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok",
+    "chart_id": "c42_posneg_stacked_contribution",
+    "veto": []
+  }
+]

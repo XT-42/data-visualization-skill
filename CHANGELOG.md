@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.1.0 — 2026-12-05
+
+- 新增用户提供的 chart-dna-viz Skill：42图、12层DNA、三格式引擎、样例、适配说明和来源清单。
+- 保留 chart-library-skill 的40图 API 与历史版本。
+- 新包声明 Excel 17 native / 15 partial / 10 unsupported，未将数据表声明为原生图表。
+- 新增独立CI：重新生成126个文件、验证42份Schema、检查native Excel图表部件及回归检查。
+- Release同时提供新旧两个Skill包及各自SHA-256。
+
+
 ## v2.0.0 — 2026-12-01
 
 ### Added

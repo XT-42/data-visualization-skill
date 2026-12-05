@@ -1,0 +1,28 @@
+{
+  "_source": "BCG Build for the Future 2025, Exhibit 1 (right panel). Published multiples (future-built vs laggards).",
+  "unit": "x",
+  "color": "#21BF61",
+  "baseline_label": "Future-built vs. laggards",
+  "items": [
+    {
+      "label": "Revenue growth",
+      "multiple": 1.7
+    },
+    {
+      "label": "Three-year TSR",
+      "multiple": 3.6
+    },
+    {
+      "label": "Return on invested capital",
+      "multiple": 2.7
+    },
+    {
+      "label": "EBIT margin",
+      "multiple": 1.6
+    },
+    {
+      "label": "Patents",
+      "multiple": 3.5
+    }
+  ]
+}

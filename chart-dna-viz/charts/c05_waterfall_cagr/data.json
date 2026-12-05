@@ -1,0 +1,65 @@
+{
+  "_source": "BCG Global Wealth Report 2026, Exhibit 4 (p12). Values transcribed from the public report.",
+  "items": [
+    {
+      "label": "India",
+      "value": 2.37,
+      "cagr": 12
+    },
+    {
+      "label": "Brazil",
+      "value": 1.08,
+      "cagr": 8
+    },
+    {
+      "label": "Mexico",
+      "value": 0.55,
+      "cagr": 6
+    },
+    {
+      "label": "Saudi Arabia",
+      "value": 0.29,
+      "cagr": 7
+    },
+    {
+      "label": "Turkey",
+      "value": 0.27,
+      "cagr": 12
+    },
+    {
+      "label": "Malaysia",
+      "value": 0.25,
+      "cagr": 8
+    },
+    {
+      "label": "South Africa",
+      "value": 0.22,
+      "cagr": 7
+    },
+    {
+      "label": "Chile",
+      "value": 0.19,
+      "cagr": 9
+    },
+    {
+      "label": "Qatar",
+      "value": 0.17,
+      "cagr": 8
+    },
+    {
+      "label": "Indonesia",
+      "value": 0.16,
+      "cagr": 6
+    },
+    {
+      "label": "Other emerging markets",
+      "value": 1.35,
+      "cagr": 6
+    }
+  ],
+  "total_label": "Total emerging markets",
+  "total": 6.89,
+  "total_cagr": 8,
+  "cagr_header": "CAGR 2025-2030",
+  "value_decimals": 2
+}

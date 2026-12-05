@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "chart_id": "c26_forecast_stacked_cagr",
+  "chart_name": "Forecast stacked + CAGR",
+  "source": {
+    "file_name": "趋势预测、财务对标.pdf",
+    "file_hash": null,
+    "page_number": 6,
+    "source_url": null,
+    "bounding_box": null,
+    "extraction_method": "hybrid",
+    "_prov": "observed",
+    "_basis": "vector fills + text + rendered crop"
+  },
+  "semantic_intent": {
+    "purpose": "趋势",
+    "family": "trend+composition",
+    "scenarios": "consulting report data visualization",
+    "selection_condition": "match data shape to data_contract",
+    "_prov": "derived"
+  },
+  "data_contract": {
+    "fields_shape": {
+      "_source": "str",
+      "years": [
+        "str"
+      ],
+      "periods": [
+        "str"
+      ],
+      "regions": [
+        {
+          "name": "str",
+          "txn": [
+            "int"
+          ],
+          "non": [
+            "int"
+          ],
+          "growth": [
+            "int"
+          ],
+          "cagr": [
+            [
+              "int"
+            ]
+          ]
+        }
+      ]
+    },
+    "_prov": "derived",
+    "_basis": "inferred from validated example data structure",
+    "null_rule": "None/NaN skipped or shown as dash",
+    "negative_rule": "supported where anatomy allows (diverging/waterfall/bar)",
+    "normalization": "100% stacked types normalize per column/group"
+  },
+  "chart_anatomy": {
+    "family": "trend+composition",
+    "renderer_type": "forecast_stacked",
+    "composite": true,
+    "_prov": "observed"
+  },
+  "visual_encoding": {
+    "primary_marks": "forecast_stacked",
+    "channels": "position/length/area/color per anatomy",
+    "_prov": "derived"
+  },
+  "color_system": {
+    "theme": "bcg_payments",
+    "_prov": "observed",
+    "primary": "#21BF61",
+    "accent": "#21BF61",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text": "#111111",
+    "muted": "#666666",
+    "positive": "#21BF61",
+    "negative": null,
+    "categorical": [
+      "#038C8C",
+      "#E8AB00",
+      "#454AC1",
+      "#08722E",
+      "#843B09",
+      "#00E2AD",
+      "#B1B1B1",
+      "#A08307",
+      "#535353",
+      "#21BF61"
+    ],
+    "palette_exact": {
+      "neon": "#96F877",
+      "ink": "#0C2B15",
+      "accent": "#21BF61",
+      "teal": "#038C8C",
+      "amber": "#E8AB00",
+      "indigo": "#454AC1",
+      "green": "#08722E",
+      "mint": "#00E2AD",
+      "brown": "#843B09",
+      "olive": "#A08307",
+      "pale1": "#D6F6DE",
+      "pale2": "#85DDA8",
+      "pale3": "#E3FDDB",
+      "background": "#FFFFFF",
+      "text": "#111111"
+    }
+  },
+  "typography": {
+    "family": [
+      "Arial",
+      "Helvetica"
+    ],
+    "cjk_fallback": [
+      "Microsoft YaHei",
+      "PingFang SC"
+    ],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted.",
+    "title_pt": {
+      "value": 15,
+      "_prov": "estimated",
+      "_basis": "rendered cap-height vs canvas"
+    },
+    "label_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered label height"
+    },
+    "value_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered value height"
+    },
+    "note_pt": {
+      "value": 7.5,
+      "_prov": "estimated",
+      "_basis": "rendered footnote height"
+    },
+    "number_format": {
+      "thousands": true,
+      "percent_suffix": "%",
+      "_prov": "observed"
+    }
+  },
+  "layout": {
+    "canvas_aspect": {
+      "value": "auto-by-data",
+      "_prov": "derived"
+    },
+    "title_position": "top-left",
+    "legend_position": "bottom",
+    "source_position": "bottom-left",
+    "plot_area_ratio": {
+      "value": 0.78,
+      "_prov": "estimated",
+      "_basis": "axes fraction in template"
+    },
+    "adaptive": "figure height scales with row/category count",
+    "_prov": "observed"
+  },
+  "axis_system": {
+    "scale": "linear unless noted",
+    "zero_baseline": false,
+    "dynamic_range": "auto from data with headroom",
+    "distortion": "none (true proportions)",
+    "_prov": "derived"
+  },
+  "annotation": {
+    "title": "Forecast stacked + CAGR",
+    "subtitle": null,
+    "source": "Source: 趋势预测、财务对标 (example data)",
+    "label_rule": "value labels on marks; conclusion title regenerated from new data",
+    "_prov": "observed"
+  },
+  "geometry": {
+    "bar_width": "configurable",
+    "connector_dash": [
+      3,
+      2
+    ],
+    "corner_radius": "small on cards/pills",
+    "_prov": "observed"
+  },
+  "interaction": {
+    "tooltip": null,
+    "legend_toggle": null,
+    "filter": null,
+    "zoom": null,
+    "drilldown": null,
+    "linked": null,
+    "animation": null,
+    "_prov": "null",
+    "_basis": "static PDF source; no interaction observed",
+    "proposed_enhancement": "hover tooltip + legend toggle in HTML target"
+  },
+  "fidelity_constraints": {
+    "must_preserve": [
+      "多年堆叠柱",
+      "交易/非交易双色",
+      "增速箭头",
+      "分裂半圆CAGR",
+      "地区行"
+    ],
+    "forbidden": [
+      "fabricated precise fonts/colors/data",
+      "distorted proportions",
+      "cropped labels"
+    ],
+    "adaptive_properties": [
+      "axis range",
+      "figure height",
+      "legend count",
+      "label placement",
+      "positive/negative color",
+      "sort order"
+    ],
+    "style_prompt_seed": "multi-year stacked forecast columns with split CAGR half-circles"
+  },
+  "render_targets": {
+    "xlsx": {
+      "support": "partial",
+      "engine": "xlsxwriter",
+      "note": "conditional formatting"
+    },
+    "html": {
+      "support": "native",
+      "engine": "offline SVG + embedded data + hover tooltip"
+    },
+    "png": {
+      "support": "native",
+      "engine": "matplotlib",
+      "density": "2x"
+    }
+  },
+  "evidence": [
+    {
+      "type": "vector_fill",
+      "source": "趋势预测、财务对标.pdf",
+      "page": 6,
+      "_prov": "observed"
+    },
+    {
+      "type": "rendered_crop",
+      "source": "趋势预测、财务对标.pdf",
+      "page": 6,
+      "_prov": "observed"
+    }
+  ],
+  "quality_assessment": {
+    "status": "assessed",
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "visual_status": "estimated",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok"
+  },
+  "tags": [
+    "trend+composition",
+    "bcg_payments",
+    "趋势"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "_source": "McKinsey State of the Consumer 2026, Exhibit 6 (p11). Full 10x6 matrix transcribed exactly from PDF text (column-major). Saudi Arabia Alcohol = n/a.",
+  "bar_color": "#0D2156",
+  "show_value": true,
+  "row_labels": [
+    "Brazil",
+    "China",
+    "France",
+    "Germany",
+    "India",
+    "Japan",
+    "Mexico",
+    "Saudi Arabia",
+    "UK",
+    "US"
+  ],
+  "col_labels": [
+    "Artificial flavors",
+    "Artificial sweetener",
+    "Alcohol",
+    "Highly processed foods",
+    "Sugar",
+    "Fat"
+  ],
+  "matrix": [
+    [
+      60,
+      55,
+      61,
+      68,
+      56,
+      55
+    ],
+    [
+      59,
+      62,
+      53,
+      53,
+      50,
+      46
+    ],
+    [
+      63,
+      64,
+      59,
+      70,
+      58,
+      52
+    ],
+    [
+      56,
+      55,
+      53,
+      49,
+      50,
+      42
+    ],
+    [
+      56,
+      53,
+      59,
+      44,
+      46,
+      42
+    ],
+    [
+      30,
+      30,
+      32,
+      20,
+      21,
+      24
+    ],
+    [
+      59,
+      59,
+      57,
+      61,
+      49,
+      41
+    ],
+    [
+      55,
+      50,
+      "n/a",
+      43,
+      51,
+      43
+    ],
+    [
+      54,
+      53,
+      49,
+      56,
+      50,
+      42
+    ],
+    [
+      53,
+      55,
+      54,
+      55,
+      47,
+      42
+    ]
+  ]
+}

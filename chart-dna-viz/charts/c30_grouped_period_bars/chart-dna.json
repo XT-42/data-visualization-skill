@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0.0",
+  "chart_id": "c30_grouped_period_bars",
+  "chart_name": "Grouped period bars",
+  "source": {
+    "file_name": "消费趋势、品类热力矩阵.pdf",
+    "file_hash": null,
+    "page_number": 4,
+    "source_url": null,
+    "bounding_box": null,
+    "extraction_method": "hybrid",
+    "_prov": "observed",
+    "_basis": "vector fills + text + rendered crop"
+  },
+  "semantic_intent": {
+    "purpose": "趋势",
+    "family": "trend+comparison",
+    "scenarios": "consulting report data visualization",
+    "selection_condition": "match data shape to data_contract",
+    "_prov": "derived"
+  },
+  "data_contract": {
+    "fields_shape": {
+      "_source": "str",
+      "periods": [
+        "str"
+      ],
+      "period_colors": [
+        "str"
+      ],
+      "items": [
+        {
+          "label": "str",
+          "values": [
+            "int"
+          ]
+        }
+      ],
+      "summary": [
+        {
+          "label": "str",
+          "value": "str",
+          "color": "str"
+        }
+      ]
+    },
+    "_prov": "derived",
+    "_basis": "inferred from validated example data structure",
+    "null_rule": "None/NaN skipped or shown as dash",
+    "negative_rule": "supported where anatomy allows (diverging/waterfall/bar)",
+    "normalization": "100% stacked types normalize per column/group"
+  },
+  "chart_anatomy": {
+    "family": "trend+comparison",
+    "renderer_type": "grouped_bar",
+    "composite": false,
+    "_prov": "observed"
+  },
+  "visual_encoding": {
+    "primary_marks": "grouped_bar",
+    "channels": "position/length/area/color per anatomy",
+    "_prov": "derived"
+  },
+  "color_system": {
+    "theme": "bcg_consumer",
+    "_prov": "observed",
+    "primary": "#197A56",
+    "accent": "#21BF61",
+    "background": "#FFFFFF",
+    "surface": "#F8F7F5",
+    "text": "#1A1A1A",
+    "muted": "#666666",
+    "positive": "#21BF61",
+    "negative": "#F48067",
+    "categorical": [
+      "#21BF61",
+      "#197A56",
+      "#F48067",
+      "#D82216",
+      "#C4B5A4"
+    ],
+    "palette_exact": {
+      "accent": "#21BF61",
+      "primary": "#197A56",
+      "ink": "#143E1F",
+      "ink2": "#0E3E1B",
+      "coral": "#F48067",
+      "red": "#D82216",
+      "tan": "#C4B5A4",
+      "tan_dark": "#AB947E",
+      "tan_deep": "#856E57",
+      "pale_green": "#A8F0B8",
+      "pale_green2": "#D3F8DC",
+      "mint_mid": "#7BDDAB",
+      "pale_coral": "#FCE1DC",
+      "warm_white": "#F8F7F5",
+      "warm_gray1": "#F0EDE8",
+      "warm_gray2": "#E7E1DA",
+      "warm_gray3": "#DFD7CD",
+      "background": "#FFFFFF",
+      "text": "#1A1A1A"
+    }
+  },
+  "typography": {
+    "family": [
+      "Arial",
+      "Helvetica"
+    ],
+    "cjk_fallback": [
+      "Microsoft YaHei",
+      "PingFang SC"
+    ],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted.",
+    "title_pt": {
+      "value": 15,
+      "_prov": "estimated",
+      "_basis": "rendered cap-height vs canvas"
+    },
+    "label_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered label height"
+    },
+    "value_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered value height"
+    },
+    "note_pt": {
+      "value": 7.5,
+      "_prov": "estimated",
+      "_basis": "rendered footnote height"
+    },
+    "number_format": {
+      "thousands": true,
+      "percent_suffix": "%",
+      "_prov": "observed"
+    }
+  },
+  "layout": {
+    "canvas_aspect": {
+      "value": "auto-by-data",
+      "_prov": "derived"
+    },
+    "title_position": "top-left",
+    "legend_position": "bottom",
+    "source_position": "bottom-left",
+    "plot_area_ratio": {
+      "value": 0.78,
+      "_prov": "estimated",
+      "_basis": "axes fraction in template"
+    },
+    "adaptive": "figure height scales with row/category count",
+    "_prov": "observed"
+  },
+  "axis_system": {
+    "scale": "linear unless noted",
+    "zero_baseline": false,
+    "dynamic_range": "auto from data with headroom",
+    "distortion": "none (true proportions)",
+    "_prov": "derived"
+  },
+  "annotation": {
+    "title": "Grouped period bars",
+    "subtitle": null,
+    "source": "Source: 消费趋势、品类热力矩阵 (example data)",
+    "label_rule": "value labels on marks; conclusion title regenerated from new data",
+    "_prov": "observed"
+  },
+  "geometry": {
+    "bar_width": "configurable",
+    "connector_dash": [
+      3,
+      2
+    ],
+    "corner_radius": "small on cards/pills",
+    "_prov": "observed"
+  },
+  "interaction": {
+    "tooltip": null,
+    "legend_toggle": null,
+    "filter": null,
+    "zoom": null,
+    "drilldown": null,
+    "linked": null,
+    "animation": null,
+    "_prov": "null",
+    "_basis": "static PDF source; no interaction observed",
+    "proposed_enhancement": "hover tooltip + legend toggle in HTML target"
+  },
+  "fidelity_constraints": {
+    "must_preserve": [
+      "多期绿阶分组柱",
+      "数值标顶",
+      "高亮框",
+      "增幅徽章",
+      "底部汇总块"
+    ],
+    "forbidden": [
+      "fabricated precise fonts/colors/data",
+      "distorted proportions",
+      "cropped labels"
+    ],
+    "adaptive_properties": [
+      "axis range",
+      "figure height",
+      "legend count",
+      "label placement",
+      "positive/negative color",
+      "sort order"
+    ],
+    "style_prompt_seed": "multi-period grouped bars with summary blocks"
+  },
+  "render_targets": {
+    "xlsx": {
+      "support": "native",
+      "engine": "xlsxwriter",
+      "note": "native chart bound to data sheet",
+      "tabular": {
+        "categories": [
+          "France",
+          "Germany",
+          "UK",
+          "US",
+          "Japan",
+          "Mexico",
+          "Brazil",
+          "India",
+          "China"
+        ],
+        "series": [
+          {
+            "name": "September 2024",
+            "values": [
+              3,
+              16,
+              38,
+              24,
+              25,
+              43,
+              28,
+              50,
+              15
+            ],
+            "color": "#197A56"
+          },
+          {
+            "name": "November 2025",
+            "values": [
+              28,
+              39,
+              59,
+              43,
+              42,
+              61,
+              42,
+              60,
+              23
+            ],
+            "color": "#21BF61"
+          }
+        ],
+        "chart_kind": "column"
+      }
+    },
+    "html": {
+      "support": "native",
+      "engine": "offline SVG + embedded data + hover tooltip"
+    },
+    "png": {
+      "support": "native",
+      "engine": "matplotlib",
+      "density": "2x"
+    }
+  },
+  "evidence": [
+    {
+      "type": "vector_fill",
+      "source": "消费趋势、品类热力矩阵.pdf",
+      "page": 4,
+      "_prov": "observed"
+    },
+    {
+      "type": "rendered_crop",
+      "source": "消费趋势、品类热力矩阵.pdf",
+      "page": 4,
+      "_prov": "observed"
+    }
+  ],
+  "quality_assessment": {
+    "status": "assessed",
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "visual_status": "estimated",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok"
+  },
+  "tags": [
+    "trend+comparison",
+    "bcg_consumer",
+    "趋势"
+  ]
+}

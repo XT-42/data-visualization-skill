@@ -1,0 +1,59 @@
+{
+  "_source": "Layout replicates BCG Global Wealth Report 2026 Exhibit 9 (p18/p21). KPI ranges are reported figures; card descriptions and banner are GENERICIZED example text (original prose is BCG copyrighted); replace with your own.",
+  "kpis": [
+    {
+      "value": "10%-25%",
+      "label": "Improved conversion rate",
+      "note": "AI-powered lead scoring"
+    },
+    {
+      "value": "5-15 p.p.",
+      "label": "NPS improvement",
+      "note": "Better client experiences"
+    },
+    {
+      "value": "25%-30%",
+      "label": "Capacity unlock potential",
+      "note": "Planning, portfolio management & servicing"
+    },
+    {
+      "value": "+15%-20%",
+      "label": "Revenue per advisor",
+      "note": "Cross-sell, retention, capacity"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Smarter targeting and retention",
+      "body": "Predictive lead scoring, churn signals and next-best-action prompts make acquisition and retention systematic.",
+      "tag": "Predictive, not reactive"
+    },
+    {
+      "title": "Personalized financial life",
+      "body": "Automated portfolio drafts, explainable rationales and ongoing tax awareness deliver tailored portfolios for every client.",
+      "tag": "Custom for all"
+    },
+    {
+      "title": "Higher-value advisors",
+      "body": "With routine tasks automated, advisors focus on coaching, long-horizon planning, tax strategy and complex needs.",
+      "tag": "Advisor as strategist"
+    },
+    {
+      "title": "Superior client experience",
+      "body": "Faster plans, live insights, instant FAQ resolution and proactive check-ins create an always-on advisory experience.",
+      "tag": "Always on, personal"
+    },
+    {
+      "title": "Broader client coverage",
+      "body": "AI agents support mass-affluent advice at scale, making previously uneconomical segments serviceable.",
+      "tag": "Scale without headcount"
+    },
+    {
+      "title": "Structurally lower costs",
+      "body": "Planning, portfolio management and servicing cost pools compress significantly under an AI-first operating model.",
+      "tag": "Cost advantage optionality"
+    }
+  ],
+  "banner": "The compounding flywheel: efficiency gains fund better client experiences, which drive cross-sell and retention - a loop that is hard to replicate without end-to-end AI.",
+  "card_columns": 3
+}

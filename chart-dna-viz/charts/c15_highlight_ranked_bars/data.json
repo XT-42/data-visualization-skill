@@ -1,0 +1,35 @@
+{
+  "_source": "BCG 2026 Retail Predictions infographic, panel 05; Quad / Harris Poll May 2025, % of US adults Feb 2025 (public figures).",
+  "items": [
+    {
+      "label": "In-store experience or events",
+      "value": 79
+    },
+    {
+      "label": "In-store window displays",
+      "value": 72
+    },
+    {
+      "label": "Physical mail",
+      "value": 71
+    },
+    {
+      "label": "Packaging",
+      "value": 69
+    },
+    {
+      "label": "Online ads",
+      "value": 67
+    },
+    {
+      "label": "Catalogs",
+      "value": 63
+    },
+    {
+      "label": "Social media ads",
+      "value": 59
+    }
+  ],
+  "highlight": "max",
+  "unit": "%"
+}

@@ -1,0 +1,146 @@
+{
+  "_source": "BCG Global Wealth Report 2026, Exhibit 5 (p13). x/y positions reverse-engineered from PDF vector circle geometry; sizes for the 10 countries listed in Exhibit 4 are exact, others are ESTIMATES from bubble radii (marked assumption).",
+  "x_bands": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "y_bands": [
+    "Low (0%-5%)",
+    "Medium (>5%-9%)",
+    "High (>9%)"
+  ],
+  "x_bounds": [
+    33,
+    66
+  ],
+  "y_bounds": [
+    25,
+    65
+  ],
+  "x_title": "MARKET MATURITY",
+  "y_title": "FINANCIAL WEALTH GROWTH POTENTIAL CAGR (%, 2025-2030)",
+  "size_legend": "Absolute size of market growth 2025-2030, US$ trillions (log scale)",
+  "points": [
+    {
+      "label": "India",
+      "x": 66.6,
+      "y": 88.9,
+      "size": 2.37
+    },
+    {
+      "label": "Turkey",
+      "x": 47.6,
+      "y": 88.9,
+      "size": 0.27
+    },
+    {
+      "label": "Vietnam",
+      "x": 21.3,
+      "y": 70.4,
+      "size": 0.22
+    },
+    {
+      "label": "Chile",
+      "x": 75.7,
+      "y": 68.0,
+      "size": 0.19
+    },
+    {
+      "label": "Brazil",
+      "x": 91.5,
+      "y": 52.1,
+      "size": 1.08
+    },
+    {
+      "label": "Malaysia",
+      "x": 87.9,
+      "y": 52.1,
+      "size": 0.25
+    },
+    {
+      "label": "Qatar",
+      "x": 63.4,
+      "y": 52.0,
+      "size": 0.17
+    },
+    {
+      "label": "Nigeria",
+      "x": 21.3,
+      "y": 52.0,
+      "size": 0.08
+    },
+    {
+      "label": "Saudi Arabia",
+      "x": 73.3,
+      "y": 42.8,
+      "size": 0.29
+    },
+    {
+      "label": "South Africa",
+      "x": 86.2,
+      "y": 42.7,
+      "size": 0.22
+    },
+    {
+      "label": "Egypt",
+      "x": 23.1,
+      "y": 42.7,
+      "size": 0.05
+    },
+    {
+      "label": "Mexico",
+      "x": 73.3,
+      "y": 33.6,
+      "size": 0.55
+    },
+    {
+      "label": "Indonesia",
+      "x": 32.6,
+      "y": 33.6,
+      "size": 0.16
+    },
+    {
+      "label": "Philippines",
+      "x": 27.4,
+      "y": 33.6,
+      "size": 0.1
+    },
+    {
+      "label": "Colombia",
+      "x": 40.6,
+      "y": 33.6,
+      "size": 0.1
+    },
+    {
+      "label": "Morocco",
+      "x": 59.9,
+      "y": 33.5,
+      "size": 0.04
+    },
+    {
+      "label": "Pakistan",
+      "x": 3.8,
+      "y": 19.7,
+      "size": 0.04
+    },
+    {
+      "label": "Kuwait",
+      "x": 47.6,
+      "y": 18.5,
+      "size": 0.09
+    },
+    {
+      "label": "Argentina",
+      "x": 31.8,
+      "y": 15.1,
+      "size": 0.1
+    },
+    {
+      "label": "Thailand",
+      "x": 66.8,
+      "y": 15.1,
+      "size": 0.13
+    }
+  ]
+}

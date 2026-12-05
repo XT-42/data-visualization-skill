@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Design-system registry. All hex values extracted exactly from PDF vector fill data (observed). Font families are substitution assumptions (proposed) because source fonts are proprietary embedded subsets.",
+  "typography_assumption": {
+    "primary": ["Arial", "Helvetica"],
+    "cjk_fallback": ["Microsoft YaHei", "PingFang SC"],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted."
+  },
+  "themes": {
+    "bcg_green": {
+      "source": "BCG Global Wealth Report 2026",
+      "primary": "#197A56", "accent": "#21BF61", "neon": "#7EF473", "pale": "#A8F0B8", "ink": "#0E3E1B",
+      "gray_ramp": ["#323232", "#535353", "#7A7A7A", "#B1B1B1", "#D4D4D4"],
+      "background": "#FFFFFF", "surface": "#F8F8F8", "text": "#1A1A1A", "muted": "#535353",
+      "positive": "#21BF61", "negative": "#B1B1B1", "grid": "#D4D4D4",
+      "categorical": ["#197A56", "#21BF61", "#7EF473", "#A8F0B8", "#0E3E1B", "#7A7A7A", "#B1B1B1"],
+      "_prov": "observed"
+    },
+    "bcg_dark": {
+      "source": "BCG GWR 2026 dark sidebar (p8)",
+      "primary": "#197A56", "accent": "#21BF61", "background": "#2B2D30", "surface": "#3A3D41",
+      "text": "#FFFFFF", "muted": "#B1B1B1", "grid": "#535353",
+      "categorical": ["#21BF61", "#197A56", "#7EF473", "#A8F0B8"],
+      "_prov": "observed"
+    },
+    "bcg_retail": {
+      "source": "BCG 2026 Retail Predictions infographic",
+      "primary": "#287540", "accent": "#21BF61", "coral": "#F48067", "coral_light": "#F7A491",
+      "orange": "#FFB66C", "yellow_light": "#FFE68F", "yellow": "#FFCF24",
+      "blue": "#0977D7", "blue_light": "#76B9F4", "purple": "#A97CDD",
+      "warm_gray": "#DFD7CD", "warm_gray2": "#E8DBD3", "card": "#DCF9E3", "track": "#E5E5E5",
+      "background": "#FFFFFF", "text": "#1A1A1A",
+      "categorical": ["#21BF61", "#A97CDD", "#76B9F4", "#FFE68F", "#FFB66C"],
+      "_prov": "observed"
+    },
+    "bcg_cgf": {
+      "source": "AI in CPG & Retail (CGF x BCG)",
+      "ink": "#002C12", "mint": "#06E1AC", "mint_pale": "#D4FDF3", "teal": "#1CA8AE",
+      "indigo": "#4A53BB", "green": "#23BE61", "warm_white": "#F2EEEA", "sand": "#E1D7CC",
+      "background": "#FFFFFF", "text": "#002C12",
+      "categorical": ["#06E1AC", "#1CA8AE", "#4A53BB", "#23BE61", "#002C12"],
+      "_prov": "observed"
+    },
+    "bcg_payments": {
+      "source": "BCG Global Payments Report 2026",
+      "neon": "#96F877", "ink": "#0C2B15", "accent": "#21BF61",
+      "teal": "#038C8C", "amber": "#E8AB00", "indigo": "#454AC1", "green": "#08722E",
+      "mint": "#00E2AD", "brown": "#843B09", "olive": "#A08307",
+      "pale1": "#D6F6DE", "pale2": "#85DDA8", "pale3": "#E3FDDB",
+      "background": "#FFFFFF", "text": "#111111",
+      "categorical": ["#038C8C", "#E8AB00", "#454AC1", "#08722E", "#843B09", "#00E2AD", "#B1B1B1", "#A08307", "#535353", "#21BF61"],
+      "_prov": "observed"
+    },
+    "bcg_consumer": {
+      "source": "BCG Global Consumer Radar / The Widening AI Value Gap",
+      "accent": "#21BF61", "primary": "#197A56", "ink": "#143E1F", "ink2": "#0E3E1B",
+      "coral": "#F48067", "red": "#D82216", "tan": "#C4B5A4", "tan_dark": "#AB947E", "tan_deep": "#856E57",
+      "pale_green": "#A8F0B8", "pale_green2": "#D3F8DC", "mint_mid": "#7BDDAB", "pale_coral": "#FCE1DC",
+      "warm_white": "#F8F7F5", "warm_gray1": "#F0EDE8", "warm_gray2": "#E7E1DA", "warm_gray3": "#DFD7CD",
+      "background": "#FFFFFF", "text": "#1A1A1A",
+      "categorical": ["#21BF61", "#197A56", "#F48067", "#D82216", "#C4B5A4"],
+      "_prov": "observed"
+    },
+    "mckinsey": {
+      "source": "McKinsey Global Trade / State of Fashion / State of Consumer / Grocery Retail Europe 2026",
+      "navy": "#0D2156", "navy2": "#173F7B", "blue": "#1E58A8", "cyan": "#00B7F1", "lightblue": "#9CDCF9",
+      "purple": "#783970", "purple_mid": "#9C6C94", "purple_light": "#C5A7C1", "purple_pale": "#D0BDCD",
+      "trade_us": "#061F79", "trade_blue": "#2251FF", "trade_cyan": "#00A9F4", "trade_teal": "#20E9DA",
+      "trade_asean": "#14B8AB", "trade_china": "#9C217D", "trade_gray": "#B3B3B3",
+      "red": "#E52B17", "orange": "#F3A300", "green": "#62B776", "deepblue": "#0A466C",
+      "gray_a": "#BCBEC0", "gray_b": "#D1D3D4", "gray_c": "#E6E7E8", "gray_d": "#F2F2F2",
+      "background": "#FFFFFF", "text": "#231F20", "muted": "#6D6E71",
+      "categorical": ["#0D2156", "#1E58A8", "#00B7F1", "#9CDCF9", "#783970", "#9C6C94"],
+      "_prov": "observed"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "_source": "AI in CPG & Retail (CGF x BCG) Exhibit 3, public bps estimates.",
+  "unit": "bps",
+  "color": "#06E1AC",
+  "groups": [
+    {
+      "name": "CPG",
+      "items": [
+        {
+          "label": "Idea to market",
+          "min": 50,
+          "max": 90
+        },
+        {
+          "label": "Partner to sell",
+          "min": 110,
+          "max": 160
+        },
+        {
+          "label": "Brand building to engagement",
+          "min": 60,
+          "max": 100
+        },
+        {
+          "label": "GEO & Agentic commerce",
+          "text": "Too early to tell"
+        }
+      ],
+      "total": {
+        "label": "Total prize at scale today",
+        "min": 220,
+        "max": 350
+      }
+    },
+    {
+      "name": "RETAIL",
+      "items": [
+        {
+          "label": "Offer to assortment",
+          "min": 70,
+          "max": 140
+        },
+        {
+          "label": "Plan to on-shelf availability",
+          "min": 80,
+          "max": 140
+        },
+        {
+          "label": "Marketing to engagement",
+          "min": 30,
+          "max": 80
+        },
+        {
+          "label": "GEO & Agentic commerce",
+          "text": "Too early to tell"
+        }
+      ],
+      "total": {
+        "label": "Total prize at scale today",
+        "min": 180,
+        "max": 360
+      }
+    }
+  ]
+}

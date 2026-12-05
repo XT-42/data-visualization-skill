@@ -1,0 +1,75 @@
+{
+  "_source": "McKinsey State of Fashion 2026, p130 (Luxury EP development). Published index values, value-creator shares and change rates.",
+  "columns": 3,
+  "bubble_threshold": 50,
+  "bar_color": "#0A466C",
+  "y_label": "Index (2010 = 100)",
+  "panels": [
+    {
+      "title": "Luxury",
+      "categories": [
+        "2023",
+        "2024",
+        "2025E"
+      ],
+      "bars": [
+        102,
+        65,
+        59
+      ],
+      "bubbles": [
+        59,
+        46,
+        42
+      ],
+      "changes": [
+        "-36%",
+        "-9%"
+      ]
+    },
+    {
+      "title": "Affordable luxury",
+      "categories": [
+        "2023",
+        "2024",
+        "2025E"
+      ],
+      "bars": [
+        5,
+        6,
+        8
+      ],
+      "bubbles": [
+        48,
+        48,
+        48
+      ],
+      "changes": [
+        "+10%",
+        "+36%"
+      ]
+    },
+    {
+      "title": "Premium / bridge",
+      "categories": [
+        "2023",
+        "2024",
+        "2025E"
+      ],
+      "bars": [
+        48,
+        38,
+        38
+      ],
+      "bubbles": [
+        51,
+        46,
+        48
+      ],
+      "changes": [
+        "-22%",
+        "+2%"
+      ]
+    }
+  ]
+}

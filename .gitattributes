@@ -9,3 +9,5 @@
 *.xlsx binary
 *.zip binary
 chart-library-skill/examples/multiformat/*.html -whitespace
+
+chart-dna-viz/assets/samples/** -whitespace
