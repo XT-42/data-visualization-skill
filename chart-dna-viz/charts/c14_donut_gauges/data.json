@@ -1,0 +1,15 @@
+{
+  "_source": "BCG 2026 Retail Predictions infographic, panel 04; figures from 2025 Adobe survey (77%) and Pew Research Center July 2025 (64%), public.",
+  "gauges": [
+    {
+      "value": 77,
+      "label": "Share of American ChatGPT users who treat the tool as a search engine",
+      "color": "#21BF61"
+    },
+    {
+      "value": 64,
+      "label": "Share of US shoppers who leveraged an answer engine and bought something",
+      "color": "#0977D7"
+    }
+  ]
+}

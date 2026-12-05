@@ -1,0 +1,804 @@
+{
+  "schema_version": "1.0.0",
+  "count": 42,
+  "charts": [
+    {
+      "chart_id": "c01_regional_growth_combo",
+      "chart_name": "Regional growth combo",
+      "family": "composition+comparison",
+      "theme": "bcg_green",
+      "purpose": "比较+构成",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 5,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition+comparison",
+        "bcg_green",
+        "比较+构成"
+      ]
+    },
+    {
+      "chart_id": "c02_ranked_dual_bar",
+      "chart_name": "Ranked dual-year bars",
+      "family": "ranking+comparison",
+      "theme": "bcg_green",
+      "purpose": "排名+比较",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 6,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "ranking+comparison",
+        "bcg_green",
+        "排名+比较"
+      ]
+    },
+    {
+      "chart_id": "c03_stacked_pair",
+      "chart_name": "Paired 100% stacked columns",
+      "family": "composition+change",
+      "theme": "bcg_green",
+      "purpose": "构成+变化",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 7,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition+change",
+        "bcg_green",
+        "构成+变化"
+      ]
+    },
+    {
+      "chart_id": "c04_dark_range_table",
+      "chart_name": "Dark range-bar table",
+      "family": "comparison+table",
+      "theme": "bcg_dark",
+      "purpose": "比较",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 8,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "comparison+table",
+        "bcg_dark",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c05_waterfall_cagr",
+      "chart_name": "Growth waterfall + CAGR",
+      "family": "contribution",
+      "theme": "bcg_green",
+      "purpose": "贡献度",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 12,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "contribution",
+        "bcg_green",
+        "贡献度"
+      ]
+    },
+    {
+      "chart_id": "c06_bubble_matrix",
+      "chart_name": "Bubble opportunity matrix",
+      "family": "correlation+distribution",
+      "theme": "bcg_green",
+      "purpose": "相关性",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 13,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "correlation+distribution",
+        "bcg_green",
+        "相关性"
+      ]
+    },
+    {
+      "chart_id": "c07_roadmap_matrix",
+      "chart_name": "Roadmap matrix",
+      "family": "hierarchy+plan",
+      "theme": "bcg_green",
+      "purpose": "层级",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 14,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "hierarchy+plan",
+        "bcg_green",
+        "层级"
+      ]
+    },
+    {
+      "chart_id": "c08_dot_matrix",
+      "chart_name": "Dot-size matrix table",
+      "family": "comparison+table",
+      "theme": "bcg_green",
+      "purpose": "比较",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 17,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "comparison+table",
+        "bcg_green",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c09_kpi_cards",
+      "chart_name": "KPI cards infographic",
+      "family": "kpi+composition",
+      "theme": "bcg_green",
+      "purpose": "KPI",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 18,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "kpi+composition",
+        "bcg_green",
+        "KPI"
+      ]
+    },
+    {
+      "chart_id": "c10_value_chain_heatmap",
+      "chart_name": "Value-chain heatmap",
+      "family": "composition+matrix",
+      "theme": "bcg_green",
+      "purpose": "构成",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 22,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition+matrix",
+        "bcg_green",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c11_kpi_icon_stats",
+      "chart_name": "KPI icon stat cards",
+      "family": "kpi",
+      "theme": "bcg_retail",
+      "purpose": "KPI",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "kpi",
+        "bcg_retail",
+        "KPI"
+      ]
+    },
+    {
+      "chart_id": "c12_before_after_bars",
+      "chart_name": "Before/after bars",
+      "family": "change",
+      "theme": "bcg_retail",
+      "purpose": "变化",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "change",
+        "bcg_retail",
+        "变化"
+      ]
+    },
+    {
+      "chart_id": "c13_cohort_bars",
+      "chart_name": "Cohort vertical bars",
+      "family": "comparison",
+      "theme": "bcg_retail",
+      "purpose": "比较",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "comparison",
+        "bcg_retail",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c14_donut_gauges",
+      "chart_name": "Donut gauges",
+      "family": "composition",
+      "theme": "bcg_retail",
+      "purpose": "构成",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition",
+        "bcg_retail",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c15_highlight_ranked_bars",
+      "chart_name": "Top-highlight ranked bars",
+      "family": "ranking",
+      "theme": "bcg_retail",
+      "purpose": "排名",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "ranking",
+        "bcg_retail",
+        "排名"
+      ]
+    },
+    {
+      "chart_id": "c16_diverging_dual_panel",
+      "chart_name": "Diverging dual panel",
+      "family": "change+comparison",
+      "theme": "bcg_retail",
+      "purpose": "变化归因",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "change+comparison",
+        "bcg_retail",
+        "变化归因"
+      ]
+    },
+    {
+      "chart_id": "c17_adoption_matrix",
+      "chart_name": "AI adoption matrix",
+      "family": "matrix+status",
+      "theme": "bcg_cgf",
+      "purpose": "构成",
+      "source": "零售业务价值链、AI应用分析.pdf",
+      "page": 5,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "matrix+status",
+        "bcg_cgf",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c18_maturity_stacked_bars",
+      "chart_name": "Maturity stacked bars",
+      "family": "composition",
+      "theme": "bcg_cgf",
+      "purpose": "构成",
+      "source": "零售业务价值链、AI应用分析.pdf",
+      "page": 6,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition",
+        "bcg_cgf",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c19_grouped_range_bars",
+      "chart_name": "Grouped range bars",
+      "family": "comparison",
+      "theme": "bcg_cgf",
+      "purpose": "比较",
+      "source": "零售业务价值链、AI应用分析.pdf",
+      "page": 6,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "comparison",
+        "bcg_cgf",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c20_today_future_flow",
+      "chart_name": "Today-future flow",
+      "family": "change+process",
+      "theme": "bcg_cgf",
+      "purpose": "变化",
+      "source": "零售业务价值链、AI应用分析.pdf",
+      "page": 10,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "change+process",
+        "bcg_cgf",
+        "变化"
+      ]
+    },
+    {
+      "chart_id": "c21_tech_stack_layers",
+      "chart_name": "Tech stack layers",
+      "family": "hierarchy",
+      "theme": "bcg_cgf",
+      "purpose": "层级",
+      "source": "零售业务价值链、AI应用分析.pdf",
+      "page": 11,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "hierarchy",
+        "bcg_cgf",
+        "层级"
+      ]
+    },
+    {
+      "chart_id": "c22_booking_center_wide_table",
+      "chart_name": "Booking-center wide table",
+      "family": "ranking+table",
+      "theme": "bcg_green",
+      "purpose": "排名",
+      "source": "排名变化、多指标宽表.pdf",
+      "page": 6,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "ranking+table",
+        "bcg_green",
+        "排名"
+      ]
+    },
+    {
+      "chart_id": "c23_flow_map",
+      "chart_name": "Capital flow map",
+      "family": "flow+geo",
+      "theme": "bcg_green",
+      "purpose": "流向",
+      "source": "排名变化、多指标宽表.pdf",
+      "page": 7,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "flow+geo",
+        "bcg_green",
+        "流向"
+      ]
+    },
+    {
+      "chart_id": "c24_growth_decomposition",
+      "chart_name": "Growth decomposition",
+      "family": "contribution",
+      "theme": "bcg_green",
+      "purpose": "贡献度",
+      "source": "排名变化、多指标宽表.pdf",
+      "page": 9,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "contribution",
+        "bcg_green",
+        "贡献度"
+      ]
+    },
+    {
+      "chart_id": "c25_driver_tree",
+      "chart_name": "Driver tree + levers",
+      "family": "hierarchy+contribution",
+      "theme": "bcg_green",
+      "purpose": "层级",
+      "source": "排名变化、多指标宽表.pdf",
+      "page": 14,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "hierarchy+contribution",
+        "bcg_green",
+        "层级"
+      ]
+    },
+    {
+      "chart_id": "c26_forecast_stacked_cagr",
+      "chart_name": "Forecast stacked + CAGR",
+      "family": "trend+composition",
+      "theme": "bcg_payments",
+      "purpose": "趋势",
+      "source": "趋势预测、财务对标.pdf",
+      "page": 6,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "trend+composition",
+        "bcg_payments",
+        "趋势"
+      ]
+    },
+    {
+      "chart_id": "c27_tsr_index_lines",
+      "chart_name": "TSR index lines",
+      "family": "trend+benchmark",
+      "theme": "bcg_payments",
+      "purpose": "趋势",
+      "source": "趋势预测、财务对标.pdf",
+      "page": 13,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "trend+benchmark",
+        "bcg_payments",
+        "趋势"
+      ]
+    },
+    {
+      "chart_id": "c28_battleground_matrix",
+      "chart_name": "Battleground matrix",
+      "family": "comparison+matrix",
+      "theme": "bcg_payments",
+      "purpose": "比较",
+      "source": "趋势预测、财务对标.pdf",
+      "page": 19,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "comparison+matrix",
+        "bcg_payments",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c29_diverging_sentiment_bars",
+      "chart_name": "Diverging sentiment bars",
+      "family": "distribution+comparison",
+      "theme": "bcg_consumer",
+      "purpose": "分布",
+      "source": "消费趋势、品类热力矩阵.pdf",
+      "page": 2,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "distribution+comparison",
+        "bcg_consumer",
+        "分布"
+      ]
+    },
+    {
+      "chart_id": "c30_grouped_period_bars",
+      "chart_name": "Grouped period bars",
+      "family": "trend+comparison",
+      "theme": "bcg_consumer",
+      "purpose": "趋势",
+      "source": "消费趋势、品类热力矩阵.pdf",
+      "page": 4,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "trend+comparison",
+        "bcg_consumer",
+        "趋势"
+      ]
+    },
+    {
+      "chart_id": "c31_category_heatmap",
+      "chart_name": "Category binary heatmap",
+      "family": "matrix",
+      "theme": "bcg_consumer",
+      "purpose": "构成",
+      "source": "消费趋势、品类热力矩阵.pdf",
+      "page": 5,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "matrix",
+        "bcg_consumer",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c32_donut_matrix",
+      "chart_name": "Donut matrix",
+      "family": "composition+matrix",
+      "theme": "bcg_consumer",
+      "purpose": "构成",
+      "source": "消费趋势、品类热力矩阵.pdf",
+      "page": 8,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition+matrix",
+        "bcg_consumer",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c33_value_multiples",
+      "chart_name": "Value multiples bars",
+      "family": "comparison",
+      "theme": "bcg_consumer",
+      "purpose": "比较",
+      "source": "组合图、价值分解、战略框架.pdf",
+      "page": 4,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "comparison",
+        "bcg_consumer",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c34_value_decomposition",
+      "chart_name": "Core/support value decomposition",
+      "family": "contribution",
+      "theme": "bcg_consumer",
+      "purpose": "贡献度",
+      "source": "组合图、价值分解、战略框架.pdf",
+      "page": 7,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "contribution",
+        "bcg_consumer",
+        "贡献度"
+      ]
+    },
+    {
+      "chart_id": "c35_workflow_impact_table",
+      "chart_name": "Workflow impact table",
+      "family": "table+multi-metric",
+      "theme": "bcg_consumer",
+      "purpose": "比较",
+      "source": "组合图、价值分解、战略框架.pdf",
+      "page": 9,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "table+multi-metric",
+        "bcg_consumer",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c36_stage_distribution",
+      "chart_name": "Stage distribution area",
+      "family": "distribution",
+      "theme": "bcg_consumer",
+      "purpose": "分布",
+      "source": "组合图、价值分解、战略框架.pdf",
+      "page": 14,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "distribution",
+        "bcg_consumer",
+        "分布"
+      ]
+    },
+    {
+      "chart_id": "c37_iceberg_challenges",
+      "chart_name": "Iceberg + challenges",
+      "family": "composition+ranking",
+      "theme": "bcg_consumer",
+      "purpose": "构成",
+      "source": "组合图、价值分解、战略框架.pdf",
+      "page": 18,
+      "render_targets": {
+        "xlsx": "unsupported",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition+ranking",
+        "bcg_consumer",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c38_marimekko",
+      "chart_name": "Marimekko variable-width",
+      "family": "composition+comparison",
+      "theme": "mckinsey",
+      "purpose": "构成",
+      "source": "变宽柱状图（Marimekko 类图表）.pdf",
+      "page": 46,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "composition+comparison",
+        "mckinsey",
+        "构成"
+      ]
+    },
+    {
+      "chart_id": "c39_small_multiples",
+      "chart_name": "Small multiples grid",
+      "family": "comparison+facet",
+      "theme": "mckinsey",
+      "purpose": "比较",
+      "source": "多维度小多图.pdf",
+      "page": 130,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "comparison+facet",
+        "mckinsey",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c40_dot_distribution",
+      "chart_name": "Cleveland dot distribution",
+      "family": "distribution",
+      "theme": "mckinsey",
+      "purpose": "分布",
+      "source": "分布点图、多指标数据条表格.pdf",
+      "page": 17,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "distribution",
+        "mckinsey",
+        "分布"
+      ]
+    },
+    {
+      "chart_id": "c41_data_bar_table",
+      "chart_name": "Multi-metric data-bar table",
+      "family": "table",
+      "theme": "mckinsey",
+      "purpose": "比较",
+      "source": "分布点图、多指标数据条表格.pdf",
+      "page": 11,
+      "render_targets": {
+        "xlsx": "partial",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "table",
+        "mckinsey",
+        "比较"
+      ]
+    },
+    {
+      "chart_id": "c42_posneg_stacked_contribution",
+      "chart_name": "Pos/neg stacked contribution",
+      "family": "contribution",
+      "theme": "mckinsey",
+      "purpose": "贡献度",
+      "source": "正负向堆叠贡献图.pdf",
+      "page": 9,
+      "render_targets": {
+        "xlsx": "native",
+        "html": "native",
+        "png": "native"
+      },
+      "tags": [
+        "contribution",
+        "mckinsey",
+        "贡献度"
+      ]
+    }
+  ]
+}

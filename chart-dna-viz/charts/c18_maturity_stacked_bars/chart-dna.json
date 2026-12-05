@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0.0",
+  "chart_id": "c18_maturity_stacked_bars",
+  "chart_name": "Maturity stacked bars",
+  "source": {
+    "file_name": "零售业务价值链、AI应用分析.pdf",
+    "file_hash": null,
+    "page_number": 6,
+    "source_url": null,
+    "bounding_box": null,
+    "extraction_method": "hybrid",
+    "_prov": "observed",
+    "_basis": "vector fills + text + rendered crop"
+  },
+  "semantic_intent": {
+    "purpose": "构成",
+    "family": "composition",
+    "scenarios": "consulting report data visualization",
+    "selection_condition": "match data shape to data_contract",
+    "_prov": "derived"
+  },
+  "data_contract": {
+    "fields_shape": {
+      "_source": "str",
+      "groups": [
+        {
+          "name": "str",
+          "segments": [
+            {
+              "label": "str",
+              "value": "int",
+              "color": "str"
+            }
+          ]
+        }
+      ]
+    },
+    "_prov": "derived",
+    "_basis": "inferred from validated example data structure",
+    "null_rule": "None/NaN skipped or shown as dash",
+    "negative_rule": "supported where anatomy allows (diverging/waterfall/bar)",
+    "normalization": "100% stacked types normalize per column/group"
+  },
+  "chart_anatomy": {
+    "family": "composition",
+    "renderer_type": "stacked_h",
+    "composite": false,
+    "_prov": "observed"
+  },
+  "visual_encoding": {
+    "primary_marks": "stacked_h",
+    "channels": "position/length/area/color per anatomy",
+    "_prov": "derived"
+  },
+  "color_system": {
+    "theme": "bcg_cgf",
+    "_prov": "observed",
+    "primary": null,
+    "accent": "#06E1AC",
+    "background": "#FFFFFF",
+    "surface": "#F2EEEA",
+    "text": "#002C12",
+    "muted": "#666666",
+    "positive": null,
+    "negative": null,
+    "categorical": [
+      "#06E1AC",
+      "#1CA8AE",
+      "#4A53BB",
+      "#23BE61",
+      "#002C12"
+    ],
+    "palette_exact": {
+      "ink": "#002C12",
+      "mint": "#06E1AC",
+      "mint_pale": "#D4FDF3",
+      "teal": "#1CA8AE",
+      "indigo": "#4A53BB",
+      "green": "#23BE61",
+      "warm_white": "#F2EEEA",
+      "sand": "#E1D7CC",
+      "background": "#FFFFFF",
+      "text": "#002C12"
+    }
+  },
+  "typography": {
+    "family": [
+      "Arial",
+      "Helvetica"
+    ],
+    "cjk_fallback": [
+      "Microsoft YaHei",
+      "PingFang SC"
+    ],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted.",
+    "title_pt": {
+      "value": 15,
+      "_prov": "estimated",
+      "_basis": "rendered cap-height vs canvas"
+    },
+    "label_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered label height"
+    },
+    "value_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered value height"
+    },
+    "note_pt": {
+      "value": 7.5,
+      "_prov": "estimated",
+      "_basis": "rendered footnote height"
+    },
+    "number_format": {
+      "thousands": true,
+      "percent_suffix": "%",
+      "_prov": "observed"
+    }
+  },
+  "layout": {
+    "canvas_aspect": {
+      "value": "auto-by-data",
+      "_prov": "derived"
+    },
+    "title_position": "top-left",
+    "legend_position": "bottom",
+    "source_position": "bottom-left",
+    "plot_area_ratio": {
+      "value": 0.78,
+      "_prov": "estimated",
+      "_basis": "axes fraction in template"
+    },
+    "adaptive": "figure height scales with row/category count",
+    "_prov": "observed"
+  },
+  "axis_system": {
+    "scale": "linear unless noted",
+    "zero_baseline": false,
+    "dynamic_range": "auto from data with headroom",
+    "distortion": "none (true proportions)",
+    "_prov": "derived"
+  },
+  "annotation": {
+    "title": "Maturity stacked bars",
+    "subtitle": null,
+    "source": "Source: 零售业务价值链、AI应用分析 (example data)",
+    "label_rule": "value labels on marks; conclusion title regenerated from new data",
+    "_prov": "observed"
+  },
+  "geometry": {
+    "bar_width": "configurable",
+    "connector_dash": [
+      3,
+      2
+    ],
+    "corner_radius": "small on cards/pills",
+    "_prov": "observed"
+  },
+  "interaction": {
+    "tooltip": null,
+    "legend_toggle": null,
+    "filter": null,
+    "zoom": null,
+    "drilldown": null,
+    "linked": null,
+    "animation": null,
+    "_prov": "null",
+    "_basis": "static PDF source; no interaction observed",
+    "proposed_enhancement": "hover tooltip + legend toggle in HTML target"
+  },
+  "fidelity_constraints": {
+    "must_preserve": [
+      "水平100%堆叠",
+      "段内百分数",
+      "三段色",
+      "组名左置",
+      "小段外标"
+    ],
+    "forbidden": [
+      "fabricated precise fonts/colors/data",
+      "distorted proportions",
+      "cropped labels"
+    ],
+    "adaptive_properties": [
+      "axis range",
+      "figure height",
+      "legend count",
+      "label placement",
+      "positive/negative color",
+      "sort order"
+    ],
+    "style_prompt_seed": "horizontal 100% stacked maturity distribution bars"
+  },
+  "render_targets": {
+    "xlsx": {
+      "support": "native",
+      "engine": "xlsxwriter",
+      "note": "native chart bound to data sheet",
+      "tabular": {
+        "categories": [
+          "CPG",
+          "RETAIL"
+        ],
+        "series": [
+          {
+            "name": "Behind",
+            "values": [
+              6,
+              40
+            ],
+            "color": "#06E1AC"
+          },
+          {
+            "name": "Explorers",
+            "values": [
+              76,
+              15
+            ],
+            "color": "#1CA8AE"
+          },
+          {
+            "name": "Scaling impact",
+            "values": [
+              18,
+              45
+            ],
+            "color": "#4A53BB"
+          }
+        ],
+        "orientation": "horizontal",
+        "stack": true,
+        "chart_kind": "bar"
+      }
+    },
+    "html": {
+      "support": "native",
+      "engine": "offline SVG + embedded data + hover tooltip"
+    },
+    "png": {
+      "support": "native",
+      "engine": "matplotlib",
+      "density": "2x"
+    }
+  },
+  "evidence": [
+    {
+      "type": "vector_fill",
+      "source": "零售业务价值链、AI应用分析.pdf",
+      "page": 6,
+      "_prov": "observed"
+    },
+    {
+      "type": "rendered_crop",
+      "source": "零售业务价值链、AI应用分析.pdf",
+      "page": 6,
+      "_prov": "observed"
+    }
+  ],
+  "quality_assessment": {
+    "status": "assessed",
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "visual_status": "estimated",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok"
+  },
+  "tags": [
+    "composition",
+    "bcg_cgf",
+    "构成"
+  ]
+}

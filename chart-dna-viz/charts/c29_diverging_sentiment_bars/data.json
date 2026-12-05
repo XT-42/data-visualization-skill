@@ -1,0 +1,75 @@
+{
+  "_source": "BCG Global Consumer Radar (Nov 2025), p2. Public survey figures.",
+  "left_label": "DISAGREE",
+  "right_label": "AGREE",
+  "left_color": "#C4B5A4",
+  "right_color": "#21BF61",
+  "rows": [
+    {
+      "label": "France",
+      "group": "Developed markets",
+      "left": 5,
+      "right": 72
+    },
+    {
+      "label": "Germany",
+      "group": "Developed markets",
+      "left": 8,
+      "right": 70
+    },
+    {
+      "label": "UK",
+      "group": "Developed markets",
+      "left": 6,
+      "right": 69
+    },
+    {
+      "label": "US",
+      "group": "Developed markets",
+      "left": 20,
+      "right": 46
+    },
+    {
+      "label": "Japan",
+      "group": "Developed markets",
+      "left": 7,
+      "right": 34
+    },
+    {
+      "label": "Mexico",
+      "group": "Developing markets",
+      "left": 17,
+      "right": 45
+    },
+    {
+      "label": "Brazil",
+      "group": "Developing markets",
+      "left": 18,
+      "right": 52
+    },
+    {
+      "label": "India",
+      "group": "Developing markets",
+      "left": 26,
+      "right": 43
+    },
+    {
+      "label": "China",
+      "group": "Developing markets",
+      "left": 19,
+      "right": 23
+    }
+  ],
+  "summary": [
+    {
+      "label": "Developed markets",
+      "value": "50%",
+      "color": "#D82216"
+    },
+    {
+      "label": "Developing markets",
+      "value": "22%",
+      "color": "#F48067"
+    }
+  ]
+}

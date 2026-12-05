@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0.0",
+  "chart_id": "c16_diverging_dual_panel",
+  "chart_name": "Diverging dual panel",
+  "source": {
+    "file_name": "零售趋势、信息图设计.pdf",
+    "file_hash": null,
+    "page_number": 1,
+    "source_url": null,
+    "bounding_box": null,
+    "extraction_method": "hybrid",
+    "_prov": "observed",
+    "_basis": "vector fills + text + rendered crop"
+  },
+  "semantic_intent": {
+    "purpose": "变化归因",
+    "family": "change+comparison",
+    "scenarios": "consulting report data visualization",
+    "selection_condition": "match data shape to data_contract",
+    "_prov": "derived"
+  },
+  "data_contract": {
+    "fields_shape": {
+      "_source": "str",
+      "left_title": "str",
+      "right_title": "str",
+      "left_format": "str",
+      "right_format": "str",
+      "categories": [
+        {
+          "label": "str",
+          "color": "str",
+          "diverging_value": "float",
+          "companion_value": "float"
+        }
+      ]
+    },
+    "_prov": "derived",
+    "_basis": "inferred from validated example data structure",
+    "null_rule": "None/NaN skipped or shown as dash",
+    "negative_rule": "supported where anatomy allows (diverging/waterfall/bar)",
+    "normalization": "100% stacked types normalize per column/group"
+  },
+  "chart_anatomy": {
+    "family": "change+comparison",
+    "renderer_type": "diverging_dual",
+    "composite": true,
+    "_prov": "observed"
+  },
+  "visual_encoding": {
+    "primary_marks": "diverging_dual",
+    "channels": "position/length/area/color per anatomy",
+    "_prov": "derived"
+  },
+  "color_system": {
+    "theme": "bcg_retail",
+    "_prov": "observed",
+    "primary": "#287540",
+    "accent": "#21BF61",
+    "background": "#FFFFFF",
+    "surface": "#DCF9E3",
+    "text": "#1A1A1A",
+    "muted": "#666666",
+    "positive": "#21BF61",
+    "negative": "#F48067",
+    "categorical": [
+      "#21BF61",
+      "#A97CDD",
+      "#76B9F4",
+      "#FFE68F",
+      "#FFB66C"
+    ],
+    "palette_exact": {
+      "primary": "#287540",
+      "accent": "#21BF61",
+      "coral": "#F48067",
+      "coral_light": "#F7A491",
+      "orange": "#FFB66C",
+      "yellow_light": "#FFE68F",
+      "yellow": "#FFCF24",
+      "blue": "#0977D7",
+      "blue_light": "#76B9F4",
+      "purple": "#A97CDD",
+      "warm_gray": "#DFD7CD",
+      "warm_gray2": "#E8DBD3",
+      "card": "#DCF9E3",
+      "track": "#E5E5E5",
+      "background": "#FFFFFF",
+      "text": "#1A1A1A"
+    }
+  },
+  "typography": {
+    "family": [
+      "Arial",
+      "Helvetica"
+    ],
+    "cjk_fallback": [
+      "Microsoft YaHei",
+      "PingFang SC"
+    ],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted.",
+    "title_pt": {
+      "value": 15,
+      "_prov": "estimated",
+      "_basis": "rendered cap-height vs canvas"
+    },
+    "label_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered label height"
+    },
+    "value_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered value height"
+    },
+    "note_pt": {
+      "value": 7.5,
+      "_prov": "estimated",
+      "_basis": "rendered footnote height"
+    },
+    "number_format": {
+      "thousands": true,
+      "percent_suffix": "%",
+      "_prov": "observed"
+    }
+  },
+  "layout": {
+    "canvas_aspect": {
+      "value": "auto-by-data",
+      "_prov": "derived"
+    },
+    "title_position": "top-left",
+    "legend_position": "bottom",
+    "source_position": "bottom-left",
+    "plot_area_ratio": {
+      "value": 0.78,
+      "_prov": "estimated",
+      "_basis": "axes fraction in template"
+    },
+    "adaptive": "figure height scales with row/category count",
+    "_prov": "observed"
+  },
+  "axis_system": {
+    "scale": "linear unless noted",
+    "zero_baseline": false,
+    "dynamic_range": "auto from data with headroom",
+    "distortion": "none (true proportions)",
+    "_prov": "derived"
+  },
+  "annotation": {
+    "title": "Diverging dual panel",
+    "subtitle": null,
+    "source": "Source: 零售趋势、信息图设计 (example data)",
+    "label_rule": "value labels on marks; conclusion title regenerated from new data",
+    "_prov": "observed"
+  },
+  "geometry": {
+    "bar_width": "configurable",
+    "connector_dash": [
+      3,
+      2
+    ],
+    "corner_radius": "small on cards/pills",
+    "_prov": "observed"
+  },
+  "interaction": {
+    "tooltip": null,
+    "legend_toggle": null,
+    "filter": null,
+    "zoom": null,
+    "drilldown": null,
+    "linked": null,
+    "animation": null,
+    "_prov": "null",
+    "_basis": "static PDF source; no interaction observed",
+    "proposed_enhancement": "hover tooltip + legend toggle in HTML target"
+  },
+  "fidelity_constraints": {
+    "must_preserve": [
+      "零轴发散条",
+      "伴随指标面板",
+      "类别专属色贯穿",
+      "底轨暖灰",
+      "正负双向"
+    ],
+    "forbidden": [
+      "fabricated precise fonts/colors/data",
+      "distorted proportions",
+      "cropped labels"
+    ],
+    "adaptive_properties": [
+      "axis range",
+      "figure height",
+      "legend count",
+      "label placement",
+      "positive/negative color",
+      "sort order"
+    ],
+    "style_prompt_seed": "diverging bars + companion metric panel, shared category colors"
+  },
+  "render_targets": {
+    "xlsx": {
+      "support": "partial",
+      "engine": "xlsxwriter",
+      "note": "conditional formatting"
+    },
+    "html": {
+      "support": "native",
+      "engine": "offline SVG + embedded data + hover tooltip"
+    },
+    "png": {
+      "support": "native",
+      "engine": "matplotlib",
+      "density": "2x"
+    }
+  },
+  "evidence": [
+    {
+      "type": "vector_fill",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "_prov": "observed"
+    },
+    {
+      "type": "rendered_crop",
+      "source": "零售趋势、信息图设计.pdf",
+      "page": 1,
+      "_prov": "observed"
+    }
+  ],
+  "quality_assessment": {
+    "status": "assessed",
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "visual_status": "estimated",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok"
+  },
+  "tags": [
+    "change+comparison",
+    "bcg_retail",
+    "变化归因"
+  ]
+}

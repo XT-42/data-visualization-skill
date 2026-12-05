@@ -1,0 +1,147 @@
+{
+  "_source": "BCG Global Wealth Report 2025, Exhibit 3 (p7). CAGR and 5-year inflow figures are published; node coordinates and flow routing are illustrative parameterization (map silhouette simplified).",
+  "inflow_unit": "bn",
+  "nodes": [
+    {
+      "label": "US",
+      "x": 20,
+      "y": 62,
+      "cagr": 4.2,
+      "inflow": 331
+    },
+    {
+      "label": "Switzerland",
+      "x": 47,
+      "y": 72,
+      "cagr": 4.6,
+      "inflow": 685
+    },
+    {
+      "label": "UAE",
+      "x": 60,
+      "y": 50,
+      "cagr": 6.6,
+      "inflow": 245
+    },
+    {
+      "label": "Singapore",
+      "x": 76,
+      "y": 38,
+      "cagr": 7.6,
+      "inflow": 850
+    },
+    {
+      "label": "Hong Kong",
+      "x": 83,
+      "y": 56,
+      "cagr": 6.3,
+      "inflow": 951
+    }
+  ],
+  "sources": [
+    {
+      "label": "Western Europe",
+      "x": 44,
+      "y": 84
+    },
+    {
+      "label": "Central & South America",
+      "x": 16,
+      "y": 34
+    },
+    {
+      "label": "Middle East",
+      "x": 57,
+      "y": 62
+    },
+    {
+      "label": "Asia excl. Japan",
+      "x": 72,
+      "y": 66
+    },
+    {
+      "label": "Japan",
+      "x": 90,
+      "y": 70
+    },
+    {
+      "label": "Oceania",
+      "x": 88,
+      "y": 24
+    }
+  ],
+  "flows": [
+    {
+      "from": [
+        16,
+        34
+      ],
+      "to": "US",
+      "value": 119
+    },
+    {
+      "from": [
+        44,
+        84
+      ],
+      "to": "US",
+      "value": 73
+    },
+    {
+      "from": [
+        57,
+        62
+      ],
+      "to": "Switzerland",
+      "value": 263
+    },
+    {
+      "from": [
+        72,
+        66
+      ],
+      "to": "Switzerland",
+      "value": 175
+    },
+    {
+      "from": [
+        57,
+        62
+      ],
+      "to": "UAE",
+      "value": 107
+    },
+    {
+      "from": [
+        72,
+        66
+      ],
+      "to": "UAE",
+      "value": 48
+    },
+    {
+      "from": [
+        72,
+        66
+      ],
+      "to": "Singapore",
+      "value": 682
+    },
+    {
+      "from": [
+        72,
+        66
+      ],
+      "to": "Hong Kong",
+      "value": 843
+    },
+    {
+      "from": [
+        88,
+        24
+      ],
+      "to": "Hong Kong",
+      "value": 27
+    }
+  ]
+}

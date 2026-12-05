@@ -1,0 +1,81 @@
+{
+  "_source": "BCG Global Wealth Report 2025, Exhibits 4 & 5 (p9/p11). Published shares. APAC M&A (2%) and LATAM splits are estimates; LATAM Market/FX was strongly negative (currency depreciation) - only net positive contribution of other levers shown, per report note.",
+  "segment_labels": [
+    "Organic growth",
+    "NNA from new advisors",
+    "M&A",
+    "Market and FX"
+  ],
+  "columns": [
+    {
+      "name": "Overall",
+      "total_growth": "+7.2% p.a.",
+      "segments": [
+        28,
+        31,
+        9,
+        32
+      ],
+      "kpi": {
+        "size": "$191T",
+        "cagr": "+6.2% p.a."
+      }
+    },
+    {
+      "name": "North America",
+      "total_growth": "+8.4% p.a.",
+      "segments": [
+        22,
+        22,
+        6,
+        49
+      ],
+      "kpi": {
+        "size": "$88T",
+        "cagr": "+7.9% p.a."
+      }
+    },
+    {
+      "name": "EMEA",
+      "total_growth": "+4.7% p.a.",
+      "segments": [
+        22,
+        47,
+        17,
+        13
+      ],
+      "kpi": {
+        "size": "$38T",
+        "cagr": "+3.2% p.a."
+      }
+    },
+    {
+      "name": "APAC",
+      "total_growth": "+8.2% p.a.",
+      "segments": [
+        9,
+        39,
+        2,
+        50
+      ],
+      "kpi": {
+        "size": "$61T",
+        "cagr": "+6.3% p.a."
+      }
+    },
+    {
+      "name": "LATAM",
+      "total_growth": "+2.9% p.a.",
+      "segments": [
+        1,
+        2,
+        52,
+        47
+      ],
+      "kpi": {
+        "size": "$4T",
+        "cagr": "+3.4% p.a."
+      }
+    }
+  ]
+}

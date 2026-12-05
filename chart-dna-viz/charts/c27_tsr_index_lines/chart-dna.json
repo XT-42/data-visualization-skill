@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.0.0",
+  "chart_id": "c27_tsr_index_lines",
+  "chart_name": "TSR index lines",
+  "source": {
+    "file_name": "趋势预测、财务对标.pdf",
+    "file_hash": null,
+    "page_number": 13,
+    "source_url": null,
+    "bounding_box": null,
+    "extraction_method": "hybrid",
+    "_prov": "observed",
+    "_basis": "vector fills + text + rendered crop"
+  },
+  "semantic_intent": {
+    "purpose": "趋势",
+    "family": "trend+benchmark",
+    "scenarios": "consulting report data visualization",
+    "selection_condition": "match data shape to data_contract",
+    "_prov": "derived"
+  },
+  "data_contract": {
+    "fields_shape": {
+      "_source": "str",
+      "base_label": "str",
+      "periods": [
+        "str"
+      ],
+      "series": [
+        {
+          "name": "str",
+          "color": "str",
+          "values": [
+            "int"
+          ],
+          "annual_tsr": "int"
+        }
+      ]
+    },
+    "_prov": "derived",
+    "_basis": "inferred from validated example data structure",
+    "null_rule": "None/NaN skipped or shown as dash",
+    "negative_rule": "supported where anatomy allows (diverging/waterfall/bar)",
+    "normalization": "100% stacked types normalize per column/group"
+  },
+  "chart_anatomy": {
+    "family": "trend+benchmark",
+    "renderer_type": "line",
+    "composite": false,
+    "_prov": "observed"
+  },
+  "visual_encoding": {
+    "primary_marks": "line",
+    "channels": "position/length/area/color per anatomy",
+    "_prov": "derived"
+  },
+  "color_system": {
+    "theme": "bcg_payments",
+    "_prov": "observed",
+    "primary": "#21BF61",
+    "accent": "#21BF61",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text": "#111111",
+    "muted": "#666666",
+    "positive": "#21BF61",
+    "negative": null,
+    "categorical": [
+      "#038C8C",
+      "#E8AB00",
+      "#454AC1",
+      "#08722E",
+      "#843B09",
+      "#00E2AD",
+      "#B1B1B1",
+      "#A08307",
+      "#535353",
+      "#21BF61"
+    ],
+    "palette_exact": {
+      "neon": "#96F877",
+      "ink": "#0C2B15",
+      "accent": "#21BF61",
+      "teal": "#038C8C",
+      "amber": "#E8AB00",
+      "indigo": "#454AC1",
+      "green": "#08722E",
+      "mint": "#00E2AD",
+      "brown": "#843B09",
+      "olive": "#A08307",
+      "pale1": "#D6F6DE",
+      "pale2": "#85DDA8",
+      "pale3": "#E3FDDB",
+      "background": "#FFFFFF",
+      "text": "#111111"
+    }
+  },
+  "typography": {
+    "family": [
+      "Arial",
+      "Helvetica"
+    ],
+    "cjk_fallback": [
+      "Microsoft YaHei",
+      "PingFang SC"
+    ],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted.",
+    "title_pt": {
+      "value": 15,
+      "_prov": "estimated",
+      "_basis": "rendered cap-height vs canvas"
+    },
+    "label_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered label height"
+    },
+    "value_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered value height"
+    },
+    "note_pt": {
+      "value": 7.5,
+      "_prov": "estimated",
+      "_basis": "rendered footnote height"
+    },
+    "number_format": {
+      "thousands": true,
+      "percent_suffix": "%",
+      "_prov": "observed"
+    }
+  },
+  "layout": {
+    "canvas_aspect": {
+      "value": "auto-by-data",
+      "_prov": "derived"
+    },
+    "title_position": "top-left",
+    "legend_position": "bottom",
+    "source_position": "bottom-left",
+    "plot_area_ratio": {
+      "value": 0.78,
+      "_prov": "estimated",
+      "_basis": "axes fraction in template"
+    },
+    "adaptive": "figure height scales with row/category count",
+    "_prov": "observed"
+  },
+  "axis_system": {
+    "scale": "linear unless noted",
+    "zero_baseline": false,
+    "dynamic_range": "auto from data with headroom",
+    "distortion": "none (true proportions)",
+    "_prov": "derived"
+  },
+  "annotation": {
+    "title": "TSR index lines",
+    "subtitle": null,
+    "source": "Source: 趋势预测、财务对标 (example data)",
+    "label_rule": "value labels on marks; conclusion title regenerated from new data",
+    "_prov": "observed"
+  },
+  "geometry": {
+    "bar_width": "configurable",
+    "connector_dash": [
+      3,
+      2
+    ],
+    "corner_radius": "small on cards/pills",
+    "_prov": "observed"
+  },
+  "interaction": {
+    "tooltip": null,
+    "legend_toggle": null,
+    "filter": null,
+    "zoom": null,
+    "drilldown": null,
+    "linked": null,
+    "animation": null,
+    "_prov": "null",
+    "_basis": "static PDF source; no interaction observed",
+    "proposed_enhancement": "hover tooltip + legend toggle in HTML target"
+  },
+  "fidelity_constraints": {
+    "must_preserve": [
+      "基期=100多线",
+      "系列专属色",
+      "右侧年均TSR表",
+      "网格浅",
+      "指数化"
+    ],
+    "forbidden": [
+      "fabricated precise fonts/colors/data",
+      "distorted proportions",
+      "cropped labels"
+    ],
+    "adaptive_properties": [
+      "axis range",
+      "figure height",
+      "legend count",
+      "label placement",
+      "positive/negative color",
+      "sort order"
+    ],
+    "style_prompt_seed": "indexed multi-line benchmark with annual TSR legend table"
+  },
+  "render_targets": {
+    "xlsx": {
+      "support": "native",
+      "engine": "xlsxwriter",
+      "note": "native chart bound to data sheet",
+      "tabular": {
+        "categories": [
+          "June 2022",
+          "June 2023",
+          "June 2024",
+          "June 2025",
+          "June 2026"
+        ],
+        "series": [
+          {
+            "name": "Buy now, pay later",
+            "values": [
+              100,
+              86,
+              276,
+              1545,
+              1287
+            ],
+            "color": "#038C8C"
+          },
+          {
+            "name": "Digital assets",
+            "values": [
+              100,
+              154,
+              486,
+              768,
+              306
+            ],
+            "color": "#E8AB00"
+          },
+          {
+            "name": "Card issuers",
+            "values": [
+              100,
+              114,
+              164,
+              234,
+              286
+            ],
+            "color": "#454AC1"
+          },
+          {
+            "name": "S&P 500",
+            "values": [
+              100,
+              122,
+              151,
+              176,
+              215
+            ],
+            "color": "#08722E"
+          },
+          {
+            "name": "Networks",
+            "values": [
+              100,
+              119,
+              144,
+              200,
+              174
+            ],
+            "color": "#843B09"
+          },
+          {
+            "name": "SaaS",
+            "values": [
+              100,
+              125,
+              142,
+              188,
+              178
+            ],
+            "color": "#00E2AD"
+          },
+          {
+            "name": "Overall payments",
+            "values": [
+              100,
+              112,
+              122,
+              156,
+              127
+            ],
+            "color": "#B1B1B1"
+          },
+          {
+            "name": "Cross border",
+            "values": [
+              100,
+              142,
+              110,
+              122,
+              130
+            ],
+            "color": "#A08307"
+          },
+          {
+            "name": "Others",
+            "values": [
+              100,
+              83,
+              95,
+              102,
+              78
+            ],
+            "color": "#535353"
+          },
+          {
+            "name": "Acquirers and processors",
+            "values": [
+              100,
+              98,
+              102,
+              98,
+              56
+            ],
+            "color": "#21BF61"
+          }
+        ],
+        "chart_kind": "line"
+      }
+    },
+    "html": {
+      "support": "native",
+      "engine": "offline SVG + embedded data + hover tooltip"
+    },
+    "png": {
+      "support": "native",
+      "engine": "matplotlib",
+      "density": "2x"
+    }
+  },
+  "evidence": [
+    {
+      "type": "vector_fill",
+      "source": "趋势预测、财务对标.pdf",
+      "page": 13,
+      "_prov": "observed"
+    },
+    {
+      "type": "rendered_crop",
+      "source": "趋势预测、财务对标.pdf",
+      "page": 13,
+      "_prov": "observed"
+    }
+  ],
+  "quality_assessment": {
+    "status": "assessed",
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "visual_status": "estimated",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok"
+  },
+  "tags": [
+    "trend+benchmark",
+    "bcg_payments",
+    "趋势"
+  ]
+}

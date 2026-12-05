@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0.0",
+  "chart_id": "c04_dark_range_table",
+  "chart_name": "Dark range-bar table",
+  "source": {
+    "file_name": "复杂组合图表、增长贡献分析.pdf",
+    "file_hash": null,
+    "page_number": 8,
+    "source_url": null,
+    "bounding_box": null,
+    "extraction_method": "hybrid",
+    "_prov": "observed",
+    "_basis": "vector fills + text + rendered crop"
+  },
+  "semantic_intent": {
+    "purpose": "比较",
+    "family": "comparison+table",
+    "scenarios": "consulting report data visualization",
+    "selection_condition": "match data shape to data_contract",
+    "_prov": "derived"
+  },
+  "data_contract": {
+    "fields_shape": {
+      "_source": "str",
+      "headers": {
+        "market": "str",
+        "aum": "str",
+        "cagr": "str",
+        "firms": "str",
+        "definition": "str"
+      },
+      "rows": [
+        {
+          "market": "str",
+          "aum_min": "int",
+          "aum_max": "int",
+          "aum_text": "str",
+          "cagr": "str",
+          "firms": "str",
+          "definition": "str"
+        }
+      ]
+    },
+    "_prov": "derived",
+    "_basis": "inferred from validated example data structure",
+    "null_rule": "None/NaN skipped or shown as dash",
+    "negative_rule": "supported where anatomy allows (diverging/waterfall/bar)",
+    "normalization": "100% stacked types normalize per column/group"
+  },
+  "chart_anatomy": {
+    "family": "comparison+table",
+    "renderer_type": "range_table",
+    "composite": false,
+    "_prov": "observed"
+  },
+  "visual_encoding": {
+    "primary_marks": "range_table",
+    "channels": "position/length/area/color per anatomy",
+    "_prov": "derived"
+  },
+  "color_system": {
+    "theme": "bcg_dark",
+    "_prov": "observed",
+    "primary": "#197A56",
+    "accent": "#21BF61",
+    "background": "#2B2D30",
+    "surface": "#3A3D41",
+    "text": "#FFFFFF",
+    "muted": "#B1B1B1",
+    "positive": "#21BF61",
+    "negative": null,
+    "categorical": [
+      "#21BF61",
+      "#197A56",
+      "#7EF473",
+      "#A8F0B8"
+    ],
+    "palette_exact": {
+      "primary": "#197A56",
+      "accent": "#21BF61",
+      "background": "#2B2D30",
+      "surface": "#3A3D41",
+      "text": "#FFFFFF",
+      "muted": "#B1B1B1",
+      "grid": "#535353"
+    }
+  },
+  "typography": {
+    "family": [
+      "Arial",
+      "Helvetica"
+    ],
+    "cjk_fallback": [
+      "Microsoft YaHei",
+      "PingFang SC"
+    ],
+    "_prov": "proposed",
+    "_basis": "Source fonts (Henderson BCG Sans, McKinsey Sans, Bower) are proprietary embedded subsets, not reusable; Arial/Helvetica substituted.",
+    "title_pt": {
+      "value": 15,
+      "_prov": "estimated",
+      "_basis": "rendered cap-height vs canvas"
+    },
+    "label_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered label height"
+    },
+    "value_pt": {
+      "value": 9,
+      "_prov": "estimated",
+      "_basis": "rendered value height"
+    },
+    "note_pt": {
+      "value": 7.5,
+      "_prov": "estimated",
+      "_basis": "rendered footnote height"
+    },
+    "number_format": {
+      "thousands": true,
+      "percent_suffix": "%",
+      "_prov": "observed"
+    }
+  },
+  "layout": {
+    "canvas_aspect": {
+      "value": "auto-by-data",
+      "_prov": "derived"
+    },
+    "title_position": "top-left",
+    "legend_position": "bottom",
+    "source_position": "bottom-left",
+    "plot_area_ratio": {
+      "value": 0.78,
+      "_prov": "estimated",
+      "_basis": "axes fraction in template"
+    },
+    "adaptive": "figure height scales with row/category count",
+    "_prov": "observed"
+  },
+  "axis_system": {
+    "scale": "linear unless noted",
+    "zero_baseline": false,
+    "dynamic_range": "auto from data with headroom",
+    "distortion": "none (true proportions)",
+    "_prov": "derived"
+  },
+  "annotation": {
+    "title": "Dark range-bar table",
+    "subtitle": null,
+    "source": "Source: 复杂组合图表、增长贡献分析 (example data)",
+    "label_rule": "value labels on marks; conclusion title regenerated from new data",
+    "_prov": "observed"
+  },
+  "geometry": {
+    "bar_width": "configurable",
+    "connector_dash": [
+      3,
+      2
+    ],
+    "corner_radius": "small on cards/pills",
+    "_prov": "observed"
+  },
+  "interaction": {
+    "tooltip": null,
+    "legend_toggle": null,
+    "filter": null,
+    "zoom": null,
+    "drilldown": null,
+    "linked": null,
+    "animation": null,
+    "_prov": "null",
+    "_basis": "static PDF source; no interaction observed",
+    "proposed_enhancement": "hover tooltip + legend toggle in HTML target"
+  },
+  "fidelity_constraints": {
+    "must_preserve": [
+      "深色背景",
+      "区间条共同起点",
+      "亮绿区间帽",
+      "多文本列",
+      "细分隔线"
+    ],
+    "forbidden": [
+      "fabricated precise fonts/colors/data",
+      "distorted proportions",
+      "cropped labels"
+    ],
+    "adaptive_properties": [
+      "axis range",
+      "figure height",
+      "legend count",
+      "label placement",
+      "positive/negative color",
+      "sort order"
+    ],
+    "style_prompt_seed": "dark theme table with common-origin range bars and text columns"
+  },
+  "render_targets": {
+    "xlsx": {
+      "support": "partial",
+      "engine": "xlsxwriter",
+      "note": "conditional formatting"
+    },
+    "html": {
+      "support": "native",
+      "engine": "offline SVG + embedded data + hover tooltip"
+    },
+    "png": {
+      "support": "native",
+      "engine": "matplotlib",
+      "density": "2x"
+    }
+  },
+  "evidence": [
+    {
+      "type": "vector_fill",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 8,
+      "_prov": "observed"
+    },
+    {
+      "type": "rendered_crop",
+      "source": "复杂组合图表、增长贡献分析.pdf",
+      "page": 8,
+      "_prov": "observed"
+    }
+  ],
+  "quality_assessment": {
+    "status": "assessed",
+    "score": 100,
+    "breakdown": {
+      "data": 30,
+      "structure": 25,
+      "visual": 20,
+      "layout": 15,
+      "reuse": 10
+    },
+    "visual_status": "estimated",
+    "cross_format": {
+      "png": "ok",
+      "html": "ok",
+      "xlsx": "ok-editable"
+    },
+    "robustness": "ok"
+  },
+  "tags": [
+    "comparison+table",
+    "bcg_dark",
+    "比较"
+  ]
+}

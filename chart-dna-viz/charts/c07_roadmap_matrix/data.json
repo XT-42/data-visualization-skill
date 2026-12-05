@@ -1,0 +1,78 @@
+{
+  "_source": "Structure replicates BCG Global Wealth Report 2026 Exhibit 6 (p14). Bullet texts are GENERICIZED example content (original strategic text is BCG copyrighted); replace with your own.",
+  "stages": [
+    "Define target clients and build the basics",
+    "Expand offering and scale client base",
+    "Differentiate clients and deepen capabilities"
+  ],
+  "rows": [
+    {
+      "capability": "Coverage model",
+      "cells": [
+        [
+          "Segment the retail client base",
+          "Pick top-performing relationship managers"
+        ],
+        [
+          "Add a structured sales process for new clients",
+          "Build a talent and incentive system"
+        ],
+        [
+          "Introduce finer client tiering",
+          "Launch a digital-hybrid coverage model"
+        ]
+      ]
+    },
+    {
+      "capability": "Product offering",
+      "cells": [
+        [
+          "Start with simple entry products",
+          "Partner with third-party product providers"
+        ],
+        [
+          "Broaden the local product shelf",
+          "Add international investments and FX"
+        ],
+        [
+          "Build in-house asset management",
+          "Add alternatives and exclusive access"
+        ]
+      ]
+    },
+    {
+      "capability": "Investment advisory",
+      "cells": [
+        [
+          "Standardized product-level advice",
+          "Basic risk and compliance framework"
+        ],
+        [
+          "Move to portfolio-based advice",
+          "Set up an in-house or outsourced CIO"
+        ],
+        [
+          "Offer discretionary portfolio management",
+          "Differentiated service and pricing tiers"
+        ]
+      ]
+    },
+    {
+      "capability": "WM platform",
+      "cells": [
+        [
+          "Custody and trading capabilities",
+          "First key digital journeys"
+        ],
+        [
+          "Scalable advisory tools, CRM and portfolio systems",
+          "Extend digital journeys"
+        ],
+        [
+          "Use data and automation for personalization at scale",
+          "Open architecture and third-party integration"
+        ]
+      ]
+    }
+  ]
+}

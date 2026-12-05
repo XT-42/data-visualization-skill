@@ -1,0 +1,121 @@
+{
+  "_source": "Structure replicates AI in CPG & Retail (CGF x BCG) Exhibit 1. Case labels are public; per-case adoption status is INFERRED from the report narrative (forecasting/revenue management scaled; generative/idea-stage earlier) and marked as assumption.",
+  "status_labels": {
+    "few_started": "Few started",
+    "mostly_scaled": "Mostly scaled"
+  },
+  "sections": [
+    {
+      "name": "CPG",
+      "stages": [
+        {
+          "name": "Idea to Market",
+          "cases": [
+            {
+              "label": "Insight to concept generation",
+              "status": "few_started"
+            },
+            {
+              "label": "Product innovation",
+              "status": "few_started"
+            },
+            {
+              "label": "Agent-led stress-testing of pipeline",
+              "status": "few_started"
+            }
+          ]
+        },
+        {
+          "name": "Partner to Sell",
+          "cases": [
+            {
+              "label": "Pricing & promotion optimization",
+              "status": "mostly_scaled"
+            },
+            {
+              "label": "Revenue growth management",
+              "status": "mostly_scaled"
+            },
+            {
+              "label": "Augmented & virtual KAM",
+              "status": "few_started"
+            }
+          ]
+        },
+        {
+          "name": "Brand Building to Engagement",
+          "cases": [
+            {
+              "label": "Tailored content & campaign execution",
+              "status": "few_started"
+            },
+            {
+              "label": "Media optimization & ROI measurement",
+              "status": "mostly_scaled"
+            },
+            {
+              "label": "Personalized loyalty programs",
+              "status": "few_started"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RETAIL",
+      "stages": [
+        {
+          "name": "Offer to Assortment",
+          "cases": [
+            {
+              "label": "Assortment, category & planogram",
+              "status": "mostly_scaled"
+            },
+            {
+              "label": "Digital shelf optimization",
+              "status": "few_started"
+            },
+            {
+              "label": "Shopper insights & demand detection",
+              "status": "few_started"
+            }
+          ]
+        },
+        {
+          "name": "Plan to On-shelf Availability",
+          "cases": [
+            {
+              "label": "Demand & supply forecasting",
+              "status": "mostly_scaled"
+            },
+            {
+              "label": "Supply chain & replenishment",
+              "status": "mostly_scaled"
+            },
+            {
+              "label": "Store workforce & schedule optimization",
+              "status": "few_started"
+            }
+          ]
+        },
+        {
+          "name": "Marketing to Engagement",
+          "cases": [
+            {
+              "label": "Churn prediction & CRM activation",
+              "status": "few_started"
+            },
+            {
+              "label": "Customer service assistant",
+              "status": "mostly_scaled"
+            },
+            {
+              "label": "Personalized loyalty programs",
+              "status": "few_started"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

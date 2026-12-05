@@ -1,0 +1,154 @@
+{
+  "_source": "McKinsey State of the Consumer 2026, Exhibit 8 (p17). Behavior labels are published; dot values reverse-engineered from PDF dot x-positions (estimates). 'Use items longer' row set to plausible high values.",
+  "xmax": 100,
+  "series": [
+    {
+      "name": "Gen Z",
+      "color": "#0D2156"
+    },
+    {
+      "name": "Millennial",
+      "color": "#1E58A8"
+    },
+    {
+      "name": "Gen X",
+      "color": "#00B7F1"
+    },
+    {
+      "name": "Boomer",
+      "color": "#9CDCF9"
+    }
+  ],
+  "rows": [
+    {
+      "label": "I use items longer before replacing",
+      "group": "Spending less and buying smarter",
+      "values": {
+        "Gen Z": 86,
+        "Millennial": 88,
+        "Gen X": 90,
+        "Boomer": 92
+      }
+    },
+    {
+      "label": "I try to repair items instead of replacing them",
+      "group": "Spending less and buying smarter",
+      "values": {
+        "Gen Z": 79,
+        "Millennial": 79,
+        "Gen X": 88,
+        "Boomer": 89
+      }
+    },
+    {
+      "label": "I deload my pantry",
+      "group": "Spending less and buying smarter",
+      "values": {
+        "Gen Z": 66,
+        "Millennial": 72,
+        "Gen X": 74,
+        "Boomer": 72
+      }
+    },
+    {
+      "label": "I avoid large/very expensive purchases",
+      "group": "Spending less and buying smarter",
+      "values": {
+        "Gen Z": 68,
+        "Millennial": 69,
+        "Gen X": 73,
+        "Boomer": 71
+      }
+    },
+    {
+      "label": "I set spending limits on my cards",
+      "group": "Extend lifespan of purchase",
+      "values": {
+        "Gen Z": 70,
+        "Millennial": 72,
+        "Gen X": 76,
+        "Boomer": 73
+      }
+    },
+    {
+      "label": "I canceled or downgraded subscriptions",
+      "group": "Extend lifespan of purchase",
+      "values": {
+        "Gen Z": 58,
+        "Millennial": 55,
+        "Gen X": 56,
+        "Boomer": 52
+      }
+    },
+    {
+      "label": "I go to secondhand shops",
+      "group": "Replacing with alternatives",
+      "values": {
+        "Gen Z": 55,
+        "Millennial": 53,
+        "Gen X": 47,
+        "Boomer": 40
+      }
+    },
+    {
+      "label": "I use resale websites to buy secondhand items",
+      "group": "Replacing with alternatives",
+      "values": {
+        "Gen Z": 51,
+        "Millennial": 45,
+        "Gen X": 41,
+        "Boomer": 29
+      }
+    },
+    {
+      "label": "I use budgeting apps or trackers",
+      "group": "Replacing with alternatives",
+      "values": {
+        "Gen Z": 54,
+        "Millennial": 50,
+        "Gen X": 40,
+        "Boomer": 24
+      }
+    },
+    {
+      "label": "I follow influencers for tips",
+      "group": "Replacing with alternatives",
+      "values": {
+        "Gen Z": 45,
+        "Millennial": 40,
+        "Gen X": 24,
+        "Boomer": 13
+      }
+    },
+    {
+      "label": "I DIY some services I used to pay for",
+      "group": "Replacing with alternatives",
+      "values": {
+        "Gen Z": 51,
+        "Millennial": 42,
+        "Gen X": 20,
+        "Boomer": 8
+      }
+    },
+    {
+      "label": "I search for DIY inspiration on social media",
+      "group": "Replacing with alternatives",
+      "values": {
+        "Gen Z": 43,
+        "Millennial": 51,
+        "Gen X": 47,
+        "Boomer": 39
+      }
+    },
+    {
+      "label": "I swap products or services with others",
+      "group": "Replacing with alternatives",
+      "values": {
+        "Gen Z": 54,
+        "Millennial": 51,
+        "Gen X": 37,
+        "Boomer": 22
+      }
+    }
+  ]
+}

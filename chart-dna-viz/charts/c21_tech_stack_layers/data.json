@@ -1,0 +1,35 @@
+{
+  "_source": "Structure replicates AI in CPG & Retail Exhibit 7. Layer names are functional; example tools and notes are GENERICIZED placeholders.",
+  "layers": [
+    {
+      "name": "Value creation & experience",
+      "examples": "Customer-facing apps, engagement surfaces",
+      "note": "Where differentiated value is delivered to customers.",
+      "color": "#23BE61"
+    },
+    {
+      "name": "AI & agentic orchestration",
+      "examples": "Agent frameworks, orchestration layer",
+      "note": "Coordinates agents and workflows across the stack.",
+      "color": "#1CA8AE"
+    },
+    {
+      "name": "Data & knowledge",
+      "examples": "Lakehouse, feature store, knowledge graph",
+      "note": "Unified, governed data foundation for AI.",
+      "color": "#4A53BB"
+    },
+    {
+      "name": "Enterprise applications",
+      "examples": "ERP, CRM, core business logic",
+      "note": "Systems of record that run the business.",
+      "color": "#002C12"
+    },
+    {
+      "name": "Infrastructure & cloud",
+      "examples": "Compute, cloud platforms, networking",
+      "note": "Scalable, secure foundation beneath everything.",
+      "color": "#E1D7CC"
+    }
+  ]
+}

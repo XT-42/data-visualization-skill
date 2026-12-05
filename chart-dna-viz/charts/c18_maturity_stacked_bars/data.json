@@ -1,0 +1,45 @@
+{
+  "_source": "AI in CPG & Retail (CGF x BCG) Exhibit 2, public survey figures (April 2026, n=39).",
+  "groups": [
+    {
+      "name": "CPG",
+      "segments": [
+        {
+          "label": "Behind",
+          "value": 6,
+          "color": "#06E1AC"
+        },
+        {
+          "label": "Explorers",
+          "value": 76,
+          "color": "#1CA8AE"
+        },
+        {
+          "label": "Scaling impact",
+          "value": 18,
+          "color": "#4A53BB"
+        }
+      ]
+    },
+    {
+      "name": "RETAIL",
+      "segments": [
+        {
+          "label": "Behind",
+          "value": 40,
+          "color": "#06E1AC"
+        },
+        {
+          "label": "Explorers",
+          "value": 15,
+          "color": "#1CA8AE"
+        },
+        {
+          "label": "Scaling impact",
+          "value": 45,
+          "color": "#4A53BB"
+        }
+      ]
+    }
+  ]
+}

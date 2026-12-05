@@ -1,0 +1,62 @@
+{
+  "_source": "McKinsey State of Grocery Retail Europe 2026, p9. Totals and 2020-2024 components published; 2025 components and cumulative column are estimates. Original includes additional mix effects so components may not sum exactly to totals.",
+  "categories": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2025 vs 2019"
+  ],
+  "series": [
+    {
+      "name": "Food inflation",
+      "color": "#783970",
+      "values": [
+        8.6,
+        10.7,
+        12.8,
+        2.3,
+        2.9,
+        2.9,
+        35.7
+      ]
+    },
+    {
+      "name": "Volume",
+      "color": "#9C6C94",
+      "values": [
+        -2.2,
+        -3.4,
+        -1.6,
+        0.2,
+        0.6,
+        -1.5,
+        -6.4
+      ]
+    },
+    {
+      "name": "Up- and downtrading",
+      "color": "#C5A7C1",
+      "values": [
+        0.4,
+        1.3,
+        -2.1,
+        -0.1,
+        -0.1,
+        0.5,
+        1.7
+      ]
+    }
+  ],
+  "totals": [
+    11.2,
+    -0.5,
+    3.1,
+    8.6,
+    2.4,
+    3.4,
+    31.2
+  ]
+}

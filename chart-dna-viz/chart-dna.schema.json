@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "chart-dna.schema.json",
+  "title": "Chart DNA",
+  "description": "Unified 12-layer Chart DNA schema (Chart DNA Protocol V1.0). Provenance convention: each measurable parameter object SHOULD carry a '_prov' field with value observed|derived|estimated|null|proposed; estimated values MUST carry '_basis'.",
+  "type": "object",
+  "required": ["schema_version", "chart_id", "chart_name", "source", "semantic_intent", "data_contract", "chart_anatomy", "visual_encoding", "color_system", "typography", "layout", "axis_system", "annotation", "geometry", "interaction", "fidelity_constraints", "render_targets", "evidence", "quality_assessment", "tags"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "chart_id": {"type": "string", "pattern": "^c[0-9]{2}_[a-z0-9_]+$"},
+    "chart_name": {"type": "string"},
+    "source": {
+      "type": "object",
+      "required": ["file_name", "page_number", "extraction_method"],
+      "properties": {
+        "file_name": {"type": "string"},
+        "file_hash": {"type": ["string", "null"]},
+        "page_number": {"type": ["integer", "null"]},
+        "source_url": {"type": ["string", "null"]},
+        "bounding_box": {"type": ["array", "null"], "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
+        "extraction_method": {"type": "string", "enum": ["vector", "text", "image", "hybrid"]}
+      }
+    },
+    "semantic_intent": {"type": "object"},
+    "data_contract": {"type": "object"},
+    "chart_anatomy": {
+      "type": "object",
+      "required": ["family", "renderer_type"],
+      "properties": {
+        "family": {"type": "string"},
+        "renderer_type": {"type": "string"},
+        "composite": {"type": "boolean"},
+        "layers": {"type": "array"}
+      }
+    },
+    "visual_encoding": {"type": "object"},
+    "color_system": {"type": "object"},
+    "typography": {"type": "object"},
+    "layout": {"type": "object"},
+    "axis_system": {"type": "object"},
+    "annotation": {"type": "object"},
+    "geometry": {"type": "object"},
+    "interaction": {"type": "object"},
+    "fidelity_constraints": {
+      "type": "object",
+      "required": ["must_preserve", "forbidden", "adaptive_properties", "style_prompt_seed"],
+      "properties": {
+        "must_preserve": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "forbidden": {"type": "array", "items": {"type": "string"}},
+        "adaptive_properties": {"type": "array", "items": {"type": "string"}},
+        "style_prompt_seed": {"type": ["string", "null"]}
+      }
+    },
+    "render_targets": {
+      "type": "object",
+      "required": ["xlsx", "html", "png"],
+      "properties": {
+        "xlsx": {"type": "object", "required": ["support"], "properties": {"support": {"type": "string", "enum": ["native", "partial", "unsupported"]}}},
+        "html": {"type": "object", "required": ["support"], "properties": {"support": {"type": "string", "enum": ["native", "partial", "unsupported"]}}},
+        "png": {"type": "object", "required": ["support"], "properties": {"support": {"type": "string", "enum": ["native", "partial", "unsupported"]}}}
+      }
+    },
+    "evidence": {"type": "array"},
+    "quality_assessment": {"type": "object"},
+    "tags": {"type": "array", "items": {"type": "string"}}
+  }
+}
